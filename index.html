@@ -8,6 +8,12 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30.5' fill='%232b201a' stroke='%23d4ab6c' stroke-width='1.5'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%23d4ab6c' stroke-width='.6' opacity='.6'/%3E%3Cg fill='%23d4ab6c'%3E%3Cpath d='M14.5 27c-1.6-2.6-1-5.6 1.4-6.8l3.6 6.2c-1.8 1.3-3.6 1.6-5 .6z'/%3E%3Cpath d='M49.5 27c1.6-2.6 1-5.6-1.4-6.8l-3.6 6.2c1.8 1.3 3.6 1.6 5 .6z'/%3E%3Cpath d='M19.6 26.3l-2.9-7.6c2-2 4.9-2.6 7-1.6l.8 8.4c-1.9 1.4-3.6 1.7-4.9.8z'/%3E%3Cpath d='M44.4 26.3l2.9-7.6c-2-2-4.9-2.6-7-1.6l-.8 8.4c1.9 1.4 3.6 1.7 4.9.8z'/%3E%3Cpath d='M26.2 25.6l-.9-9.2c2.1-1.6 11.3-1.6 13.4 0l-.9 9.2c-3.4 1.4-8.2 1.4-11.6 0z'/%3E%3C/g%3E%3Ctext x='32' y='47.5' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='700' letter-spacing='1.5' fill='%23f6f1e8'%3EAR%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#2b201a">
 <link rel="canonical" href="https://chefariyan.com/">
+<link rel="alternate" hreflang="en" href="https://chefariyan.com/">
+<link rel="alternate" hreflang="ar" href="https://chefariyan.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://chefariyan.com/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_SA">
+<script>try{var l=localStorage.getItem('lang');if(l==='ar'||(!l&&/^ar\b/i.test(navigator.language||'')))location.replace('ar/'+location.hash)}catch(e){}</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chefariyan.com/">
 <meta property="og:site_name" content="Chef Ariyan">
@@ -21,7 +27,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Anisur Rahman Ariyan", "alternateName": "Ariyan Ahmed", "jobTitle": "Head Chef, Pastry & Bakery", "worksFor": {"@type": "Organization", "name": "Dessert Rebels, Indigo Beach Resort"}, "address": {"@type": "PostalAddress", "addressLocality": "Jeddah", "addressCountry": "SA"}, "nationality": "Bangladeshi", "knowsLanguage": ["Bengali", "English", "Arabic", "Hindi", "Urdu"], "url": "https://chefariyan.com/", "image": "https://chefariyan.com/img/portrait.jpg", "sameAs": ["https://www.linkedin.com/in/anisur-rahman-ariyan-43a2b9346", "https://www.instagram.com/anisur_rahman_ariyan.02"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#f6f1e8;--paper:#efe7da;--line:#e0d5c4;--ink:#2b201a;--mute:#76685a;--acc:#7b2335;--choc:#2b201a;--choc2:#221913;--cream:#f6f1e8;--car:#d4ab6c;--dline:rgba(246,241,232,.16);--dmute:#cbbca8}
 .dark{background:var(--choc);color:var(--cream)}.dark .lead,.dark p{color:var(--dmute)}
@@ -49,14 +55,15 @@ a{color:inherit;text-decoration:none}
 <style>
 .nav{position:sticky;top:0;z-index:40;background:rgba(43,32,26,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--dline);color:var(--cream)}
 .nav .wrap{display:flex;align-items:center;gap:18px;height:68px}
-.brand{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--cream)}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--cream)}
 .brand svg{width:40px!important;height:40px!important}
 .brand svg{width:36px;height:36px;flex:none}
-.links{display:flex;gap:26px;margin-left:auto;font-size:15px;color:var(--dmute)}
+.links{display:flex;gap:26px;margin-inline-start:auto;font-size:15px;color:var(--dmute)}
 .links a:hover{color:var(--car)}
 .nav .btn{min-height:40px;padding:0 18px}
-.burger{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--dline);background:none;color:var(--cream);border-radius:2px}
-@media(max-width:900px){.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--choc);border-bottom:1px solid var(--dline)}.links.open{display:flex}.links a{padding:15px max(5vw,18px);border-top:1px solid var(--dline);color:var(--cream)}.burger{display:grid;place-items:center}.nav .cta{display:none}}
+.lang{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--dline);border-radius:2px;color:var(--cream);font-size:15px;font-family:'IBM Plex Sans Arabic','Inter',sans-serif;white-space:nowrap}.lang:hover{border-color:var(--car);color:var(--car)}
+.burger{display:none;margin-inline-start:10px;width:44px;height:44px;border:1px solid var(--dline);background:none;color:var(--cream);border-radius:2px}
+@media(max-width:1100px){.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--choc);border-bottom:1px solid var(--dline)}.links.open{display:flex}.links a{padding:15px max(5vw,18px);border-top:1px solid var(--dline);color:var(--cream)}.burger{display:grid;place-items:center}.lang{margin-inline-start:auto}.nav .cta{display:none}}
 </style>
 <header class="nav">
   <div class="wrap">
@@ -67,6 +74,7 @@ a{color:inherit;text-decoration:none}
     <nav class="links" id="links">
       <a href="#work">Work</a><a href="#training">Training</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#consulting">Consulting</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
+    <a href="ar/" class="lang" hreflang="ar" lang="ar" data-setlang="ar" aria-label="العربية">العربية</a>
     <a href="#contact" class="btn cta" style="border-color:var(--car);color:var(--car)">Contact</a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   </div>
@@ -82,7 +90,7 @@ a{color:inherit;text-decoration:none}
 .aka{color:var(--car);margin-bottom:20px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px}
 .role{font-size:clamp(18px,2vw,21px);margin-bottom:16px}
 .role{color:var(--cream)}.role b{color:var(--car);font-weight:600}
-.trained{display:inline-flex;align-items:center;gap:8px;color:var(--car);font-size:15px;font-weight:500;margin-bottom:18px;border-left:2px solid var(--car);padding-left:12px}
+.trained{display:inline-flex;align-items:center;gap:8px;color:var(--car);font-size:15px;font-weight:500;margin-bottom:18px;border-inline-start:2px solid var(--car);padding-inline-start:12px}
 .pitch{max-width:560px;margin-bottom:30px;font-size:17px}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
 .frame{position:relative;aspect-ratio:4/5;background:#3a2c23;border:1px solid var(--dline)}
@@ -123,11 +131,11 @@ a{color:inherit;text-decoration:none}
 
 <style>
 .glance{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--car);border-bottom:1px solid var(--dline)}
-.g{padding:20px 18px 22px;border-left:1px solid var(--dline)}.g:first-child{border-left:0;padding-left:0}
+.g{padding:20px 18px 22px;border-inline-start:1px solid var(--dline)}.g:first-child{border-inline-start:0;padding-inline-start:0}
 .g small{display:block;font-size:12.5px;color:var(--car);margin-bottom:4px}
 .g b{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(26px,2.8vw,32px);font-weight:600;line-height:1.1}
 .g b{color:var(--cream)}.g span{font-size:14px;color:var(--dmute)}
-@media(max-width:860px){.glance{grid-template-columns:repeat(2,minmax(0,1fr))}.g{border-left:0;padding-left:0;border-top:1px solid var(--dline)}.g:nth-child(-n+2){border-top:0}.g:last-child{grid-column:1/-1}}
+@media(max-width:860px){.glance{grid-template-columns:repeat(2,minmax(0,1fr))}.g{border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--dline)}.g:nth-child(-n+2){border-top:0}.g:last-child{grid-column:1/-1}}
 </style>
 
 <style>
@@ -175,10 +183,10 @@ a{color:inherit;text-decoration:none}
 .tabs{display:flex;gap:0;flex-wrap:wrap;margin-bottom:26px;border-bottom:1px solid var(--line)}
 .tab{min-height:46px;padding:0 20px;border:0;border-bottom:2px solid transparent;background:none;color:var(--mute);font:500 15px 'Inter',sans-serif;cursor:pointer;margin-bottom:-1px}
 .tab.on{color:var(--ink);border-bottom-color:var(--acc)}
-.tab small{color:var(--mute);font-size:12px;margin-left:3px}
+.tab small{color:var(--mute);font-size:12px;margin-inline-start:3px}
 .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.tab{white-space:nowrap;flex:none}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.tile{position:relative;aspect-ratio:4/5;overflow:hidden;cursor:zoom-in;background:var(--paper);border:0;padding:0;text-align:left;color:var(--ink)}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;cursor:zoom-in;background:var(--paper);border:0;padding:0;text-align:start;color:var(--ink)}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .tile:hover img{transform:scale(1.04)}
 .tile .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(30,22,17,.82));color:var(--cream);font-size:13.5px;font-weight:500}
@@ -194,7 +202,7 @@ a{color:inherit;text-decoration:none}
 .lb .big img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.4)}
 .lb .t{margin-top:14px;font-family:'Cormorant Garamond',serif;font-size:22px;text-align:center}
 .lb .ctrl{display:flex;gap:10px;margin-top:14px}
-.lb .x{position:absolute;top:16px;right:16px}
+.lb .x{position:absolute;top:16px;inset-inline-end:16px}
 </style>
 <section class="band" id="work">
   <div class="wrap">
@@ -219,12 +227,12 @@ a{color:inherit;text-decoration:none}
 
 <style>
 .spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
-.sp{padding:30px 28px 10px 0}
-.sp+.sp{padding-left:28px;border-left:1px solid var(--line)}
+.sp{padding:30px 0 10px;padding-inline-end:28px}
+.sp+.sp{padding-inline-start:28px;border-inline-start:1px solid var(--line)}
 .sp em{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--acc)}
 .sp h3{font-size:28px;margin:6px 0 10px}
 .sp p{color:var(--mute);font-size:15px}
-@media(max-width:860px){.spec{grid-template-columns:1fr}.sp,.sp+.sp{padding:24px 0;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:860px){.spec{grid-template-columns:1fr}.sp,.sp+.sp{padding:24px 0;border-inline-start:0;border-top:1px solid var(--line)}}
 </style>
 <section class="band paper">
   <div class="wrap">
@@ -243,9 +251,9 @@ a{color:inherit;text-decoration:none}
 .show{margin:0;background:var(--choc)}
 .show img{width:100%;height:auto;max-height:78vh;object-fit:cover;object-position:50% 40%;display:block}
 .show figcaption{color:var(--dmute);font-size:14px;padding:12px max(5vw,18px);text-align:center}
-.tl{border-left:1px solid var(--line);margin-left:6px}
-.job{position:relative;padding:0 0 30px 30px}
-.job::before{content:"";position:absolute;left:-6px;top:10px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1.5px solid var(--ink)}
+.tl{border-inline-start:1px solid var(--line);margin-inline-start:6px}
+.job{position:relative;padding:0 0 30px;padding-inline-start:30px}
+.job::before{content:"";position:absolute;inset-inline-start:-6px;top:10px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1.5px solid var(--ink)}
 .job.now::before{background:var(--acc);border-color:var(--acc)}
 .job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
 .job h3{font-size:27px}
@@ -253,7 +261,7 @@ a{color:inherit;text-decoration:none}
 .job .where{color:var(--ink);font-size:15px;font-weight:500;margin:2px 0 6px}
 .job p{color:var(--mute);font-size:15px;max-width:760px}
 .hide{display:none}
-.toggle{margin:2px 0 0 30px}
+.toggle{margin:2px 0 0;margin-inline-start:30px}
 .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
 .skills span{border:1px solid var(--line);padding:7px 14px;font-size:14px}
 </style>
@@ -320,7 +328,7 @@ a{color:inherit;text-decoration:none}
 .facts{border-top:1px solid var(--ink)}
 .f{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
 .f small{color:var(--mute);font-size:14px;white-space:nowrap}
-.f b{font-weight:500;text-align:right}
+.f b{font-weight:500;text-align:end}
 @media(max-width:860px){.ab{grid-template-columns:1fr}}
 </style>
 <section class="band paper" id="about">
@@ -342,11 +350,11 @@ a{color:inherit;text-decoration:none}
 .ct h2{font-size:clamp(38px,5.5vw,60px)}
 .ct .lead{margin:0 auto 28px}
 .ct .acts{justify-content:center;margin-bottom:40px}
-.cl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--dline);text-align:left}
-.c{padding:18px 16px;border-left:1px solid var(--dline)}.c:first-child{border-left:0}
+.cl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--dline);text-align:start}
+.c{padding:18px 16px;border-inline-start:1px solid var(--dline)}.c:first-child{border-inline-start:0}
 .c small{display:block;color:var(--car);font-size:13px}.c b{font-weight:500;font-size:15px;overflow-wrap:anywhere}
 .c:hover b{color:var(--car)}
-@media(max-width:860px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}.c{border-left:0;border-bottom:1px solid var(--dline)}}
+@media(max-width:860px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}.c{border-inline-start:0;border-bottom:1px solid var(--dline)}}
 @media(max-width:480px){.cl{grid-template-columns:1fr}}
 footer{text-align:center;color:var(--dmute);background:var(--choc2);font-size:14px;padding:28px 18px 110px}
 .bar{display:none}
@@ -380,7 +388,10 @@ burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burg
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
 
 const items=[{"id":"k001","c":"bakery","t":"Butter croissants, three sizes","f":1,"w":1050,"h":1400},{"id":"k002","c":"bakery","t":"Croissant honeycomb crumb","f":1,"w":1016,"h":1400},{"id":"k003","c":"bakery","t":"Red bi-colour croissants","f":1,"w":1121,"h":1400},{"id":"k004","c":"bakery","t":"Teal bi-colour croissants","f":1,"w":1050,"h":1400},{"id":"k005","c":"bakery","t":"Twisted bi-colour brioche","f":1,"w":1187,"h":1188},{"id":"k006","c":"bakery","t":"Crescent viennoiserie","f":1,"w":1050,"h":1400},{"id":"k007","c":"bakery","t":"Fruit & pistachio danish bar","f":1,"w":692,"h":694},{"id":"k008","c":"bakery","t":"Open-crumb sourdough","f":1,"w":1210,"h":1210},{"id":"k009","c":"bakery","t":"Laminated chocolate babka","f":1,"w":644,"h":860},{"id":"k010","c":"bakery","t":"Croissant","f":0,"w":787,"h":1400},{"id":"k011","c":"bakery","t":"Croissant","f":0,"w":1400,"h":848},{"id":"k012","c":"bakery","t":"Croissant","f":0,"w":788,"h":1400},{"id":"k013","c":"bakery","t":"Bi-colour croissant","f":0,"w":1037,"h":1400},{"id":"k014","c":"bakery","t":"Bi-colour croissant","f":0,"w":1047,"h":1400},{"id":"k015","c":"bakery","t":"Bi-colour croissant","f":0,"w":1226,"h":1400},{"id":"k016","c":"bakery","t":"Bi-colour croissant","f":0,"w":1049,"h":1400},{"id":"k017","c":"bakery","t":"Bi-colour croissant","f":0,"w":1049,"h":1400},{"id":"k018","c":"bakery","t":"Bi-colour croissant","f":0,"w":1307,"h":982},{"id":"k019","c":"bakery","t":"Bi-colour croissant","f":0,"w":1051,"h":1400},{"id":"k020","c":"bakery","t":"Bi-colour croissant","f":0,"w":1051,"h":1400},{"id":"k021","c":"bakery","t":"Bi-colour croissant","f":0,"w":1051,"h":1400},{"id":"k022","c":"bakery","t":"Bi-colour croissant","f":0,"w":1046,"h":1400},{"id":"k023","c":"bakery","t":"Bi-colour croissant","f":0,"w":1051,"h":1400},{"id":"k024","c":"bakery","t":"Bi-colour croissant","f":0,"w":1048,"h":1400},{"id":"k025","c":"bakery","t":"Blue bi-colour croissants","f":0,"w":1139,"h":1400},{"id":"k026","c":"bakery","t":"Bi-colour croissant","f":0,"w":903,"h":1204},{"id":"k027","c":"bakery","t":"Bi-colour croissant","f":0,"w":1049,"h":1400},{"id":"k028","c":"bakery","t":"Bi-colour croissant","f":0,"w":1012,"h":1400},{"id":"k029","c":"bakery","t":"Bi-colour croissant","f":0,"w":1120,"h":1400},{"id":"k030","c":"bakery","t":"Bi-colour croissant","f":0,"w":1122,"h":1400},{"id":"k031","c":"bakery","t":"Bi-colour croissant","f":0,"w":1084,"h":1354},{"id":"k032","c":"bakery","t":"Bi-colour croissant","f":0,"w":1050,"h":1400},{"id":"k033","c":"bakery","t":"Bi-colour croissant","f":0,"w":1051,"h":1400},{"id":"k034","c":"bakery","t":"Bi-colour croissant","f":0,"w":1051,"h":1400},{"id":"k035","c":"bakery","t":"Bi-colour croissant","f":0,"w":1051,"h":1400},{"id":"k036","c":"bakery","t":"Bi-colour croissant","f":0,"w":1041,"h":1391},{"id":"k037","c":"bakery","t":"Bi-colour croissant","f":0,"w":1049,"h":1400},{"id":"k038","c":"bakery","t":"Bi-colour croissant","f":0,"w":1045,"h":1397},{"id":"k039","c":"bakery","t":"Pain au chocolat","f":0,"w":775,"h":1032},{"id":"k040","c":"bakery","t":"Pain au chocolat","f":0,"w":1042,"h":1394},{"id":"k041","c":"bakery","t":"Pain au chocolat","f":0,"w":735,"h":982},{"id":"k042","c":"bakery","t":"Pain au chocolat","f":0,"w":1038,"h":1382},{"id":"k043","c":"bakery","t":"Pain au chocolat","f":0,"w":978,"h":1303},{"id":"k044","c":"bakery","t":"Pain au chocolat","f":0,"w":1048,"h":1400},{"id":"k045","c":"bakery","t":"Pain au chocolat","f":0,"w":1049,"h":1400},{"id":"k046","c":"bakery","t":"Pain au chocolat","f":0,"w":1051,"h":1400},{"id":"k047","c":"bakery","t":"Pain au chocolat","f":0,"w":1050,"h":1400},{"id":"k048","c":"bakery","t":"Viennoiserie","f":0,"w":789,"h":1400},{"id":"k049","c":"bakery","t":"Viennoiserie","f":0,"w":1311,"h":1313},{"id":"k050","c":"bakery","t":"Viennoiserie","f":0,"w":789,"h":1400},{"id":"k051","c":"bakery","t":"Viennoiserie","f":0,"w":789,"h":1400},{"id":"k052","c":"bakery","t":"Viennoiserie","f":0,"w":788,"h":1400},{"id":"k053","c":"bakery","t":"Viennoiserie","f":0,"w":789,"h":1400},{"id":"k054","c":"bakery","t":"Viennoiserie","f":0,"w":1303,"h":1150},{"id":"k055","c":"bakery","t":"Viennoiserie","f":0,"w":1049,"h":1400},{"id":"k056","c":"bakery","t":"Viennoiserie","f":0,"w":1049,"h":1400},{"id":"k057","c":"bakery","t":"Viennoiserie","f":0,"w":970,"h":1263},{"id":"k058","c":"bakery","t":"Viennoiserie","f":0,"w":1049,"h":1400},{"id":"k059","c":"bakery","t":"Viennoiserie","f":0,"w":1049,"h":1400},{"id":"k060","c":"bakery","t":"Viennoiserie","f":0,"w":1049,"h":1400},{"id":"k061","c":"bakery","t":"Blueberry danish","f":0,"w":1009,"h":1347},{"id":"k062","c":"bakery","t":"Viennoiserie","f":0,"w":1048,"h":1400},{"id":"k063","c":"bakery","t":"Viennoiserie","f":0,"w":1052,"h":1400},{"id":"k064","c":"bakery","t":"Viennoiserie","f":0,"w":1048,"h":1400},{"id":"k065","c":"bakery","t":"Viennoiserie","f":0,"w":787,"h":1400},{"id":"k066","c":"bakery","t":"Viennoiserie","f":0,"w":719,"h":719},{"id":"k067","c":"bakery","t":"Viennoiserie","f":0,"w":563,"h":747},{"id":"k068","c":"bakery","t":"Viennoiserie","f":0,"w":638,"h":795},{"id":"k069","c":"bakery","t":"Viennoiserie","f":0,"w":660,"h":878},{"id":"k070","c":"bakery","t":"Viennoiserie","f":0,"w":625,"h":832},{"id":"k071","c":"bakery","t":"Viennoiserie","f":0,"w":699,"h":935},{"id":"k072","c":"bakery","t":"Viennoiserie","f":0,"w":603,"h":806},{"id":"k073","c":"bakery","t":"Viennoiserie","f":0,"w":844,"h":1125},{"id":"k074","c":"bakery","t":"Viennoiserie","f":0,"w":581,"h":775},{"id":"k075","c":"bakery","t":"Sourdough","f":0,"w":786,"h":1400},{"id":"k076","c":"bakery","t":"Sourdough","f":0,"w":775,"h":1382},{"id":"k077","c":"bakery","t":"Sourdough","f":0,"w":1038,"h":1382},{"id":"k078","c":"bakery","t":"Artisan bread","f":0,"w":878,"h":797},{"id":"k079","c":"bakery","t":"Artisan bread","f":0,"w":694,"h":631},{"id":"k080","c":"bakery","t":"Artisan bread","f":0,"w":541,"h":719},{"id":"k081","c":"bakery","t":"Artisan bread","f":0,"w":935,"h":1400},{"id":"k082","c":"bakery","t":"Artisan bread","f":0,"w":606,"h":810},{"id":"k083","c":"bakery","t":"Artisan bread","f":0,"w":678,"h":844},{"id":"p001","c":"pastry","t":"Handbag entremet","f":1,"w":1116,"h":1067},{"id":"p002","c":"pastry","t":"Bear character dessert","f":1,"w":837,"h":898},{"id":"p003","c":"pastry","t":"Red stiletto dessert","f":1,"w":787,"h":1400},{"id":"p004","c":"pastry","t":"Spiked heart dessert","f":1,"w":891,"h":1400},{"id":"p005","c":"pastry","t":"Teal velvet entremet","f":1,"w":1161,"h":1060},{"id":"p006","c":"pastry","t":"Red heart entremet","f":1,"w":1301,"h":1325},{"id":"p007","c":"pastry","t":"Pistachio \u00e9clair","f":1,"w":819,"h":816},{"id":"p008","c":"pastry","t":"Chocolate spiral tartlets","f":1,"w":909,"h":1365},{"id":"p009","c":"pastry","t":"Silicone-mould dessert","f":0,"w":788,"h":1400},{"id":"p010","c":"pastry","t":"Silicone-mould dessert","f":0,"w":787,"h":1400},{"id":"p011","c":"pastry","t":"Silicone-mould dessert","f":0,"w":806,"h":1400},{"id":"p012","c":"pastry","t":"Silicone-mould dessert","f":0,"w":757,"h":1342},{"id":"p013","c":"pastry","t":"Silicone-mould dessert","f":0,"w":753,"h":1061},{"id":"p014","c":"pastry","t":"Silicone-mould dessert","f":0,"w":635,"h":1132},{"id":"p015","c":"pastry","t":"Silicone-mould dessert","f":0,"w":788,"h":1095},{"id":"p016","c":"pastry","t":"Silicone-mould dessert","f":0,"w":997,"h":1255},{"id":"p017","c":"pastry","t":"Silicone-mould dessert","f":0,"w":957,"h":1269},{"id":"p018","c":"pastry","t":"Silicone-mould dessert","f":0,"w":663,"h":1179},{"id":"p019","c":"pastry","t":"Silicone-mould dessert","f":0,"w":643,"h":1147},{"id":"p020","c":"pastry","t":"Silicone-mould dessert","f":0,"w":981,"h":1030},{"id":"p021","c":"pastry","t":"Silicone-mould dessert","f":0,"w":760,"h":1351},{"id":"p022","c":"pastry","t":"Silicone-mould dessert","f":0,"w":738,"h":1315},{"id":"p023","c":"pastry","t":"Silicone-mould dessert","f":0,"w":785,"h":1400},{"id":"p024","c":"pastry","t":"Skateboard bunny dessert","f":0,"w":1203,"h":1400},{"id":"p025","c":"pastry","t":"Silicone-mould dessert","f":0,"w":807,"h":1011},{"id":"p026","c":"pastry","t":"Silicone-mould dessert","f":0,"w":775,"h":1380},{"id":"p027","c":"pastry","t":"Silicone-mould dessert","f":0,"w":794,"h":1239},{"id":"p028","c":"pastry","t":"Silicone-mould dessert","f":0,"w":1219,"h":1347},{"id":"p029","c":"pastry","t":"Silicone-mould dessert","f":0,"w":787,"h":1400},{"id":"p030","c":"pastry","t":"Silicone-mould dessert","f":0,"w":823,"h":1400},{"id":"p031","c":"pastry","t":"Silicone-mould dessert","f":0,"w":786,"h":1400},{"id":"p032","c":"pastry","t":"Silicone-mould dessert","f":0,"w":819,"h":811},{"id":"p033","c":"pastry","t":"Silicone-mould dessert","f":0,"w":752,"h":870},{"id":"p034","c":"pastry","t":"Silicone-mould dessert","f":0,"w":788,"h":1400},{"id":"p035","c":"pastry","t":"Silicone-mould dessert","f":0,"w":787,"h":1400},{"id":"p036","c":"pastry","t":"Character dessert","f":0,"w":910,"h":1400},{"id":"p037","c":"pastry","t":"Character dessert","f":0,"w":1005,"h":1017},{"id":"p038","c":"pastry","t":"Character dessert","f":0,"w":875,"h":1294},{"id":"p039","c":"pastry","t":"Character dessert","f":0,"w":894,"h":1020},{"id":"p040","c":"pastry","t":"Character dessert","f":0,"w":921,"h":979},{"id":"p041","c":"pastry","t":"Character dessert","f":0,"w":541,"h":807},{"id":"p042","c":"pastry","t":"Individual dessert","f":0,"w":753,"h":1341},{"id":"p043","c":"pastry","t":"Individual dessert","f":0,"w":942,"h":1276},{"id":"p044","c":"pastry","t":"Individual dessert","f":0,"w":775,"h":1035},{"id":"p045","c":"pastry","t":"Individual dessert","f":0,"w":852,"h":1400},{"id":"p046","c":"pastry","t":"Individual dessert","f":0,"w":788,"h":1400},{"id":"p047","c":"pastry","t":"Individual dessert","f":0,"w":1218,"h":1136},{"id":"p048","c":"pastry","t":"Individual dessert","f":0,"w":672,"h":807},{"id":"p049","c":"pastry","t":"Individual dessert","f":0,"w":684,"h":1219},{"id":"p050","c":"pastry","t":"Individual dessert","f":0,"w":897,"h":867},{"id":"p051","c":"pastry","t":"Individual dessert","f":0,"w":812,"h":1400},{"id":"p052","c":"pastry","t":"Individual dessert","f":0,"w":789,"h":1400},{"id":"p053","c":"pastry","t":"Individual dessert","f":0,"w":1188,"h":1301},{"id":"p054","c":"pastry","t":"Individual dessert","f":0,"w":787,"h":1400},{"id":"p055","c":"pastry","t":"Individual dessert","f":0,"w":818,"h":1400},{"id":"p056","c":"pastry","t":"Individual dessert","f":0,"w":1400,"h":1257},{"id":"p057","c":"pastry","t":"Individual dessert","f":0,"w":788,"h":1400},{"id":"p058","c":"pastry","t":"Individual dessert","f":0,"w":786,"h":1400},{"id":"p059","c":"pastry","t":"American pastry","f":0,"w":928,"h":1155},{"id":"p060","c":"pastry","t":"American pastry","f":0,"w":1126,"h":1073},{"id":"p061","c":"pastry","t":"American pastry","f":0,"w":1219,"h":1014},{"id":"p062","c":"pastry","t":"American pastry","f":0,"w":1047,"h":1086},{"id":"p063","c":"pastry","t":"American pastry","f":0,"w":1219,"h":1113},{"id":"p064","c":"pastry","t":"Entremet","f":0,"w":1219,"h":1242},{"id":"p065","c":"pastry","t":"Entremet","f":0,"w":1400,"h":660},{"id":"p066","c":"pastry","t":"Entremet","f":0,"w":694,"h":770},{"id":"p067","c":"pastry","t":"Entremet","f":0,"w":838,"h":1126},{"id":"p068","c":"pastry","t":"Entremet","f":0,"w":1063,"h":1051},{"id":"p069","c":"pastry","t":"Entremet","f":0,"w":1015,"h":1026},{"id":"p070","c":"pastry","t":"Entremet","f":0,"w":929,"h":819},{"id":"p071","c":"pastry","t":"Entremet","f":0,"w":928,"h":1091},{"id":"p072","c":"pastry","t":"Entremet","f":0,"w":1239,"h":1036},{"id":"p073","c":"pastry","t":"Modern pastry","f":0,"w":569,"h":791},{"id":"p074","c":"pastry","t":"Modern pastry","f":0,"w":839,"h":841},{"id":"p075","c":"pastry","t":"Modern pastry","f":0,"w":907,"h":1360},{"id":"p076","c":"pastry","t":"Modern pastry","f":0,"w":910,"h":1214},{"id":"p077","c":"pastry","t":"Hazelnut chocolate log","f":0,"w":1213,"h":1222},{"id":"p078","c":"pastry","t":"Modern pastry","f":0,"w":697,"h":928},{"id":"p079","c":"pastry","t":"Modern pastry","f":0,"w":671,"h":894},{"id":"p080","c":"pastry","t":"Modern pastry","f":0,"w":882,"h":881},{"id":"p081","c":"pastry","t":"Modern pastry","f":0,"w":664,"h":831},{"id":"p082","c":"pastry","t":"Inside the character","f":0,"w":899,"h":1400},{"id":"p083","c":"pastry","t":"Inside the character","f":0,"w":1222,"h":1222},{"id":"p084","c":"pastry","t":"Inside the character","f":0,"w":1165,"h":1400},{"id":"r001","c":"breakfast","t":"Classic French Butter Croissant","f":1,"w":288,"h":512},{"id":"r002","c":"breakfast","t":"Smoked Salmon Benedict Croissant","f":1,"w":563,"h":1000},{"id":"r003","c":"breakfast","t":"Avocado & Poached Egg Tartine","f":1,"w":563,"h":1000},{"id":"r004","c":"breakfast","t":"Fresh Fig, Ricotta & Rocket Tartine","f":1,"w":288,"h":512},{"id":"r005","c":"breakfast","t":"House Granola & Vanilla Yogurt Bowl","f":1,"w":563,"h":1000},{"id":"r006","c":"breakfast","t":"Seasonal Exotic Fruit Platter","f":1,"w":563,"h":1000},{"id":"r007","c":"breakfast","t":"Vanilla Bean Cr\u00e8me Br\u00fbl\u00e9e","f":1,"w":563,"h":1000},{"id":"r008","c":"breakfast","t":"Truffle & Chive Scrambled Eggs","f":1,"w":563,"h":1000},{"id":"r009","c":"breakfast","t":"Artisan Pain au Chocolat","f":0,"w":288,"h":512},{"id":"r010","c":"breakfast","t":"Smoked Salmon & Scrambled Egg Croissant","f":0,"w":288,"h":512},{"id":"r011","c":"breakfast","t":"Poached Eggs on Country Sourdough","f":0,"w":563,"h":1000},{"id":"r012","c":"breakfast","t":"Sunny-Side-Up Sourdough Toast","f":0,"w":288,"h":512},{"id":"r013","c":"breakfast","t":"Rosemary Focaccia Gourmet Sandwich","f":0,"w":288,"h":512},{"id":"r014","c":"breakfast","t":"Artisan Toast & Preserves Platter","f":0,"w":750,"h":1000},{"id":"r015","c":"breakfast","t":"Caramelized Brioche French Toast","f":0,"w":563,"h":1000},{"id":"r016","c":"breakfast","t":"Caramelized Date & Cinnamon Oatmeal","f":0,"w":563,"h":1000}];
-const cats=[['all','All'],['bakery','Bakery'],['pastry','Pastry'],['breakfast','Breakfast']];
+const P='';
+const L={cats:[['all','All'],['bakery','Bakery'],['pastry','Pastry'],['breakfast','Breakfast']],open:'Open',fewer:'Show fewer',all:(n,k)=>`View all ${n}${k==='all'?'':' '+k} photos`,pos:(i,n)=>`${i} / ${n}`,more:'Show full career (5 more roles)',less:'Show less'};
+const cats=L.cats;
+document.querySelectorAll('[data-setlang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.dataset.setlang)}catch(e){}}));
 const pick=(c,n)=>items.filter(x=>x.c===c&&x.f).slice(0,n);
 const allFeat=[];[0,1,2,3].forEach(i=>['bakery','pastry','breakfast'].forEach(c=>{const x=pick(c,4)[i];if(x)allFeat.push(x)}));
 let cur='all',full=false,list=[],idx=0;
@@ -389,15 +400,14 @@ tabs.innerHTML=cats.map(([k,n])=>`<button class="tab${k==='all'?' on':''}" role=
 function show(k,expand){cur=k;full=!!expand;tabs.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
  const every=k==='all'?[...allFeat,...items.filter(x=>!allFeat.includes(x))]:items.filter(x=>x.c===k).sort((a,b)=>b.f-a.f);
  list=every; const shown=full?every:(k==='all'?allFeat:every.filter(x=>x.f));
- grid.innerHTML=shown.map((x,j)=>`<button class="tile" data-j="${j}" aria-label="Open ${x.t}"><img src="img/t/${x.id}.webp" alt="${x.t}" loading="lazy" decoding="async" width="480" height="600"><span class="cap">${x.t}</span></button>`).join('');
- const name=k==='all'?'':' '+k;
- va.textContent=full?'Show fewer':`View all ${every.length}${name} photos`;}
+ grid.innerHTML=shown.map((x,j)=>`<button class="tile" data-j="${j}" aria-label="${L.open} ${x.t}"><img src="${P}img/t/${x.id}.webp" alt="${x.t}" loading="lazy" decoding="async" width="480" height="600"><span class="cap">${x.t}</span></button>`).join('');
+ va.textContent=full?L.fewer:L.all(every.length,k);}
 tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)show(b.dataset.k)});
 va.addEventListener('click',()=>{const was=full;show(cur,!full);if(was)$('#work').scrollIntoView({behavior:'smooth'})});
 show('all');
 const lb=$('#lb'),big=$('#lbbig'),lt=$('#lbt');
-const pre=x=>{const i=new Image();i.src=`img/f/${x.id}.webp`};
-function open(j){idx=(j+list.length)%list.length;const x=list[idx];big.innerHTML=`<img src="img/f/${x.id}.webp" alt="${x.t}" width="${x.w}" height="${x.h}">`;lt.textContent=`${x.t} · ${idx+1} / ${list.length}`;lb.classList.add('open');document.body.style.overflow='hidden';pre(list[(idx+1)%list.length]);pre(list[(idx-1+list.length)%list.length])}
+const pre=x=>{const i=new Image();i.src=`${P}img/f/${x.id}.webp`};
+function open(j){idx=(j+list.length)%list.length;const x=list[idx];big.innerHTML=`<img src="${P}img/f/${x.id}.webp" alt="${x.t}" width="${x.w}" height="${x.h}">`;lt.textContent=`${x.t} · ${L.pos(idx+1,list.length)}`;lb.classList.add('open');document.body.style.overflow='hidden';pre(list[(idx+1)%list.length]);pre(list[(idx-1+list.length)%list.length])}
 function close(){lb.classList.remove('open');document.body.style.overflow=''}
 grid.addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)open(+t.dataset.j)});
 $('#lbx').addEventListener('click',close);$('#lbp').addEventListener('click',()=>open(idx-1));$('#lbn').addEventListener('click',()=>open(idx+1));
@@ -416,9 +426,9 @@ const jobs=[
  ['Trainer','Swiss Bakery','Dhaka, Bangladesh','Mar 2017 – Mar 2018','Trained trainees and junior staff in bakery and pastry production and kitchen hygiene.']
 ];
 $('#tl').innerHTML=jobs.map((j,i)=>`<div class="job${i===0?' now':''}${i>1?' hide':''}"><div class="top"><h3>${j[0]}</h3><span class="when">${j[3]}</span></div><p class="where">${j[1]} · ${j[2]}</p><p>${j[4]}</p></div>`).join('');
-const tb=$('#tlbtn'),lbl=()=>'Show full career (5 more roles)';
+const tb=$('#tlbtn'),lbl=()=>L.more;
 tb.textContent=lbl();
-tb.addEventListener('click',()=>{const o=tb.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.job').forEach((el,i)=>{if(i>1)el.classList.toggle('hide',!o)});tb.setAttribute('aria-expanded',o);tb.textContent=o?'Show less':lbl();if(!o)$('#experience').scrollIntoView({behavior:'smooth'})});
+tb.addEventListener('click',()=>{const o=tb.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.job').forEach((el,i)=>{if(i>1)el.classList.toggle('hide',!o)});tb.setAttribute('aria-expanded',o);tb.textContent=o?L.less:lbl();if(!o)$('#experience').scrollIntoView({behavior:'smooth'})});
 }
 </script>
 </body>
