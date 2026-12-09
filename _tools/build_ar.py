@@ -66,6 +66,7 @@ for f in ['cv.pdf', 'bakery-portfolio-new.pdf', 'pastry-portfolio.pdf', 'Course-
     s = s.replace(f'href="{f}"', f'href="../{f}"')
 s = s.replace('href="Breakfast%20', 'href="../Breakfast%20')
 s = re.sub(r'src="img/', 'src="../img/', s)
+s = re.sub(r'(src|poster)="vid/', r'\1="../vid/', s)
 R("const P='';", "const P='../';")
 
 # ---------- nav ----------
@@ -219,6 +220,19 @@ R('alt="Chef Ariyan presenting a tray of velvet skull desserts"', 'alt="الشي
 R('alt="Chef Ariyan with hand-painted chocolate eggs at Dessert Rebels"', 'alt="الشيف أريان مع بيض شوكولاتة مرسوم يدويًا في Dessert Rebels"')
 R('alt="Chef Ariyan with a mango entremet in the pastry kitchen"', 'alt="الشيف أريان مع أنتريميه المانجو في مطبخ الحلويات"')
 R('<p>In the kitchen at Dessert Rebels, Jeddah.</p>', '<p>داخل المطبخ في Dessert Rebels، جدة.</p>')
+R('<span class="eyebrow">Behind the work</span><h2>The work, in motion</h2>', '<span class="eyebrow">خلف الكواليس</span><h2>العمل خطوة بخطوة</h2>')
+R('aria-label="Mango trompe-l\'oeil dessert being glazed, sprayed and finished"', 'aria-label="حلوى المانجو بأسلوب الخداع البصري أثناء التغطية اللامعة والرشّ واللمسات الأخيرة"')
+R('<figcaption>Mango trompe-l’œil — glaze, spray, finish</figcaption>', '<figcaption>مانجو بأسلوب الخداع البصري — تغطية لامعة، رشّ، لمسة أخيرة</figcaption>')
+R('aria-label="Cloud cake: cream poured over a brownie base, dusted and cut open"', 'aria-label="كيكة السحاب: سكب الكريمة فوق قاعدة براوني، ثم نثر سكر البودرة والتقطيع"')
+R('<figcaption>Cloud cake — pour, dust, cut</figcaption>', '<figcaption>كيكة السحاب — سكب، نثر، تقطيع</figcaption>')
+R('aria-label="Chocolate skull entremet being built, velvet-sprayed and cut"', 'aria-label="أنتريميه الجمجمة بالشوكولاتة أثناء التركيب والرشّ المخملي والتقطيع"')
+R('<figcaption>Skull entremet — insert, velvet, cut</figcaption>', '<figcaption>أنتريميه الجمجمة — حشوة، رشّ مخملي، تقطيع</figcaption>')
+R('aria-label="Fruit insert being spread, then a finished velvet entremet"', 'aria-label="توزيع حشوة الفاكهة، ثم أنتريميه مخملي بعد اكتماله"')
+R('<figcaption>Velvet entremet — insert and finish</figcaption>', '<figcaption>أنتريميه مخملي — الحشوة واللمسة الأخيرة</figcaption>')
+R('aria-label="Croissant cut open to show its laminated layers"', 'aria-label="كرواسون مقطوع لإظهار طبقاته المورّقة"')
+R('<figcaption>Croissant — the honeycomb inside</figcaption>', '<figcaption>كرواسون — بنية خلية النحل من الداخل</figcaption>')
+R('aria-label="Sourdough loaf cut open to show an open crumb"', 'aria-label="رغيف ساوردو مقطوع لإظهار لبّه المفتوح"')
+R('<figcaption>Sourdough — crust and open crumb</figcaption>', '<figcaption>ساوردو — القشرة واللبّ المفتوح</figcaption>')
 R("if(e.key==='ArrowRight')open(idx+1);if(e.key==='ArrowLeft')open(idx-1)", "if(e.key==='ArrowLeft')open(idx+1);if(e.key==='ArrowRight')open(idx-1)")
 R("open(idx+(d<0?1:-1))", "open(idx+(d>0?1:-1))")
 
