@@ -117,7 +117,7 @@ R('<small>Sri Lanka</small><b>Chef Rajive Imesh Herath</b><span>Pastry chef</spa
   '<small>سريلانكا</small><b>الشيف Rajive Imesh Herath</b><span>شيف حلويات</span>')
 R('<em>I.</em>', '<em>1.</em>', 2); R('<em>II.</em>', '<em>2.</em>', 2); R('<em>III.</em>', '<em>3.</em>', 2)
 R('Viennoiserie &amp; lamination: croissant, bi-colour and laminated doughs', 'المعجنات المورّقة والتوريق: الكرواسون، والعجين ثنائي اللون، والعجائن المورّقة')
-R('Modern desserts: entremets, glazes and silicone-mould pieces', 'الحلويات الحديثة: الأنتروميه، والتغطية اللامعة (الجليز)، وحلويات قوالب السيليكون')
+R('Modern desserts: entremets, glazes and silicone-mould pieces', 'الحلويات الحديثة: الأنتريميه، والتغطية اللامعة (الجليز)، وحلويات قوالب السيليكون')
 R('Showpiece finishing: sculpted character desserts and presentation', 'اللمسات الاستعراضية: الحلويات المنحوتة على شكل شخصيات وفنّ التقديم')
 
 # ---------- work ----------
@@ -141,7 +141,7 @@ R('Classic and bi-colour croissants, pain au chocolat, Danish, sourdough, baguet
   'الكرواسون الكلاسيكي وثنائي اللون، والبان أو شوكولا، والدانش، وخبز الساوردو، والباغيت، والبريوش، بالجودة نفسها في كل دفعة.')
 R('<h3>Pastry &amp; modern desserts</h3>', '<h3>الحلويات الفرنسية والحديثة</h3>')
 R('Entremets, mousses and glazes, silicone-mould and sculpted desserts, plated and showcase pieces.',
-  'الأنتروميه والموس والجليز، وحلويات قوالب السيليكون والحلويات المنحوتة، والحلويات المقدّمة في الأطباق وقطع العرض.')
+  'الأنتريميه والموس والجليز، وحلويات قوالب السيليكون والحلويات المنحوتة، والحلويات المقدّمة في الأطباق وقطع العرض.')
 R('<h3>Breakfast &amp; oriental bakery</h3>', '<h3>الإفطار والمخبوزات الشرقية</h3>')
 R('Hotel breakfast buffets, oriental breads and pastries, and complete morning menu development.',
   'بوفيهات الإفطار في الفنادق، والخبز والمعجنات الشرقية، وتطوير قوائم إفطار متكاملة.')
@@ -212,14 +212,37 @@ R('© 2026 Chef Anisur Rahman Ariyan · Head Chef, Pastry &amp; Bakery · Jeddah
   '© 2026 الشيف أنيس الرحمن أريان · رئيس الطهاة، الحلويات والمخبوزات · جدة، المملكة العربية السعودية')
 
 # ---------- script: labels, photo captions, career ----------
-R("const L={cats:[['all','All'],['bakery','Bakery'],['pastry','Pastry'],['breakfast','Breakfast']],open:'Open',fewer:'Show fewer',all:(n,k)=>`View all ${n}${k==='all'?'':' '+k} photos`,pos:(i,n)=>`${i} / ${n}`,more:'Show full career (5 more roles)',less:'Show less'};",
-  "const L={cats:[['all','الكل'],['bakery','المخبوزات'],['pastry','الحلويات'],['breakfast','الإفطار']],open:'فتح',fewer:'عرض أقل',all:(n,k)=>k==='all'?`عرض جميع الصور (${n})`:`عرض جميع صور ${{bakery:'المخبوزات',pastry:'الحلويات',breakfast:'الإفطار'}[k]} (${n})`,pos:(i,n)=>`${i} من ${n}`,more:'عرض المسيرة المهنية كاملة (5 مناصب أخرى)',less:'عرض أقل'};")
+R("const L={cats:[['all','All'],['pastry','Pastry'],['cafe','Cakes & Cookies'],['bakery','Bakery'],['breakfast','Breakfast']],desc:{all:'A quick look across everything I make. Choose a tab to focus.',bakery:'Croissants, bi-colour viennoiserie, brioche, sourdough and artisan bread.',pastry:'Modern French pastry: entremets, glazed and sculpted showpiece desserts.',cafe:'Everyday café favourites: San Sebastian cheesecakes, layer cakes, loaf cakes and cookies.',breakfast:'Hotel breakfast: viennoiserie, egg dishes, tartines and bowls.'},kn:{bakery:'bakery',pastry:'pastry',cafe:'cake & cookie',breakfast:'breakfast'},open:'Open',fewer:'Show fewer',all:(n,k)=>`View all ${n}${k==='all'?'':' '+L.kn[k]} photos`,pos:(i,n)=>`${i} / ${n}`,more:'Show full career (5 more roles)',less:'Show less'};",
+  "const L={cats:[['all','الكل'],['pastry','الحلويات'],['cafe','الكيك والكوكيز'],['bakery','المخبوزات'],['breakfast','الإفطار']],desc:{all:'نظرة سريعة على كل ما أقدّمه. اختر قسمًا لتصفّح أعماله.',bakery:'الكرواسون، والمعجنات المورّقة ثنائية اللون، والبريوش، وخبز الساوردو، والخبز الحرفي.',pastry:'الحلويات الفرنسية الحديثة: الأنتريميه، والحلويات ذات التغطية اللامعة، وقطع العرض المنحوتة.',cafe:'أصناف المقهى اليومية المفضّلة: تشيزكيك سان سباستيان، وكيك الطبقات، وكيك القوالب، والكوكيز.',breakfast:'إفطار الفنادق: المعجنات المورّقة، وأطباق البيض، والتارتين، وأوعية الإفطار.'},open:'فتح',fewer:'عرض أقل',all:(n,k)=>k==='all'?`عرض جميع الصور (${n})`:`عرض جميع صور ${{bakery:'المخبوزات',pastry:'الحلويات',cafe:'الكيك والكوكيز',breakfast:'الإفطار'}[k]} (${n})`,pos:(i,n)=>`${i} من ${n}`,more:'عرض المسيرة المهنية كاملة (5 مناصب أخرى)',less:'عرض أقل'};")
+R('aria-label="In the kitchen"', 'aria-label="داخل المطبخ"')
+R('alt="Chef Ariyan presenting a tray of velvet skull desserts"', 'alt="الشيف أريان يقدّم صينية من الحلويات المخملية على شكل جمجمة"')
+R('alt="Chef Ariyan with hand-painted chocolate eggs at Dessert Rebels"', 'alt="الشيف أريان مع بيض شوكولاتة مرسوم يدويًا في Dessert Rebels"')
+R('alt="Chef Ariyan with a mango entremet in the pastry kitchen"', 'alt="الشيف أريان مع أنتريميه المانجو في مطبخ الحلويات"')
+R('<p>In the kitchen at Dessert Rebels, Jeddah.</p>', '<p>داخل المطبخ في Dessert Rebels، جدة.</p>')
 R("if(e.key==='ArrowRight')open(idx+1);if(e.key==='ArrowLeft')open(idx-1)", "if(e.key==='ArrowLeft')open(idx+1);if(e.key==='ArrowRight')open(idx-1)")
 R("open(idx+(d<0?1:-1))", "open(idx+(d>0?1:-1))")
 
 CAP = {
+ 'Violet glazed entremet with chocolate tree': 'أنتريميه بتغطية بنفسجية لامعة مع شجرة شوكولاتة',
+ '“LOVE” velvet entremet': 'أنتريميه مخملي بكلمة «LOVE»', 'Caramel mille-feuille': 'ميل فوي بالكراميل',
+ 'Hand-painted chocolate eggs': 'بيض شوكولاتة مرسوم يدويًا', 'Mango entremet, cross-section': 'أنتريميه المانجو، مقطع عرضي',
+ 'Velvet skull dessert': 'حلوى مخملية على شكل جمجمة', '“LOVE” entremet, cross-section': 'أنتريميه «LOVE»، مقطع عرضي',
+ 'Black sesame & mango dessert, cross-section': 'حلوى السمسم الأسود والمانجو، مقطع عرضي', 'Vanilla crème pastry': 'معجنات بكريمة الفانيليا',
+ 'Filled & flavoured croissants': 'كرواسون محشو بنكهات متنوعة', 'Galette des rois (King’s pie)': 'غاليت دي روا (فطيرة الملوك)',
+ 'Bow-shaped laminated pastry': 'معجنات مورّقة على شكل عُقدة شريطة', 'Blueberry crumble brioche': 'بريوش بالتوت الأزرق والكرمبل',
+ 'Brioche with vanilla cream & crumble': 'بريوش بكريمة الفانيليا والكرمبل', 'Laminated chocolate tart': 'تارت الشوكولاتة بالعجين المورّق',
+ 'Viennoiserie & sourdough tray': 'صينية معجنات مورّقة وخبز ساوردو', 'Caramel drip cake with fresh berries': 'كيك الكراميل المنساب مع التوت الطازج',
+ 'San Sebastian cheesecakes: vanilla, chocolate, Lotus': 'تشيزكيك سان سباستيان: فانيليا، شوكولاتة، لوتس',
+ 'New York–style cookie collection': 'تشكيلة كوكيز على طريقة نيويورك', 'Matcha San Sebastian cheesecake': 'تشيزكيك سان سباستيان بالماتشا',
+ 'Hazelnut travel cakes': 'كيك البندق الصغير', 'Pecan & caramel cookie': 'كوكيز البيكان والكراميل',
+ 'Café selection: babka, loaf cakes & mini cakes': 'تشكيلة المقهى: بابكا، وكيك القوالب، والكيك الصغير',
+ 'Caramel layer cake, cross-section': 'كيك الكراميل بالطبقات، مقطع عرضي', 'Pistachio cookie': 'كوكيز الفستق',
+ 'Red velvet cookie': 'كوكيز الريد فيلفت', 'Raspberry & white chocolate cookie': 'كوكيز التوت الأحمر والشوكولاتة البيضاء',
+ 'Coconut chocolate-chip cookie': 'كوكيز رقائق الشوكولاتة بجوز الهند', 'Rainbow sprinkle cookie': 'كوكيز الحبيبات الملونة',
+ 'Classic chocolate-chip cookie': 'كوكيز رقائق الشوكولاتة الكلاسيكي', 'Loaf cakes, chocolate mini cakes & fruit tartlet': 'كيك القوالب، وكيك الشوكولاتة الصغير، وتارت الفاكهة',
+ 'Greek yogurt, granola & berry bowl': 'وعاء الزبادي اليوناني مع الجرانولا والتوت',
  'Viennoiserie': 'معجنات مورّقة', 'Silicone-mould dessert': 'حلوى بقالب سيليكون', 'Bi-colour croissant': 'كرواسون ثنائي اللون',
- 'Individual dessert': 'حلوى فردية', 'Pain au chocolat': 'بان أو شوكولا', 'Entremet': 'أنتروميه', 'Modern pastry': 'حلويات حديثة',
+ 'Individual dessert': 'حلوى فردية', 'Pain au chocolat': 'بان أو شوكولا', 'Entremet': 'أنتريميه', 'Modern pastry': 'حلويات حديثة',
  'Artisan bread': 'خبز حرفي', 'Character dessert': 'حلوى على شكل شخصية', 'American pastry': 'حلويات أمريكية', 'Croissant': 'كرواسون',
  'Sourdough': 'خبز الساوردو', 'Inside the character': 'المقطع الداخلي لحلوى الشخصية',
  'Butter croissants, three sizes': 'كرواسون بالزبدة بثلاثة أحجام', 'Croissant honeycomb crumb': 'لبّ الكرواسون الداخلي (بنية خلية النحل)',
@@ -227,9 +250,9 @@ CAP = {
  'Twisted bi-colour brioche': 'بريوش مجدول ثنائي اللون', 'Crescent viennoiserie': 'معجنات مورّقة على شكل هلال',
  'Fruit & pistachio danish bar': 'دانش مستطيل بالفواكه والفستق', 'Open-crumb sourdough': 'خبز ساوردو بلبّ هوائي مفتوح',
  'Laminated chocolate babka': 'بابكا الشوكولاتة بالعجين المورّق', 'Blue bi-colour croissants': 'كرواسون ثنائي اللون بالأزرق',
- 'Blueberry danish': 'دانش بالتوت الأزرق', 'Handbag entremet': 'أنتروميه على شكل حقيبة يد', 'Bear character dessert': 'حلوى على شكل دبّ',
- 'Red stiletto dessert': 'حلوى على شكل حذاء أحمر بكعب عالٍ', 'Spiked heart dessert': 'حلوى على شكل قلب شائك', 'Teal velvet entremet': 'أنتروميه مخملي فيروزي',
- 'Red heart entremet': 'أنتروميه على شكل قلب أحمر', 'Pistachio éclair': 'إكلير بالفستق', 'Chocolate spiral tartlets': 'تارتات صغيرة بدوّامات الشوكولاتة',
+ 'Blueberry danish': 'دانش بالتوت الأزرق', 'Handbag entremet': 'أنتريميه على شكل حقيبة يد', 'Bear character dessert': 'حلوى على شكل دبّ',
+ 'Red stiletto dessert': 'حلوى على شكل حذاء أحمر بكعب عالٍ', 'Spiked heart dessert': 'حلوى على شكل قلب شائك', 'Teal velvet entremet': 'أنتريميه مخملي فيروزي',
+ 'Red heart entremet': 'أنتريميه على شكل قلب أحمر', 'Pistachio éclair': 'إكلير بالفستق', 'Chocolate spiral tartlets': 'تارتات صغيرة بدوّامات الشوكولاتة',
  'Skateboard bunny dessert': 'حلوى على شكل أرنب فوق لوح تزلّج', 'Hazelnut chocolate log': 'حلوى جذع الشوكولاتة بالبندق',
  'Classic French Butter Croissant': 'كرواسون فرنسي كلاسيكي بالزبدة', 'Artisan Pain au Chocolat': 'بان أو شوكولا حرفي',
  'Smoked Salmon Benedict Croissant': 'كرواسون بنديكت بالسلمون المدخّن', 'Smoked Salmon & Scrambled Egg Croissant': 'كرواسون بالسلمون المدخّن والبيض المخفوق',
@@ -252,7 +275,7 @@ jobs_ar = [
  ['رئيس الطهاة', 'Dessert Rebels Indigo Beach Resort', f'جدة، {KSA}', 'مايو 2026 – حتى الآن',
   'أقود فريق المطبخ بالكامل وجميع عمليات الحلويات والمخبوزات: المعجنات المورّقة، والحلويات الحديثة، وإنتاج الإفطار، والقوائم الموسمية، وتدريب الفريق، وتكلفة الطعام، ومعايير HACCP.'],
  ['شيف دي بارتي أول (Senior CDP) – الحلويات والمخبوزات', 'Dessert Rebels Indigo Beach Resort', f'جدة، {KSA}', 'مايو 2025 – مايو 2026',
-  'قُدت الإنتاج اليومي للحلويات والمخبوزات، من الكرواسون والدانش والخبز الحرفي إلى الأنتروميه والتارت، وأشرفت على الطهاة المبتدئين.'],
+  'قُدت الإنتاج اليومي للحلويات والمخبوزات، من الكرواسون والدانش والخبز الحرفي إلى الأنتريميه والتارت، وأشرفت على الطهاة المبتدئين.'],
  ['شيف دي بارتي (CDP) – الحلويات والمخبوزات', "Mia's Kitchen", f'الرياض، {KSA}', 'أكتوبر 2024 – مايو 2025',
   'أدرت إنتاج العجين المورّق والمعجنات المورّقة والموس والتارت، وطوّرت وصفات جديدة وأشرفت على الموظفين المبتدئين.'],
  ['ديمي شيف دي بارتي (DCDP) – الحلويات والمخبوزات', 'BK Boutique', f'الرياض، {KSA}', 'أكتوبر 2022 – أكتوبر 2024',
