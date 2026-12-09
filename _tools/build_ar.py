@@ -31,7 +31,7 @@ R('<meta property="og:site_name" content="Chef Ariyan">', '<meta property="og:si
 R('<meta property="og:title" content="Chef Anisur Rahman Ariyan | Head Chef, Pastry &amp; Bakery">',
   '<meta property="og:title" content="الشيف أنيس الرحمن أريان | رئيس الطهاة – الحلويات والمخبوزات">')
 a = s.index('<meta property="og:description"'); b = s.index('>', a) + 1
-s = s[:a] + '<meta property="og:description" content="رئيس الطهاة في جدة، المملكة العربية السعودية. المعجنات المورّقة والحلويات الحديثة والإفطار. معرض أعمال يضم أكثر من 180 صورة، والسيرة الذاتية، والشهادات، والاستشارات.">' + s[b:]
+s = s[:a] + '<meta property="og:description" content="رئيس الطهاة في جدة، المملكة العربية السعودية. المعجنات المورّقة والحلويات الحديثة والإفطار. معرض أعمال يضم أكثر من 100 صورة، والسيرة الذاتية، والشهادات، والاستشارات.">' + s[b:]
 R('<meta property="og:locale" content="en_US">\n<meta property="og:locale:alternate" content="ar_SA">',
   '<meta property="og:locale" content="ar_SA">\n<meta property="og:locale:alternate" content="en_US">')
 # no automatic redirect on the Arabic page
