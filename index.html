@@ -261,21 +261,22 @@ a{color:inherit;text-decoration:none}
   <p>In the kitchen at Dessert Rebels, Jeddah.</p>
   <div class="khead"><span class="eyebrow">Behind the work</span><h2>The work, in motion</h2></div>
   <div class="vgrid">
-    <figure class="kv"><video src="vid/mango.mp4" poster="vid/mango.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Mango trompe-l'oeil dessert being glazed, sprayed and finished"></video><figcaption>Mango trompe-l’œil — glaze, spray, finish</figcaption></figure>
-    <figure class="kv"><video src="vid/cloud.mp4" poster="vid/cloud.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Cloud cake: cream poured over a brownie base, dusted and cut open"></video><figcaption>Cloud cake — pour, dust, cut</figcaption></figure>
-    <figure class="kv"><video src="vid/skull.mp4" poster="vid/skull.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Chocolate skull entremet being built, velvet-sprayed and cut"></video><figcaption>Skull entremet — insert, velvet, cut</figcaption></figure>
-    <figure class="kv"><video src="vid/velvet.mp4" poster="vid/velvet.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Fruit insert being spread, then a finished velvet entremet"></video><figcaption>Velvet entremet — insert and finish</figcaption></figure>
-    <figure class="kv"><video src="vid/croissant.mp4" poster="vid/croissant.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Croissant cut open to show its laminated layers"></video><figcaption>Croissant — the honeycomb inside</figcaption></figure>
-    <figure class="kv"><video src="vid/sourdough.mp4" poster="vid/sourdough.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Sourdough loaf cut open to show an open crumb"></video><figcaption>Sourdough — crust and open crumb</figcaption></figure>
+    <figure class="kv"><video poster="vid/mango.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Mango trompe-l'oeil dessert being glazed, sprayed and finished"></video><figcaption>Mango trompe-l’œil — glaze, spray, finish</figcaption></figure>
+    <figure class="kv"><video poster="vid/cloud.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Cloud cake: cream poured over a brownie base, dusted and cut open"></video><figcaption>Cloud cake — pour, dust, cut</figcaption></figure>
+    <figure class="kv"><video poster="vid/skull.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Chocolate skull entremet being built, velvet-sprayed and cut"></video><figcaption>Skull entremet — insert, velvet, cut</figcaption></figure>
+    <figure class="kv"><video poster="vid/velvet.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Fruit insert being spread, then a finished velvet entremet"></video><figcaption>Velvet entremet — insert and finish</figcaption></figure>
+    <figure class="kv"><video poster="vid/croissant.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Croissant cut open to show its laminated layers"></video><figcaption>Croissant — the honeycomb inside</figcaption></figure>
+    <figure class="kv"><video poster="vid/sourdough.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Sourdough loaf cut open to show an open crumb"></video><figcaption>Sourdough — crust and open crumb</figcaption></figure>
   </div>
 </section>
 <script>
-(()=>{const vs=[...document.querySelectorAll('.kv video')];if(!vs.length)return;
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData);
-if(still){vs.forEach(v=>v.removeAttribute('preload'));return}
-vs.forEach(v=>{v.muted=true;v.defaultMuted=true});
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{rootMargin:'120px 0px',threshold:.25});
-vs.forEach(v=>io.observe(v))})();
+(()=>{const vs=[...document.querySelectorAll('.kv video')];if(!vs.length||!('IntersectionObserver' in window))return;
+const c=navigator.connection||{};if(matchMedia('(prefers-reduced-motion: reduce)').matches||c.saveData)return;
+const small=innerWidth<=760||/(^|-)2g$/.test(c.effectiveType||'');
+const load=v=>{if(v.dataset.on)return;v.dataset.on=1;v.muted=true;v.defaultMuted=true;v.src=v.getAttribute('poster').replace(/\.webp$/,small?'-m.mp4':'.mp4');v.preload='auto';v.load()};
+const pre=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){load(e.target);pre.unobserve(e.target)}}),{rootMargin:'600px 0px'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){load(v);const p=v.play();p&&p.catch(()=>{})}else if(!v.paused)v.pause()}),{threshold:.2});
+vs.forEach(v=>{pre.observe(v);io.observe(v)})})();
 </script>
 
 <style>
