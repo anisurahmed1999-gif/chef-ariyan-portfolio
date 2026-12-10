@@ -261,22 +261,25 @@ a{color:inherit;text-decoration:none}
   <p>In the kitchen at Dessert Rebels, Jeddah.</p>
   <div class="khead"><span class="eyebrow">Behind the work</span><h2>The work, in motion</h2></div>
   <div class="vgrid">
-    <figure class="kv"><video poster="vid/mango.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Mango trompe-l'oeil dessert being glazed, sprayed and finished"></video><figcaption>Mango trompe-l’œil — glaze, spray, finish</figcaption></figure>
-    <figure class="kv"><video poster="vid/cloud.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Cloud cake: cream poured over a brownie base, dusted and cut open"></video><figcaption>Cloud cake — pour, dust, cut</figcaption></figure>
-    <figure class="kv"><video poster="vid/skull.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Chocolate skull entremet being built, velvet-sprayed and cut"></video><figcaption>Skull entremet — insert, velvet, cut</figcaption></figure>
-    <figure class="kv"><video poster="vid/velvet.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Fruit insert being spread, then a finished velvet entremet"></video><figcaption>Velvet entremet — insert and finish</figcaption></figure>
-    <figure class="kv"><video poster="vid/croissant.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Croissant cut open to show its laminated layers"></video><figcaption>Croissant — the honeycomb inside</figcaption></figure>
-    <figure class="kv"><video poster="vid/sourdough.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="Sourdough loaf cut open to show an open crumb"></video><figcaption>Sourdough — crust and open crumb</figcaption></figure>
+    <figure class="kv"><div class="kvw"><img src="vid/mango.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="vid/mango" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="Mango trompe-l'oeil dessert being glazed, sprayed and finished"></video></div><figcaption>Mango trompe-l’œil — glaze, spray, finish</figcaption></figure>
+    <figure class="kv"><div class="kvw"><img src="vid/cloud.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="vid/cloud" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="Cloud cake: cream poured over a brownie base, dusted and cut open"></video></div><figcaption>Cloud cake — pour, dust, cut</figcaption></figure>
+    <figure class="kv"><div class="kvw"><img src="vid/skull.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="vid/skull" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="Chocolate skull entremet being built, velvet-sprayed and cut"></video></div><figcaption>Skull entremet — insert, velvet, cut</figcaption></figure>
+    <figure class="kv"><div class="kvw"><img src="vid/velvet.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="vid/velvet" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="Fruit insert being spread, then a finished velvet entremet"></video></div><figcaption>Velvet entremet — insert and finish</figcaption></figure>
+    <figure class="kv"><div class="kvw"><img src="vid/croissant.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="vid/croissant" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="Croissant cut open to show its laminated layers"></video></div><figcaption>Croissant — the honeycomb inside</figcaption></figure>
+    <figure class="kv"><div class="kvw"><img src="vid/sourdough.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="vid/sourdough" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="Sourdough loaf cut open to show an open crumb"></video></div><figcaption>Sourdough — crust and open crumb</figcaption></figure>
   </div>
 </section>
 <script>
 (()=>{const vs=[...document.querySelectorAll('.kv video')];if(!vs.length||!('IntersectionObserver' in window))return;
 const c=navigator.connection||{};if(matchMedia('(prefers-reduced-motion: reduce)').matches||c.saveData)return;
 const small=innerWidth<=760||/(^|-)2g$/.test(c.effectiveType||'');
-const load=v=>{if(v.dataset.on)return;v.dataset.on=1;v.muted=true;v.defaultMuted=true;v.src=v.getAttribute('poster').replace(/\.webp$/,small?'-m.mp4':'.mp4');v.preload='auto';v.load()};
+const show=v=>v.classList.add('on');
+const load=v=>{if(v.dataset.on)return;v.dataset.on=1;v.muted=true;v.defaultMuted=true;v.setAttribute('muted','');v.addEventListener('playing',()=>show(v));v.addEventListener('timeupdate',()=>{if(v.currentTime>0.05)show(v)});v.src=v.dataset.v+(small?'-m.mp4':'.mp4');v.preload='auto';v.load()};
+const go=v=>{load(v);const p=v.play();p&&p.catch(()=>{})};
 const pre=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){load(e.target);pre.unobserve(e.target)}}),{rootMargin:'600px 0px'});
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){load(v);const p=v.play();p&&p.catch(()=>{})}else if(!v.paused)v.pause()}),{threshold:.2});
-vs.forEach(v=>{pre.observe(v);io.observe(v)})})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.dataset.vis=1;go(v)}else{v.dataset.vis='';if(!v.paused)v.pause()}}),{threshold:.2});
+vs.forEach(v=>{pre.observe(v);io.observe(v);v.addEventListener('canplay',()=>{if(v.dataset.vis&&v.paused)go(v)})});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach(v=>{if(v.dataset.vis&&v.paused)go(v)})})})();
 </script>
 
 <style>
@@ -288,7 +291,7 @@ vs.forEach(v=>{pre.observe(v);io.observe(v)})})();
 .kitchen>p{color:var(--dmute);font-size:14px;text-align:center;margin-top:12px}
 .khead{max-width:1100px;margin:clamp(40px,5vw,64px) auto 20px}.khead .eyebrow{color:var(--car)}.khead h2{color:var(--cream);margin:0}
 .vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1100px;margin:0 auto}
-.kv{margin:0}.kv video{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--choc2);pointer-events:none}
+.kv{margin:0}.kvw{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--choc2)}.kvw img,.kvw video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}.kvw video{opacity:0;transition:opacity .5s ease}.kvw video.on{opacity:1}
 .kv figcaption{color:var(--dmute);font-size:13.5px;line-height:1.4;padding-top:8px}
 @media(max-width:760px){.vgrid{grid-template-columns:repeat(2,1fr);gap:8px}.kv figcaption{font-size:12.5px}}
 .show figcaption{color:var(--dmute);font-size:14px;padding:12px max(5vw,18px);text-align:center}

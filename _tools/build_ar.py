@@ -66,7 +66,7 @@ for f in ['cv.pdf', 'bakery-portfolio-new.pdf', 'pastry-portfolio.pdf', 'Course-
     s = s.replace(f'href="{f}"', f'href="../{f}"')
 s = s.replace('href="Breakfast%20', 'href="../Breakfast%20')
 s = re.sub(r'src="img/', 'src="../img/', s)
-s = re.sub(r'(src|poster)="vid/', r'\1="../vid/', s)
+s = re.sub(r'(src|poster|data-v)="vid/', r'\1="../vid/', s)
 R("const P='';", "const P='../';")
 
 # ---------- nav ----------
