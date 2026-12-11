@@ -85,8 +85,8 @@ R('<p class="aka">Chef Ariyan Ahmed</p>', '<p class="aka">الشيف أريان 
 R('<b>Head Chef</b> — Pastry &amp; Bakery · Jeddah, Saudi Arabia', '<b>رئيس طهاة الحلويات والمخبوزات</b> · جدة، المملكة العربية السعودية')
 R('Trained by Dutch pastry chefs Peter Remmelzwaal &amp; Roel Wagenaar</p>',
   'تدرّبت على يد الشيف Peter Remmelzwaal والشيف Roel Wagenaar من هولندا</p>')
-R('Nearly ten years in hotel, resort and bakery kitchens across Saudi Arabia and Bangladesh. I lead pastry and bakery teams that deliver laminated viennoiserie, modern desserts and full breakfast service — consistently, every day.',
-  'خبرة تقارب عشر سنوات في مطابخ الفنادق والمنتجعات والمخابز في المملكة العربية السعودية وبنغلاديش. أقود فرق الحلويات والمخبوزات لتقديم المعجنات المورّقة (الفيينوازري) والحلويات الحديثة وخدمة إفطار متكاملة، بجودة ثابتة كل يوم.')
+R('Nearly ten years in hotel, resort and bakery kitchens across Saudi Arabia and Bangladesh. I lead a team of 12 chefs across pastry, bakery and breakfast — laminated viennoiserie, modern desserts and full breakfast service, with consistent quality every day.',
+  'خبرة تقارب عشر سنوات في مطابخ الفنادق والمنتجعات والمخابز في المملكة العربية السعودية وبنغلاديش. أقود فريقًا من 12 طاهيًا في أقسام الحلويات والمخبوزات والإفطار، لتقديم المعجنات المورّقة (الفيينوازري) والحلويات الحديثة وخدمة إفطار متكاملة، بجودة ثابتة كل يوم.')
 R('<a class="btn dark" href="../cv.pdf" download>Download CV</a></div>', '<a class="btn dark" href="../cv.pdf" download>السيرة الذاتية</a></div>')
 R('download>Download CV</a>', 'download>تحميل السيرة الذاتية</a>', 2)
 R('rel="noopener">WhatsApp</a>', 'rel="noopener">واتساب</a>', 2)
@@ -121,8 +121,8 @@ R('Showpiece finishing: sculpted character desserts and presentation', 'اللم
 
 # ---------- work ----------
 R('<h2>Selected work</h2>', '<h2>مختارات من أعمالي</h2>')
-R('All photos are my own work, from my own kitchens. Tap any image to view it large; swipe or use the arrows to browse.',
-  'جميع الصور لأعمالي الخاصة ومن مطابخي. اضغط على أي صورة لعرضها بحجم كبير، ثم اسحب أو استخدم الأسهم للتنقّل.')
+R('All photos are my own work from professional kitchens. Choose a category, or tap any photo to view it large.',
+  'جميع الصور من أعمالي الخاصة في مطابخ احترافية. اختر قسمًا، أو اضغط على أي صورة لعرضها بحجم أكبر.')
 R('Download full catalogues (PDF):', 'تحميل الكتالوجات الكاملة (PDF):')
 R('rel="noopener">Bakery</a>', 'rel="noopener">المخبوزات</a>')
 R('rel="noopener">Pastry</a>', 'rel="noopener">الحلويات</a>')
@@ -153,7 +153,7 @@ R('From trainer in Dhaka to head chef of a Jeddah resort — a steady climb thro
   'من مدرّب في دكا إلى رئيس طهاة في منتجع بجدة، مسيرة تصاعدية ثابتة في مطابخ المخبوزات والحلويات والإفطار.')
 R('<b>12</b><span>chefs in my team across bakery, pastry &amp; breakfast</span>', '<b>12</b><span>طاهيًا في فريقي بين أقسام المخبوزات والحلويات والإفطار</span>')
 R('<h3>Kitchen leadership</h3>', '<h3>قيادة المطبخ</h3>')
-R('<li>Food costing &amp; menu calories</li><li>Production planning &amp; ordering</li><li>Staff rota &amp; training</li><li>Recipe standards &amp; SOPs</li><li>Menu R&amp;D</li><li>Hygiene &amp; food safety (HACCP)</li>',
+R('<li>Food costing &amp; menu calorie calculations</li><li>Production planning &amp; ordering</li><li>Staff rota &amp; training</li><li>Recipe standards &amp; SOPs</li><li>Menu development &amp; R&amp;D</li><li>Hygiene &amp; food safety (HACCP)</li>',
   '<li>حساب تكلفة الطعام والسعرات الحرارية لأصناف القائمة</li><li>تخطيط الإنتاج وطلب المواد</li><li>جداول مناوبات الموظفين وتدريبهم</li><li>معايير الوصفات وإجراءات التشغيل القياسية</li><li>ابتكار قوائم الطعام وتطويرها</li><li>النظافة وسلامة الغذاء (HACCP)</li>')
 R('aria-expanded="false">Show full career</button>', 'aria-expanded="false">عرض المسيرة المهنية كاملة</button>')
 skills = [('Laminated dough', 'العجين المورّق'), ('Artisan bread', 'الخبز الحرفي'), ('Modern desserts', 'الحلويات الحديثة'),
@@ -174,17 +174,17 @@ R('>View certificate →</a>', '>عرض الشهادة ←</a>', 3)
 
 # ---------- consulting ----------
 R('<h2>Consulting</h2>', '<h2>الاستشارات</h2>')
-R('Hands-on projects for restaurants, hotels, cafés and bakeries. Based in Jeddah — on-site across Saudi Arabia, the Middle East and South Asia, including Bangladesh and India, and online anywhere. Scope, timeline and pricing are agreed after a first conversation.',
-  'مشاريع عملية للمطاعم والفنادق والمقاهي والمخابز. مقرّي في جدة، وأعمل ميدانيًا في المملكة العربية السعودية والشرق الأوسط وجنوب آسيا، بما في ذلك بنغلاديش والهند، وعن بُعد في أي مكان. نتّفق على نطاق العمل والجدول الزمني والأسعار بعد أول محادثة بيننا.')
+R('Hands-on projects for restaurants, hotels, cafés and bakeries. Based in Jeddah — on-site across Saudi Arabia, the Middle East and South Asia, including Bangladesh and India, subject to availability, and online where suitable. Scope, timeline and pricing are agreed after a first conversation.',
+  'مشاريع عملية للمطاعم والفنادق والمقاهي والمخابز. مقرّي في جدة، وأعمل ميدانيًا في المملكة العربية السعودية والشرق الأوسط وجنوب آسيا، بما في ذلك بنغلاديش والهند، حسب التوفّر، وعن بُعد عند الاقتضاء. نتّفق على نطاق العمل والجدول الزمني والأسعار بعد أول محادثة بيننا.')
 R('<small>2–7 days · on-site</small><h3>Recipe &amp; team training</h3>', '<small>من يومين إلى 7 أيام · في موقعك</small><h3>الوصفات وتدريب الفريق</h3>')
 R('<li>New signature items &amp; recipe handover</li><li>Hands-on training for your team</li><li>Recipe cards with exact weights</li>',
   '<li>أصناف مميّزة جديدة وتسليم الوصفات</li><li>تدريب عملي لفريقك</li><li>بطاقات وصفات بأوزان دقيقة</li>')
 R('<small>Flexible duration</small><h3>Menu development</h3>', '<small>مدة مرنة</small><h3>تطوير القوائم</h3>')
 R('<li>Bakery, pastry or breakfast menu</li><li>Recipe testing &amp; tasting</li><li>Food cost &amp; portion guidance</li>',
   '<li>قائمة مخبوزات أو حلويات أو إفطار</li><li>تجربة الوصفات وتذوّقها</li><li>إرشادات تكلفة الطعام وحجم الحصص</li>')
-R('<small>Project based</small><h3>Full setup &amp; pre-opening</h3>', '<small>حسب المشروع</small><h3>التجهيز الكامل وما قبل الافتتاح</h3>')
-R('<li>Kitchen layout &amp; workflow</li><li>Equipment &amp; smallwares list</li><li>Full menu, staff training, opening</li>',
-  '<li>تصميم المطبخ وسير العمل</li><li>قائمة المعدات والأدوات</li><li>قائمة طعام متكاملة، وتدريب الموظفين، والافتتاح</li>')
+R('<small>Project based</small><h3>Pre-opening support</h3>', '<small>حسب المشروع</small><h3>الدعم في مرحلة ما قبل الافتتاح</h3>')
+R('<li>Kitchen workflow &amp; equipment guidance</li><li>Menu development &amp; recipe standards</li><li>Team training &amp; opening support</li>',
+  '<li>إرشادات تنظيم سير العمل في المطبخ واختيار المعدات</li><li>تطوير قوائم الطعام وتوحيد معايير الوصفات</li><li>تدريب فريق العمل والدعم عند الافتتاح</li>')
 R('>Ask on WhatsApp</a>', '>استفسر عبر واتساب</a>', 4)
 R('<small>Online · by appointment</small><h3>Remote consulting</h3>', '<small>عبر الإنترنت · بموعد مسبق</small><h3>الاستشارات عن بُعد</h3>')
 R('<li>Menu &amp; recipe review</li><li>Recipe troubleshooting</li><li>Costing &amp; SOP guidance</li>',
@@ -192,13 +192,15 @@ R('<li>Menu &amp; recipe review</li><li>Recipe troubleshooting</li><li>Costing &
 R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Remote%20Consulting.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة الاستشارات عن بُعد.'))
 R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Recipe%20%26%20Team%20Training.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة الوصفات وتدريب الفريق.'))
 R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Menu%20Development.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة تطوير القوائم.'))
-R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20a%20Full%20Setup%20project.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن مشروع تجهيز كامل.'))
+R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Pre-opening%20Support.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة الدعم في مرحلة ما قبل الافتتاح.'))
 
 # ---------- about ----------
 R('alt="Chef Ariyan with his sculpted desserts at Dessert Rebels"', 'alt="الشيف أريان مع حلوياته المنحوتة في Dessert Rebels"')
 R('<h2>About me</h2>', '<h2>نبذة عني</h2>')
 R('“Pastry is where precision meets creativity. I love turning flour, butter and sugar into something guests remember — and teaching young chefs to do the same.”',
   '«في فنّ الحلويات تلتقي الدقة بالإبداع. أحبّ أن أحوّل الدقيق والزبدة والسكر إلى شيء يبقى في ذاكرة الضيوف، وأن أعلّم الطهاة الشباب أن يفعلوا الشيء نفسه.»')
+R('<p class="story2">I focus on developing my team, keeping product quality consistent and creating menus that work in a real kitchen.</p>',
+  '<p class="story2">أحرص على تطوير فريقي، والحفاظ على ثبات جودة المنتجات، وابتكار قوائم طعام تناسب العمل الفعلي في المطبخ.</p>')
 R('<small>Nationality</small><b>Bangladeshi</b>', '<small>الجنسية</small><b>بنغلاديشي</b>')
 R('<small>Based in</small><b>Jeddah, Saudi Arabia</b>', '<small>مكان الإقامة</small><b>جدة، المملكة العربية السعودية</b>')
 R('<small>Languages</small><b>Bengali, English, Arabic, Hindi, Urdu</b>', '<small>اللغات</small><b>البنغالية، الإنجليزية، العربية، الهندية، الأردية</b>')
