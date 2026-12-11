@@ -52,6 +52,7 @@ a{color:inherit;text-decoration:none}
 .demo{font-size:13px;color:var(--mute);margin-top:12px;font-style:italic}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
@@ -260,6 +261,7 @@ a{color:inherit;text-decoration:none}
   </div>
   <p>داخل المطبخ في Dessert Rebels، جدة.</p>
   <div class="khead"><span class="eyebrow">خلف الكواليس</span><h2>العمل خطوة بخطوة</h2></div>
+  <p class="swipe" aria-hidden="true">اسحب لرؤية المزيد ←</p>
   <div class="vgrid">
     <figure class="kv"><div class="kvw"><img src="../vid/mango.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="../vid/mango" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="حلوى المانجو بأسلوب الخداع البصري أثناء التغطية اللامعة والرشّ واللمسات الأخيرة"></video></div><figcaption>مانجو بأسلوب الخداع البصري — تغطية لامعة، رشّ، لمسة أخيرة</figcaption></figure>
     <figure class="kv"><div class="kvw"><img src="../vid/cloud.webp" alt="" loading="lazy" decoding="async" width="720" height="900"><video data-v="../vid/cloud" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture aria-label="كيكة السحاب: سكب الكريمة فوق قاعدة براوني، ثم نثر سكر البودرة والتقطيع"></video></div><figcaption>كيكة السحاب — سكب، نثر، تقطيع</figcaption></figure>
@@ -370,6 +372,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
   <div class="wrap">
     <h2>الاستشارات</h2>
     <p class="lead">مشاريع عملية للمطاعم والفنادق والمقاهي والمخابز. مقرّي في جدة، وأعمل ميدانيًا في المملكة العربية السعودية والشرق الأوسط وجنوب آسيا، بما في ذلك بنغلاديش والهند، حسب التوفّر، وعن بُعد عند الاقتضاء. نتّفق على نطاق العمل والجدول الزمني والأسعار بعد أول محادثة بيننا.</p>
+    <p class="swipe" aria-hidden="true">اسحب لرؤية المزيد ←</p>
     <div class="pk">
       <div class="p"><small>من يومين إلى 7 أيام · في موقعك</small><h3>الوصفات وتدريب الفريق</h3><ul><li>أصناف مميّزة جديدة وتسليم الوصفات</li><li>تدريب عملي لفريقك</li><li>بطاقات وصفات بأوزان دقيقة</li></ul><a class="btn line" href="https://wa.me/966580369396?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B4%D9%8A%D9%81%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%86%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%88%D8%B5%D9%81%D8%A7%D8%AA%20%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%20%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82." target="_blank" rel="noopener">استفسر عبر واتساب</a></div>
       <div class="p feat"><small>مدة مرنة</small><h3>تطوير القوائم</h3><ul><li>قائمة مخبوزات أو حلويات أو إفطار</li><li>تجربة الوصفات وتذوّقها</li><li>إرشادات تكلفة الطعام وحجم الحصص</li></ul><a class="btn dark" href="https://wa.me/966580369396?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B4%D9%8A%D9%81%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%86%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85." target="_blank" rel="noopener">استفسر عبر واتساب</a></div>
@@ -530,6 +533,52 @@ const tb=$('#tlbtn'),lbl=()=>L.more;
 tb.textContent=lbl();
 tb.addEventListener('click',()=>{const o=tb.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.job').forEach((el,i)=>{if(i>1)el.classList.toggle('hide',!o)});tb.setAttribute('aria-expanded',o);tb.textContent=o?L.less:lbl();if(!o)$('#experience').scrollIntoView({behavior:'smooth'})});
 }
+</script>
+<style id="mobile-refine">
+/* entrance motion (all screens, very light) */
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.js .hero .wrap>div>*{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+.js .hero .wrap>div>*:nth-child(2){animation-delay:.06s}.js .hero .wrap>div>*:nth-child(3){animation-delay:.12s}
+.js .hero .wrap>div>*:nth-child(4){animation-delay:.18s}.js .hero .wrap>div>*:nth-child(5){animation-delay:.24s}
+.js .hero .wrap>div>*:nth-child(6){animation-delay:.3s}.js .hero .wrap>div>*:nth-child(7){animation-delay:.36s}
+.js .hero .frame{animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .hero .wrap>div>*,.js .hero .frame{animation:none}.js .rv{opacity:1;transform:none;transition:none}}
+.swipe{display:none}
+/* phones only */
+@media(max-width:700px){
+ .hero .frame{aspect-ratio:1/1;max-width:none}
+ .hero .frame img{object-position:50% 18%}
+ .glance{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .g{padding:14px 8px 14px 0;border-inline-start:0}
+ .g b{font-size:21px}.g small{font-size:11.5px}.g span{font-size:12px;line-height:1.35;display:block}
+ .lead-ph img:not(.ph1),.lead-ph figcaption+img+figcaption{display:none}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .tile{aspect-ratio:1/1}.tile .cap{display:none}
+ .swipe{display:block;font-size:12.5px;letter-spacing:.04em;color:var(--mute);margin:-6px 0 10px}
+ .kitchen .swipe{color:var(--dmute)}
+ .vgrid,.pk{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px);scroll-padding-inline:max(5vw,18px)}
+ .vgrid::-webkit-scrollbar,.pk::-webkit-scrollbar{display:none}
+ .vgrid .kv{flex:0 0 64%;scroll-snap-align:start}
+ .pk .p{flex:0 0 84%;scroll-snap-align:start}
+ .cert{padding:18px 20px;gap:4px}
+ .certs{gap:10px}
+ .khead{margin-top:36px}
+ .g:nth-child(n+4){display:none}
+ .skills{display:none}
+ .sp{padding:18px 0}
+ .abimg{aspect-ratio:16/10;margin-bottom:20px}
+ main{display:flex;flex-direction:column}
+ #consulting{order:1}
+ #experience,#certificates,#about,#contact{order:2}
+}
+</style>
+<script>
+(()=>{if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
+document.querySelectorAll('main > section:not(.hero) .wrap > *, .kitchen > *, main > figure.show').forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)return;e.classList.add('rv');io.observe(e)});
+})();
 </script>
 <style>
 body{font-family:'IBM Plex Sans Arabic','Inter',system-ui,sans-serif;line-height:1.85}

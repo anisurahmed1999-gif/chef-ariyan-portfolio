@@ -186,6 +186,7 @@ R('<small>Project based</small><h3>Pre-opening support</h3>', '<small>حسب ا�
 R('<li>Kitchen workflow &amp; equipment guidance</li><li>Menu development &amp; recipe standards</li><li>Team training &amp; opening support</li>',
   '<li>إرشادات تنظيم سير العمل في المطبخ واختيار المعدات</li><li>تطوير قوائم الطعام وتوحيد معايير الوصفات</li><li>تدريب فريق العمل والدعم عند الافتتاح</li>')
 R('>Ask on WhatsApp</a>', '>استفسر عبر واتساب</a>', 4)
+R('<p class="swipe" aria-hidden="true">Swipe to see more →</p>', '<p class="swipe" aria-hidden="true">اسحب لرؤية المزيد ←</p>', 2)
 R('<small>Online · by appointment</small><h3>Remote consulting</h3>', '<small>عبر الإنترنت · بموعد مسبق</small><h3>الاستشارات عن بُعد</h3>')
 R('<li>Menu &amp; recipe review</li><li>Recipe troubleshooting</li><li>Costing &amp; SOP guidance</li>',
   '<li>مراجعة القوائم والوصفات</li><li>حلّ مشكلات الوصفات</li><li>إرشادات حساب التكاليف وإجراءات التشغيل القياسية</li>')
