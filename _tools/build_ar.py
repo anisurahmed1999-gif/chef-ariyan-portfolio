@@ -22,14 +22,14 @@ PHONE = '+966 58 036 9396'
 # ---------- <html>, head, fonts ----------
 R('<html lang="en">', '<html lang="ar" dir="rtl">')
 a = s.index('<title>'); b = s.index('<link rel="icon"')
-s = s[:a] + '''<title>الشيف أنيس الرحمن أريان | رئيس الطهاة – الحلويات والمخبوزات · جدة</title>
-<meta name="description" content="الشيف أنيس الرحمن أريان (أريان أحمد)، رئيس الطهاة للحلويات والمخبوزات في جدة، المملكة العربية السعودية. خبرة تقارب 10 سنوات في المعجنات المورّقة والخبز الحرفي والحلويات الحديثة وإفطار الفنادق. تدرّب على يد طهاة حلويات من هولندا. متاح لفرص عمل جديدة وللاستشارات.">
+s = s[:a] + '''<title>الشيف أنيس الرحمن أريان | رئيس طهاة الحلويات والمخبوزات · جدة</title>
+<meta name="description" content="الشيف أنيس الرحمن أريان (أريان أحمد)، رئيس طهاة الحلويات والمخبوزات في جدة، المملكة العربية السعودية. خبرة تقارب 10 سنوات في المعجنات المورّقة والخبز الحرفي والحلويات الحديثة وإفطار الفنادق. تدرّب على يد طهاة حلويات من هولندا. متاح لفرص عمل جديدة وللاستشارات.">
 ''' + s[b:]
 R('<link rel="canonical" href="https://chefariyan.com/">', '<link rel="canonical" href="https://chefariyan.com/ar/">')
 R('<meta property="og:url" content="https://chefariyan.com/">', '<meta property="og:url" content="https://chefariyan.com/ar/">')
 R('<meta property="og:site_name" content="Chef Ariyan">', '<meta property="og:site_name" content="الشيف أريان">')
 R('<meta property="og:title" content="Chef Anisur Rahman Ariyan | Head Chef, Pastry &amp; Bakery">',
-  '<meta property="og:title" content="الشيف أنيس الرحمن أريان | رئيس الطهاة – الحلويات والمخبوزات">')
+  '<meta property="og:title" content="الشيف أنيس الرحمن أريان | رئيس طهاة الحلويات والمخبوزات">')
 a = s.index('<meta property="og:description"'); b = s.index('>', a) + 1
 s = s[:a] + '<meta property="og:description" content="رئيس الطهاة في جدة، المملكة العربية السعودية. المعجنات المورّقة والحلويات الحديثة والإفطار. معرض أعمال يضم أكثر من 100 صورة، والسيرة الذاتية، والشهادات، والاستشارات.">' + s[b:]
 R('<meta property="og:locale" content="en_US">\n<meta property="og:locale:alternate" content="ar_SA">',
@@ -41,7 +41,7 @@ s = s[:a] + s[b:]
 a = s.index('<script type="application/ld+json">'); b = s.index('</script>', a) + 9
 ld = json.loads(s[a + len('<script type="application/ld+json">'):b - 9])
 ld.update({"name": "أنيس الرحمن أريان", "alternateName": ["Anisur Rahman Ariyan", "أريان أحمد", "Ariyan Ahmed"],
-           "jobTitle": "رئيس الطهاة – الحلويات والمخبوزات", "nationality": "بنغلاديشي",
+           "jobTitle": "رئيس طهاة الحلويات والمخبوزات", "nationality": "بنغلاديشي",
            "url": "https://chefariyan.com/ar/", "knowsLanguage": ["البنغالية", "الإنجليزية", "العربية", "الهندية", "الأردية"]})
 ld["address"]["addressLocality"] = "جدة"
 s = s[:a] + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>' + s[b:]
@@ -82,7 +82,7 @@ R('aria-label="Open menu"', 'aria-label="فتح القائمة"')
 R('<i></i>Open to new roles &amp; consulting projects', '<i></i>متاح لفرص عمل جديدة ومشاريع استشارية')
 R('<h1>Anisur Rahman Ariyan</h1>', '<h1>أنيس الرحمن أريان</h1>')
 R('<p class="aka">Chef Ariyan Ahmed</p>', '<p class="aka">الشيف أريان أحمد</p>')
-R('<b>Head Chef</b> — Pastry &amp; Bakery · Jeddah, Saudi Arabia', '<b>رئيس الطهاة</b> — الحلويات والمخبوزات · جدة، المملكة العربية السعودية')
+R('<b>Head Chef</b> — Pastry &amp; Bakery · Jeddah, Saudi Arabia', '<b>رئيس طهاة الحلويات والمخبوزات</b> · جدة، المملكة العربية السعودية')
 R('Trained by Dutch pastry chefs Peter Remmelzwaal &amp; Roel Wagenaar</p>',
   'تدرّبت على يد الشيف Peter Remmelzwaal والشيف Roel Wagenaar من هولندا</p>')
 R('Nearly ten years in hotel, resort and bakery kitchens across Saudi Arabia and Bangladesh. I lead pastry and bakery teams that deliver laminated viennoiserie, modern desserts and full breakfast service — consistently, every day.',
@@ -154,7 +154,7 @@ R('From trainer in Dhaka to head chef of a Jeddah resort — a steady climb thro
 R('<b>12</b><span>chefs in my team across bakery, pastry &amp; breakfast</span>', '<b>12</b><span>طاهيًا في فريقي بين أقسام المخبوزات والحلويات والإفطار</span>')
 R('<h3>Kitchen leadership</h3>', '<h3>قيادة المطبخ</h3>')
 R('<li>Food costing &amp; menu calories</li><li>Production planning &amp; ordering</li><li>Staff rota &amp; training</li><li>Recipe standards &amp; SOPs</li><li>Menu R&amp;D</li><li>Hygiene &amp; food safety (HACCP)</li>',
-  '<li>حساب تكلفة الطعام والسعرات الحرارية لأصناف القائمة</li><li>تخطيط الإنتاج وطلب المواد</li><li>جداول مناوبات الموظفين وتدريبهم</li><li>معايير الوصفات وإجراءات التشغيل القياسية</li><li>تطوير القوائم</li><li>النظافة وسلامة الغذاء (HACCP)</li>')
+  '<li>حساب تكلفة الطعام والسعرات الحرارية لأصناف القائمة</li><li>تخطيط الإنتاج وطلب المواد</li><li>جداول مناوبات الموظفين وتدريبهم</li><li>معايير الوصفات وإجراءات التشغيل القياسية</li><li>ابتكار قوائم الطعام وتطويرها</li><li>النظافة وسلامة الغذاء (HACCP)</li>')
 R('aria-expanded="false">Show full career</button>', 'aria-expanded="false">عرض المسيرة المهنية كاملة</button>')
 skills = [('Laminated dough', 'العجين المورّق'), ('Artisan bread', 'الخبز الحرفي'), ('Modern desserts', 'الحلويات الحديثة'),
           ('Silicone moulds', 'قوالب السيليكون'), ('Breakfast buffet', 'بوفيه الإفطار'), ('Recipe development', 'تطوير الوصفات'),
@@ -215,7 +215,7 @@ R('<small>Email</small><b>', '<small>البريد الإلكتروني</small><b
 R('<small>Instagram</small><b>', '<small>إنستغرام</small><b dir="ltr">')
 R('<small>LinkedIn</small><b>Anisur Rahman Ariyan</b>', '<small>لينكدإن</small><b>أنيس الرحمن أريان</b>')
 R('© 2026 Chef Anisur Rahman Ariyan · Head Chef, Pastry &amp; Bakery · Jeddah, Saudi Arabia',
-  '© 2026 الشيف أنيس الرحمن أريان · رئيس الطهاة، الحلويات والمخبوزات · جدة، المملكة العربية السعودية')
+  '© 2026 الشيف أنيس الرحمن أريان · رئيس طهاة الحلويات والمخبوزات · جدة، المملكة العربية السعودية')
 
 # ---------- script: labels, photo captions, career ----------
 R("const L={cats:[['all','All'],['pastry','Pastry'],['cafe','Cakes & Cookies'],['bakery','Bakery'],['breakfast','Breakfast']],desc:{all:'A quick look across everything I make. Choose a tab to focus.',bakery:'Croissants, bi-colour viennoiserie, brioche, sourdough and artisan bread.',pastry:'Modern French pastry: entremets, glazed and sculpted showpiece desserts.',cafe:'Everyday café favourites: San Sebastian cheesecakes, layer cakes, loaf cakes and cookies.',breakfast:'Hotel breakfast: viennoiserie, egg dishes, tartines and bowls.'},kn:{bakery:'bakery',pastry:'pastry',cafe:'cake & cookie',breakfast:'breakfast'},open:'Open',fewer:'Show fewer',all:(n,k)=>`View all ${n}${k==='all'?'':' '+L.kn[k]} photos`,pos:(i,n)=>`${i} / ${n}`,more:'Show full career (5 more roles)',less:'Show less'};",
