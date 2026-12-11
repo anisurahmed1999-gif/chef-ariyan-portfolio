@@ -67,6 +67,7 @@ a{color:inherit;text-decoration:none}
 .lang{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--dline);border-radius:2px;color:var(--cream);font-size:15px;font-family:'IBM Plex Sans Arabic','Inter',sans-serif;white-space:nowrap}.lang:hover{border-color:var(--car);color:var(--car)}
 .burger{display:none;margin-inline-start:10px;width:44px;height:44px;border:1px solid var(--dline);background:none;color:var(--cream);border-radius:2px}
 @media(max-width:1100px){.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--choc);border-bottom:1px solid var(--dline)}.links.open{display:flex}.links a{padding:15px max(5vw,18px);border-top:1px solid var(--dline);color:var(--cream)}.burger{display:grid;place-items:center}.lang{margin-inline-start:auto}.nav .cta{display:none}}
+@media(min-width:1101px){.links a[href="#contact"]{display:none}}
 </style>
 <header class="nav">
   <div class="wrap">
@@ -116,7 +117,7 @@ a{color:inherit;text-decoration:none}
       <div class="acts">
         <a class="btn dark" href="cv.pdf" download>Download CV</a>
         <a class="btn line" href="https://wa.me/966580369396" target="_blank" rel="noopener">WhatsApp</a>
-        <a class="btn line" href="#work">View my work</a>
+        <a class="btn line" href="#consulting">Request consultation</a>
       </div>
     </div>
     <div class="frame" aria-label="Chef portrait">
@@ -167,11 +168,10 @@ a{color:inherit;text-decoration:none}
     <div>
       <span class="eyebrow">Professional training</span>
       <h2>Trained by European pastry chefs</h2>
-      <p>At Dessert Rebels I trained hands-on in viennoiserie and modern desserts with pastry chefs from the Netherlands and Sri Lanka. Much of the work in my portfolio, from bi-colour croissants to sculpted showpiece desserts, grew out of this training.</p>
+      <p>At Dessert Rebels I trained hands-on in viennoiserie and modern desserts with two Dutch pastry chefs. Much of the work in my portfolio, from bi-colour croissants to sculpted showpiece desserts, grew out of this training.</p>
       <div class="mentors">
         <a class="m" href="https://www.instagram.com/roel_wagenaar" target="_blank" rel="noopener"><small>Netherlands</small><b>Chef Roel Wagenaar</b><span>Viennoiserie expert · international masterclasses · owner of Holy Sweets</span></a>
         <a class="m" href="https://www.instagram.com/peterremmelzwaal" target="_blank" rel="noopener"><small>Netherlands</small><b>Chef Peter Remmelzwaal</b><span>Sweet chef at Veliche Gourmet · member of the Dutch Pastry Team</span></a>
-        <a class="m" href="https://www.instagram.com/rajive_patisserie" target="_blank" rel="noopener"><small>Sri Lanka</small><b>Chef Rajive Imesh Herath</b><span>Pastry chef</span></a>
       </div>
       <ul class="learn">
         <li><em>I.</em>Viennoiserie &amp; lamination: croissant, bi-colour and laminated doughs</li>
@@ -313,6 +313,10 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
   <div class="wrap">
     <h2>Experience</h2>
     <p class="lead">From trainer in Dhaka to head chef of a Jeddah resort — a steady climb through bakery, pastry and breakfast kitchens.</p>
+    <div class="lead-k">
+      <div class="lk-n"><b>12</b><span>chefs in my team across bakery, pastry &amp; breakfast</span></div>
+      <div class="lk-t"><h3>Kitchen leadership</h3><ul><li>Food costing &amp; menu calories</li><li>Production planning &amp; ordering</li><li>Staff rota &amp; training</li><li>Recipe standards &amp; SOPs</li><li>Menu R&amp;D</li><li>Hygiene &amp; food safety (HACCP)</li></ul></div>
+    </div>
     <div class="tl" id="tl"></div>
     <button class="btn line toggle" id="tlbtn" aria-expanded="false">Show full career</button>
     <div class="skills">
@@ -322,6 +326,13 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 </section>
 
 <style>
+.lead-k{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);border:1px solid var(--line);background:var(--paper);margin:0 0 34px}
+.lk-n{padding:26px 28px;border-inline-end:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.lk-n b{flex:none;font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-weight:600;color:var(--ink)}.lk-n span{color:var(--mute);font-size:15px;margin-top:6px}
+.lk-t{padding:24px 28px}.lk-t h3{font-size:26px;margin-bottom:10px}
+.lk-t ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;font-size:15px;color:var(--mute)}
+.lk-t li{padding-inline-start:16px;position:relative}.lk-t li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:6px;height:6px;background:var(--acc);border-radius:50%}
+@media(max-width:700px){.lead-k{grid-template-columns:1fr}.lk-n{border-inline-end:0;border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:16px}.lk-n b{font-size:52px}.lk-t ul{grid-template-columns:1fr}}
 .certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .cert{background:var(--bg);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:8px}
 .cert small{color:var(--acc);font-size:13px;font-weight:500}
@@ -344,7 +355,9 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 </section>
 
 <style>
-.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pk .p{padding:24px}.pk .p h3{font-size:25px}
+@media(max-width:1100px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .p{border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:8px}
 .p.feat{border-color:var(--ink);background:var(--paper)}
 .p small{color:var(--acc);font-size:13px;font-weight:500}
@@ -356,11 +369,12 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 <section class="band" id="consulting">
   <div class="wrap">
     <h2>Consulting</h2>
-    <p class="lead">Short, hands-on projects for restaurants, hotels, cafés and bakeries across the Middle East, Europe and beyond. Pricing on request, based on scope and duration.</p>
+    <p class="lead">Hands-on projects for restaurants, hotels, cafés and bakeries. Based in Jeddah — on-site across Saudi Arabia, the Middle East and South Asia, including Bangladesh and India, and online anywhere. Scope, timeline and pricing are agreed after a first conversation.</p>
     <div class="pk">
       <div class="p"><small>2–7 days · on-site</small><h3>Recipe &amp; team training</h3><ul><li>New signature items &amp; recipe handover</li><li>Hands-on training for your team</li><li>Recipe cards with exact weights</li></ul><a class="btn line" href="https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Recipe%20%26%20Team%20Training." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
       <div class="p feat"><small>Flexible duration</small><h3>Menu development</h3><ul><li>Bakery, pastry or breakfast menu</li><li>Recipe testing &amp; tasting</li><li>Food cost &amp; portion guidance</li></ul><a class="btn dark" href="https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Menu%20Development." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
       <div class="p"><small>Project based</small><h3>Full setup &amp; pre-opening</h3><ul><li>Kitchen layout &amp; workflow</li><li>Equipment &amp; smallwares list</li><li>Full menu, staff training, opening</li></ul><a class="btn line" href="https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20a%20Full%20Setup%20project." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+      <div class="p"><small>Online · by appointment</small><h3>Remote consulting</h3><ul><li>Menu &amp; recipe review</li><li>Recipe troubleshooting</li><li>Costing &amp; SOP guidance</li></ul><a class="btn line" href="https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Remote%20Consulting." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
     </div>
   </div>
 </section>
@@ -381,7 +395,6 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
     <div class="facts">
       <div class="f"><small>Nationality</small><b>Bangladeshi</b></div>
       <div class="f"><small>Based in</small><b>Jeddah, Saudi Arabia</b></div>
-      <div class="f"><small>Marital status</small><b>Married</b></div>
       <div class="f"><small>Languages</small><b>Bengali, English, Arabic, Hindi, Urdu</b></div>
       <div class="f"><small>In the industry</small><b>Since 2017</b></div>
       <div class="f"><small>Open to</small><b>New roles &amp; consulting</b></div>

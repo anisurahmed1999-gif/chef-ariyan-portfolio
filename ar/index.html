@@ -67,6 +67,7 @@ a{color:inherit;text-decoration:none}
 .lang{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--dline);border-radius:2px;color:var(--cream);font-size:15px;font-family:'IBM Plex Sans Arabic','Inter',sans-serif;white-space:nowrap}.lang:hover{border-color:var(--car);color:var(--car)}
 .burger{display:none;margin-inline-start:10px;width:44px;height:44px;border:1px solid var(--dline);background:none;color:var(--cream);border-radius:2px}
 @media(max-width:1100px){.links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--choc);border-bottom:1px solid var(--dline)}.links.open{display:flex}.links a{padding:15px max(5vw,18px);border-top:1px solid var(--dline);color:var(--cream)}.burger{display:grid;place-items:center}.lang{margin-inline-start:auto}.nav .cta{display:none}}
+@media(min-width:1101px){.links a[href="#contact"]{display:none}}
 </style>
 <header class="nav">
   <div class="wrap">
@@ -116,7 +117,7 @@ a{color:inherit;text-decoration:none}
       <div class="acts">
         <a class="btn dark" href="../cv.pdf" download>تحميل السيرة الذاتية</a>
         <a class="btn line" href="https://wa.me/966580369396" target="_blank" rel="noopener">واتساب</a>
-        <a class="btn line" href="#work">شاهد أعمالي</a>
+        <a class="btn line" href="#consulting">اطلب استشارة</a>
       </div>
     </div>
     <div class="frame" aria-label="صورة الشيف">
@@ -167,11 +168,10 @@ a{color:inherit;text-decoration:none}
     <div>
       <span class="eyebrow">تدريب احترافي</span>
       <h2>تدرّبت على يد طهاة حلويات أوروبيين</h2>
-      <p>في Dessert Rebels تلقّيت تدريبًا عمليًا في المعجنات المورّقة والحلويات الحديثة على يد طهاة حلويات من هولندا وسريلانكا. وكثير من أعمالي، من الكرواسون ثنائي اللون إلى الحلويات المنحوتة الاستعراضية، ثمرة هذا التدريب.</p>
+      <p>في Dessert Rebels تلقّيت تدريبًا عمليًا في المعجنات المورّقة والحلويات الحديثة على يد اثنين من طهاة الحلويات الهولنديين. وكثير من أعمالي، من الكرواسون ثنائي اللون إلى الحلويات المنحوتة الاستعراضية، ثمرة هذا التدريب.</p>
       <div class="mentors">
         <a class="m" href="https://www.instagram.com/roel_wagenaar" target="_blank" rel="noopener"><small>هولندا</small><b>الشيف Roel Wagenaar</b><span>خبير المعجنات المورّقة · يقدّم دورات احترافية دولية · مالك Holy Sweets</span></a>
         <a class="m" href="https://www.instagram.com/peterremmelzwaal" target="_blank" rel="noopener"><small>هولندا</small><b>الشيف Peter Remmelzwaal</b><span>شيف حلويات في Veliche Gourmet · عضو المنتخب الهولندي للحلويات</span></a>
-        <a class="m" href="https://www.instagram.com/rajive_patisserie" target="_blank" rel="noopener"><small>سريلانكا</small><b>الشيف Rajive Imesh Herath</b><span>شيف حلويات</span></a>
       </div>
       <ul class="learn">
         <li><em>1.</em>المعجنات المورّقة والتوريق: الكرواسون، والعجين ثنائي اللون، والعجائن المورّقة</li>
@@ -313,6 +313,10 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
   <div class="wrap">
     <h2>الخبرات العملية</h2>
     <p class="lead">من مدرّب في دكا إلى رئيس طهاة في منتجع بجدة، مسيرة تصاعدية ثابتة في مطابخ المخبوزات والحلويات والإفطار.</p>
+    <div class="lead-k">
+      <div class="lk-n"><b>12</b><span>طاهيًا في فريقي بين أقسام المخبوزات والحلويات والإفطار</span></div>
+      <div class="lk-t"><h3>قيادة المطبخ</h3><ul><li>حساب تكلفة الطعام والسعرات الحرارية لأصناف القائمة</li><li>تخطيط الإنتاج وطلب المواد</li><li>جداول مناوبات الموظفين وتدريبهم</li><li>معايير الوصفات وإجراءات التشغيل القياسية</li><li>تطوير القوائم</li><li>النظافة وسلامة الغذاء (HACCP)</li></ul></div>
+    </div>
     <div class="tl" id="tl"></div>
     <button class="btn line toggle" id="tlbtn" aria-expanded="false">عرض المسيرة المهنية كاملة</button>
     <div class="skills">
@@ -322,6 +326,13 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 </section>
 
 <style>
+.lead-k{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);border:1px solid var(--line);background:var(--paper);margin:0 0 34px}
+.lk-n{padding:26px 28px;border-inline-end:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.lk-n b{flex:none;font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-weight:600;color:var(--ink)}.lk-n span{color:var(--mute);font-size:15px;margin-top:6px}
+.lk-t{padding:24px 28px}.lk-t h3{font-size:26px;margin-bottom:10px}
+.lk-t ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;font-size:15px;color:var(--mute)}
+.lk-t li{padding-inline-start:16px;position:relative}.lk-t li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:6px;height:6px;background:var(--acc);border-radius:50%}
+@media(max-width:700px){.lead-k{grid-template-columns:1fr}.lk-n{border-inline-end:0;border-bottom:1px solid var(--line);flex-direction:row;align-items:center;gap:16px}.lk-n b{font-size:52px}.lk-t ul{grid-template-columns:1fr}}
 .certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .cert{background:var(--bg);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:8px}
 .cert small{color:var(--acc);font-size:13px;font-weight:500}
@@ -344,7 +355,9 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 </section>
 
 <style>
-.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pk .p{padding:24px}.pk .p h3{font-size:25px}
+@media(max-width:1100px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .p{border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:8px}
 .p.feat{border-color:var(--ink);background:var(--paper)}
 .p small{color:var(--acc);font-size:13px;font-weight:500}
@@ -356,11 +369,12 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 <section class="band" id="consulting">
   <div class="wrap">
     <h2>الاستشارات</h2>
-    <p class="lead">مشاريع قصيرة وعملية للمطاعم والفنادق والمقاهي والمخابز في الشرق الأوسط وأوروبا وخارجهما. الأسعار عند الطلب، بحسب نطاق العمل ومدته.</p>
+    <p class="lead">مشاريع عملية للمطاعم والفنادق والمقاهي والمخابز. مقرّي في جدة، وأعمل ميدانيًا في المملكة العربية السعودية والشرق الأوسط وجنوب آسيا، بما في ذلك بنغلاديش والهند، وعن بُعد في أي مكان. نتّفق على نطاق العمل والجدول الزمني والأسعار بعد أول محادثة بيننا.</p>
     <div class="pk">
       <div class="p"><small>من يومين إلى 7 أيام · في موقعك</small><h3>الوصفات وتدريب الفريق</h3><ul><li>أصناف مميّزة جديدة وتسليم الوصفات</li><li>تدريب عملي لفريقك</li><li>بطاقات وصفات بأوزان دقيقة</li></ul><a class="btn line" href="https://wa.me/966580369396?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B4%D9%8A%D9%81%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%86%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%88%D8%B5%D9%81%D8%A7%D8%AA%20%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%20%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82." target="_blank" rel="noopener">استفسر عبر واتساب</a></div>
       <div class="p feat"><small>مدة مرنة</small><h3>تطوير القوائم</h3><ul><li>قائمة مخبوزات أو حلويات أو إفطار</li><li>تجربة الوصفات وتذوّقها</li><li>إرشادات تكلفة الطعام وحجم الحصص</li></ul><a class="btn dark" href="https://wa.me/966580369396?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B4%D9%8A%D9%81%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%86%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85." target="_blank" rel="noopener">استفسر عبر واتساب</a></div>
       <div class="p"><small>حسب المشروع</small><h3>التجهيز الكامل وما قبل الافتتاح</h3><ul><li>تصميم المطبخ وسير العمل</li><li>قائمة المعدات والأدوات</li><li>قائمة طعام متكاملة، وتدريب الموظفين، والافتتاح</li></ul><a class="btn line" href="https://wa.me/966580369396?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B4%D9%8A%D9%81%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%86%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%83%D8%A7%D9%85%D9%84." target="_blank" rel="noopener">استفسر عبر واتساب</a></div>
+      <div class="p"><small>عبر الإنترنت · بموعد مسبق</small><h3>الاستشارات عن بُعد</h3><ul><li>مراجعة القوائم والوصفات</li><li>حلّ مشكلات الوصفات</li><li>إرشادات حساب التكاليف وإجراءات التشغيل القياسية</li></ul><a class="btn line" href="https://wa.me/966580369396?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B4%D9%8A%D9%81%20%D8%A3%D8%B1%D9%8A%D8%A7%D9%86%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B9%D9%86%20%D8%A8%D9%8F%D8%B9%D8%AF." target="_blank" rel="noopener">استفسر عبر واتساب</a></div>
     </div>
   </div>
 </section>
@@ -381,7 +395,6 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
     <div class="facts">
       <div class="f"><small>الجنسية</small><b>بنغلاديشي</b></div>
       <div class="f"><small>مكان الإقامة</small><b>جدة، المملكة العربية السعودية</b></div>
-      <div class="f"><small>الحالة الاجتماعية</small><b>متزوج</b></div>
       <div class="f"><small>اللغات</small><b>البنغالية، الإنجليزية، العربية، الهندية، الأردية</b></div>
       <div class="f"><small>في المجال</small><b>منذ 2017</b></div>
       <div class="f"><small>التوفّر</small><b>فرص عمل جديدة واستشارات</b></div>
