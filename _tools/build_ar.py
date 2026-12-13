@@ -186,6 +186,7 @@ R('<small>Project based</small><h3>Pre-opening support</h3>', '<small>حسب ا�
 R('<li>Kitchen workflow &amp; equipment guidance</li><li>Menu development &amp; recipe standards</li><li>Team training &amp; opening support</li>',
   '<li>إرشادات تنظيم سير العمل في المطبخ واختيار المعدات</li><li>تطوير قوائم الطعام وتوحيد معايير الوصفات</li><li>تدريب فريق العمل والدعم عند الافتتاح</li>')
 R('>Ask on WhatsApp</a>', '>استفسر عبر واتساب</a>', 4)
+R('<a class="bdcard" href="pastry-consultant-bangladesh/"><span class="bdtag">Bangladesh</span><span class="bdtxt"><b>Pastry &amp; bakery consulting in Bangladesh</b><span>A dedicated page for restaurants, cafés, bakeries and hotels in Dhaka and across Bangladesh, in English and বাংলা.</span></span><span class="bdgo">View →</span></a>', '')
 R('<p class="swipe" aria-hidden="true">Swipe to see more →</p>', '<p class="swipe" aria-hidden="true">اسحب لرؤية المزيد ←</p>', 2)
 R('<small>Online · by appointment</small><h3>Remote consulting</h3>', '<small>عبر الإنترنت · بموعد مسبق</small><h3>الاستشارات عن بُعد</h3>')
 R('<li>Menu &amp; recipe review</li><li>Recipe troubleshooting</li><li>Costing &amp; SOP guidance</li>',
@@ -217,6 +218,7 @@ R(f'<small>Phone</small><b>{PHONE}</b>', f'<small>الهاتف</small><b dir="lt
 R('<small>Email</small><b>', '<small>البريد الإلكتروني</small><b dir="ltr">')
 R('<small>Instagram</small><b>', '<small>إنستغرام</small><b dir="ltr">')
 R('<small>LinkedIn</small><b>Anisur Rahman Ariyan</b>', '<small>لينكدإن</small><b>أنيس الرحمن أريان</b>')
+R(' · <a href="pastry-consultant-bangladesh/">Consulting in Bangladesh</a></footer>', '</footer>')
 R('© 2026 Chef Anisur Rahman Ariyan · Head Chef, Pastry &amp; Bakery · Jeddah, Saudi Arabia',
   '© 2026 الشيف أنيس الرحمن أريان · رئيس طهاة الحلويات والمخبوزات · جدة، المملكة العربية السعودية')
 
