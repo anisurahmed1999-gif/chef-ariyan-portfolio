@@ -92,7 +92,7 @@ R('download>Download CV</a>', 'download>تحميل السيرة الذاتية</
 R('rel="noopener">WhatsApp</a>', 'rel="noopener">واتساب</a>', 2)
 R('href="#consulting">Request consultation</a>', 'href="#consulting">اطلب استشارة</a>')
 R('aria-label="Chef portrait"', 'aria-label="صورة الشيف"')
-R('alt="Chef Anisur Rahman Ariyan in chef whites"', 'alt="الشيف أنيس الرحمن أريان بزيّ الطهاة الأبيض"')
+R('alt="Chef Anisur Rahman Ariyan (Ariyan Ahmed), Head Chef – Pastry &amp; Bakery, Jeddah"', 'alt="الشيف أنيس الرحمن أريان (أريان أحمد)، رئيس طهاة الحلويات والمخبوزات في جدة"')
 R('aria-label="At a glance"', 'aria-label="لمحة سريعة"')
 R('<small>Current role</small><b>Head Chef</b>', '<small>المنصب الحالي</small><b>رئيس الطهاة</b>')
 R('<small>Experience</small><b>~10 years</b><span>Since 2017 · 7 roles</span>', '<small>الخبرة</small><b>قرابة 10 سنوات</b><span>منذ 2017 · 7 مناصب</span>')
