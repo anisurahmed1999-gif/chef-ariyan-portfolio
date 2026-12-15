@@ -483,10 +483,10 @@ const jobs=[
  ['Head Chef','Dessert Rebels Indigo Beach Resort','Jeddah, Saudi Arabia','May 2026 – Present','Lead the full kitchen team and all pastry and bakery operations: viennoiserie, modern desserts, breakfast production, seasonal menus, team training, food cost and HACCP standards.'],
  ['Senior CDP, Pastry & Bakery','Dessert Rebels Indigo Beach Resort','Jeddah, Saudi Arabia','May 2025 – May 2026','Led daily pastry and bakery production — croissants, Danish, artisan breads, entremets and tarts — and supervised junior chefs.'],
  ['Pastry & Bakery CDP',"Mia's Kitchen",'Riyadh, Saudi Arabia','Oct 2024 – May 2025','Ran laminated dough, viennoiserie, mousses and tarts; developed recipes and supervised junior staff.'],
- ['Pastry & Bakery DCDP','Bk Boutique','Riyadh, Saudi Arabia','Oct 2022 – Oct 2024','Produced French pastries, viennoiserie and individual desserts; planned production and created new products.'],
- ['Bakery Commis III','Anwar Al Madinah Mövenpick Hotel','Madinah, Saudi Arabia','Mar 2022 – Sep 2022','Dough preparation, mise en place and daily bakery and breakfast production to hotel food-safety standards.'],
- ['Pastry & Bakery Commis','Oro Bakery','Dhaka, Bangladesh','May 2018 – Jan 2022','Croissants, Danish, breakfast items, proofing, baking and finishing.'],
- ['Trainer','Swiss Bakery','Dhaka, Bangladesh','Mar 2017 – Mar 2018','Trained trainees and junior staff in bakery and pastry production and kitchen hygiene.']
+ ['Pastry & Bakery DCDP','BK Boutique – AlMyassa Company for Food Industries','Riyadh, Saudi Arabia','Oct 2022 – Oct 2024','Produced French pastries, viennoiserie and individual desserts; planned production and created new products.'],
+ ['Bakery Commis III','Mövenpick Hotel Anwar Al Madinah','Madinah, Saudi Arabia','Mar 2022 – Sep 2022','Dough preparation, mise en place and daily bakery and breakfast production to hotel food-safety standards.'],
+ ['Pastry & Bakery Commis','Boutique Cafe','Dhaka, Bangladesh','May 2018 – Jan 2022','Croissants, Danish, breakfast items, proofing, baking and finishing.'],
+ ['Bakery Trainer','Noor Bakery Pastry','Dhaka, Bangladesh','Mar 2017 – Mar 2018','Trained trainees and junior staff in bakery and pastry production and kitchen hygiene.']
 ];
 $('#tl').innerHTML=jobs.map((j,i)=>`<div class="job${i===0?' now':''}${i>1?' hide':''}"><div class="top"><h3>${j[0]}</h3><span class="when">${j[3]}</span></div><p class="where">${j[1]} · ${j[2]}</p><p>${j[4]}</p></div>`).join('');
 const tb=$('#tlbtn'),lbl=()=>L.more;
