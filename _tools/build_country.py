@@ -17,14 +17,14 @@ PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Anisur Rahman Ar
           "worksFor": {"@type": "Organization", "name": "Dessert Rebels, Indigo Beach Resort"},
           "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": n, "recognizedBy": {"@type": "Organization", "name": "ICI International Culinary Institute"}}
                             for n in ("Bakery, Pastry & Patisserie (36 hours)", "Cake Course (18 hours)", "Dessert Course (18 hours)")],
-          "sameAs": ["https://www.linkedin.com/in/chefariyan", "https://www.instagram.com/anisur_rahman_ariyan.02"]}
+          "sameAs": ["https://www.linkedin.com/in/chefariyan", "https://www.instagram.com/anisur_rahman_ariyan_"]}
 
 CERTS = [("Course-Certificate-1.pdf", "36 hours · April 2025"), ("Course-Certificate-3.pdf", "18 hours · April 2026"), ("Course-Certificate-2.pdf", "18 hours · June 2026")]
 CERTS_BN = ["৩৬ ঘণ্টা · এপ্রিল ২০২৫", "১৮ ঘণ্টা · এপ্রিল ২০২৬", "১৮ ঘণ্টা · জুন ২০২৬"]
 VIDEOS = ["mango", "croissant", "cloud"]
 EMAIL = "anisurahmed1999" + "@" + "gmail.com"
 PHONE = "+966 58 036 9396"
-INSTA = ("https://www.instagram.com/anisur_rahman_ariyan.02", "@anisur_rahman_ariyan.02")
+INSTA = ("https://www.instagram.com/anisur_rahman_ariyan_", "@anisur_rahman_ariyan_")
 LINKEDIN = ("https://www.linkedin.com/in/chefariyan", "Anisur Rahman Ariyan")
 
 EN = dict(
