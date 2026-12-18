@@ -62,7 +62,7 @@ h1,h2,h3{line-height:1.35}
 </body>''')
 
 # ---------- asset paths (page lives in /ar/) ----------
-for f in ['cv.pdf', 'signature-cakes.pdf', 'pastry-desserts.pdf', 'viennoiserie-bakery.pdf', 'cakes-cookies.pdf', 'breakfast-collection.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
+for f in ['cv.pdf', 'Anisur-Rahman-Ariyan-CV.pdf', 'signature-cakes.pdf', 'pastry-desserts.pdf', 'viennoiserie-bakery.pdf', 'cakes-cookies.pdf', 'breakfast-collection.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
     s = s.replace(f'href="{f}"', f'href="../{f}"')
 s = re.sub(r'src="img/', 'src="../img/', s)
 s = re.sub(r'(src|poster|data-v)="vid/', r'\1="../vid/', s)
@@ -86,7 +86,7 @@ R('Trained by Dutch pastry chefs Peter Remmelzwaal &amp; Roel Wagenaar</p>',
   'تدرّبت على يد الشيف Peter Remmelzwaal والشيف Roel Wagenaar من هولندا</p>')
 R('Nearly ten years in hotel, resort and bakery kitchens across Saudi Arabia and Bangladesh. I lead a team of 12 chefs across pastry, bakery and breakfast — laminated viennoiserie, modern desserts and full breakfast service, with consistent quality every day.',
   'خبرة تقارب عشر سنوات في مطابخ الفنادق والمنتجعات والمخابز في المملكة العربية السعودية وبنغلاديش. أقود فريقًا من 12 طاهيًا في أقسام الحلويات والمخبوزات والإفطار، لتقديم المعجنات المورّقة (الفيينوازري) والحلويات الحديثة وخدمة إفطار متكاملة، بجودة ثابتة كل يوم.')
-R('<a class="btn dark" href="../cv.pdf" download>Download CV</a></div>', '<a class="btn dark" href="../cv.pdf" download>السيرة الذاتية</a></div>')
+R('<a class="btn dark" href="../Anisur-Rahman-Ariyan-CV.pdf" download>Download CV</a></div>', '<a class="btn dark" href="../Anisur-Rahman-Ariyan-CV.pdf" download>السيرة الذاتية</a></div>')
 R('download>Download CV</a>', 'download>تحميل السيرة الذاتية</a>', 2)
 R('rel="noopener">WhatsApp</a>', 'rel="noopener">واتساب</a>', 2)
 R('href="#consulting">Request consultation</a>', 'href="#consulting">اطلب استشارة</a>')
@@ -211,6 +211,14 @@ R('<small>Based in</small><b>Jeddah, Saudi Arabia</b>', '<small>مكان الإ�
 R('<small>Languages</small><b>Bengali, English, Arabic, Hindi, Urdu</b>', '<small>اللغات</small><b>البنغالية، الإنجليزية، العربية، الهندية، الأردية</b>')
 R('<small>In the industry</small><b>Since 2017</b>', '<small>في المجال</small><b>منذ 2017</b>')
 R('<small>Open to</small><b>New roles &amp; consulting</b>', '<small>التوفّر</small><b>فرص عمل جديدة واستشارات</b>')
+
+# ---------- FAQ (text in _tools/faq_data.py) ----------
+from faq_data import FAQ_EN, FAQ_AR, faq_html, faq_ld
+R(faq_html(FAQ_EN, 'FAQ', 'Frequently asked questions', 'Quick answers for employers, restaurants, cafés and bakeries.'),
+  faq_html(FAQ_AR, 'أسئلة وأجوبة', 'الأسئلة الشائعة', 'إجابات سريعة لأصحاب العمل والمطاعم والمقاهي والمخابز.'))
+R(faq_ld(FAQ_EN, 'en'), faq_ld(FAQ_AR, 'ar'))
+R("font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;line-height:1.3}",
+  "font-family:'Amiri','Cormorant Garamond',Georgia,serif;font-size:21px;font-weight:700;line-height:1.55}")
 
 # ---------- contact & footer ----------
 R('<h2>Let’s work together</h2>', '<h2>لنعمل معًا</h2>')

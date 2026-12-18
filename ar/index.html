@@ -101,7 +101,7 @@ a{color:inherit;text-decoration:none}
 .frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(200,166,107,.45);pointer-events:none}
 .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.frame{max-width:440px;aspect-ratio:1/1}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.frame{max-width:440px;aspect-ratio:1/1}.hero .wrap>.frame{order:-1}}
 </style>
 <main id="top">
 <section class="hero dark">
@@ -114,7 +114,7 @@ a{color:inherit;text-decoration:none}
       <p class="trained"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>تدرّبت على يد الشيف Peter Remmelzwaal والشيف Roel Wagenaar من هولندا</p>
       <p class="pitch">خبرة تقارب عشر سنوات في مطابخ الفنادق والمنتجعات والمخابز في المملكة العربية السعودية وبنغلاديش. أقود فريقًا من 12 طاهيًا في أقسام الحلويات والمخبوزات والإفطار، لتقديم المعجنات المورّقة (الفيينوازري) والحلويات الحديثة وخدمة إفطار متكاملة، بجودة ثابتة كل يوم.</p>
       <div class="acts">
-        <a class="btn dark" href="../cv.pdf" download>تحميل السيرة الذاتية</a>
+        <a class="btn dark" href="../Anisur-Rahman-Ariyan-CV.pdf" download>تحميل السيرة الذاتية</a>
         <a class="btn line" href="https://wa.me/966580369396" target="_blank" rel="noopener">واتساب</a>
         <a class="btn line" href="#consulting">اطلب استشارة</a>
       </div>
@@ -310,14 +310,16 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 </script>
 
 <style>
-.show{margin:0;background:var(--choc)}
-.show img{display:block;width:100%;max-width:calc(82vh * 1800 / 1013);height:auto;margin:0 auto}
+:root{--cw:calc(1160px - 2*max(5vw,18px))}
+.show{margin:0;background:var(--choc);padding:clamp(40px,5vw,64px) max(5vw,18px) 0}
+.show img{display:block;width:100%;max-width:var(--cw);height:auto;margin:0 auto}
+@media(max-width:700px){.show{padding:0}}
 .kitchen{background:var(--choc);color:var(--cream);padding:6px max(5vw,18px) clamp(40px,5vw,64px)}
-.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:1100px;margin:0 auto}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:var(--cw);margin:0 auto}
 .kgrid img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block}
 .kitchen>p{color:var(--dmute);font-size:14px;text-align:center;margin-top:12px}
-.khead{max-width:1100px;margin:clamp(40px,5vw,64px) auto 20px}.khead .eyebrow{color:var(--car)}.khead h2{color:var(--cream);margin:0}
-.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1100px;margin:0 auto}
+.khead{max-width:var(--cw);margin:clamp(40px,5vw,64px) auto 20px}.khead .eyebrow{color:var(--car)}.khead h2{color:var(--cream);margin:0}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:var(--cw);margin:0 auto}
 .kv{margin:0}.kvw{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--choc2)}.kvw img,.kvw video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}.kvw video{opacity:0;transition:opacity .5s ease}.kvw video.on{opacity:1}
 .kv figcaption{color:var(--dmute);font-size:13.5px;line-height:1.4;padding-top:8px}
 @media(max-width:760px){.vgrid{grid-template-columns:repeat(2,1fr);gap:8px}.kv figcaption{font-size:12.5px}}
@@ -410,28 +412,57 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 </section>
 
 <style>
-.ab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:start}
-.abimg{width:100%;height:auto;aspect-ratio:4/3;object-position:50% 35%;object-fit:cover;margin-bottom:28px;border:1px solid var(--line)}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.abimg{width:100%;height:auto;aspect-ratio:1/1;object-position:38% 35%;object-fit:cover;border:1px solid var(--line)}
 .story{font-family:'Cormorant Garamond',serif;font-size:clamp(25px,2.7vw,31px);line-height:1.35;font-style:italic}
 .story2{margin-top:16px;color:var(--mute);font-size:16.5px;line-height:1.6;max-width:56ch}
-.facts{border-top:1px solid var(--ink)}
+.facts{border-top:1px solid var(--ink);margin-top:28px}
 .f{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
 .f small{color:var(--mute);font-size:14px;white-space:nowrap}
 .f b{font-weight:500;text-align:end}
-@media(max-width:860px){.ab{grid-template-columns:1fr}}
+@media(max-width:860px){.ab{grid-template-columns:1fr;gap:20px}.abimg{aspect-ratio:4/3}}
 </style>
 <section class="band paper" id="about">
   <div class="wrap ab">
-    <div><img class="abimg" src="../img/rebels.webp" alt="الشيف أريان مع حلوياته المنحوتة في Dessert Rebels" loading="lazy" width="1400" height="1040"><h2>نبذة عني</h2><p class="story">«في فنّ الحلويات تلتقي الدقة بالإبداع. أحبّ أن أحوّل الدقيق والزبدة والسكر إلى شيء يبقى في ذاكرة الضيوف، وأن أعلّم الطهاة الشباب أن يفعلوا الشيء نفسه.»</p><p class="story2">أحرص على تطوير فريقي، والحفاظ على ثبات جودة المنتجات، وابتكار قوائم طعام تناسب العمل الفعلي في المطبخ.</p></div>
+    <img class="abimg" src="../img/rebels.webp" alt="الشيف أريان مع حلوياته المنحوتة في Dessert Rebels" loading="lazy" width="1400" height="1040">
+    <div><h2>نبذة عني</h2><p class="story">«في فنّ الحلويات تلتقي الدقة بالإبداع. أحبّ أن أحوّل الدقيق والزبدة والسكر إلى شيء يبقى في ذاكرة الضيوف، وأن أعلّم الطهاة الشباب أن يفعلوا الشيء نفسه.»</p><p class="story2">أحرص على تطوير فريقي، والحفاظ على ثبات جودة المنتجات، وابتكار قوائم طعام تناسب العمل الفعلي في المطبخ.</p>
     <div class="facts">
       <div class="f"><small>الجنسية</small><b>بنغلاديشي</b></div>
       <div class="f"><small>مكان الإقامة</small><b>جدة، المملكة العربية السعودية</b></div>
       <div class="f"><small>اللغات</small><b>البنغالية، الإنجليزية، العربية، الهندية، الأردية</b></div>
       <div class="f"><small>في المجال</small><b>منذ 2017</b></div>
       <div class="f"><small>التوفّر</small><b>فرص عمل جديدة واستشارات</b></div>
+    </div></div>
+  </div>
+</section>
+
+<style>
+.fq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.qs{border-top:1px solid var(--ink)}
+.q{border-bottom:1px solid var(--line)}
+.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:17px 0;font-family:'Amiri','Cormorant Garamond',Georgia,serif;font-size:21px;font-weight:700;line-height:1.55}
+.q summary::-webkit-details-marker{display:none}
+.q summary::after{content:"+";font-family:Inter,sans-serif;font-weight:400;font-size:22px;line-height:1.2;color:var(--acc);transition:transform .2s}
+.q[open] summary::after{transform:rotate(45deg)}
+.q summary:hover{color:var(--acc)}
+.q p{color:var(--mute);font-size:15.5px;line-height:1.65;padding:0 0 18px;max-width:62ch}
+@media(max-width:860px){.fq{grid-template-columns:1fr;gap:8px}.q summary{font-size:20px}}
+</style>
+<section class="band" id="faq">
+  <div class="wrap fq">
+    <div><span class="eyebrow">أسئلة وأجوبة</span><h2>الأسئلة الشائعة</h2><p class="lead">إجابات سريعة لأصحاب العمل والمطاعم والمقاهي والمخابز.</p></div>
+    <div class="qs">
+      <details class="q"><summary>من هو الشيف أنيس الرحمن أريان؟</summary><p>أنا أنيس الرحمن أريان (الشيف أريان أحمد)، بنغلاديشي الجنسية، رئيس طهاة الحلويات والمخبوزات في Dessert Rebels بمنتجع Indigo Beach في جدة، المملكة العربية السعودية. لديّ خبرة تقارب عشر سنوات في مطابخ الفنادق والمنتجعات والمخابز، وتدرّبتُ على يد طاهيَي الحلويات الهولنديَّين Peter Remmelzwaal وRoel Wagenaar.</p></details>
+      <details class="q"><summary>ما الخدمات الاستشارية التي تقدّمها؟</summary><p>تدريب الفريق على الوصفات، وتطوير قوائم الطعام، والدعم في مرحلة ما قبل الافتتاح للمخابز والمقاهي والمطاعم والفنادق الجديدة، والاستشارات عن بُعد لمراجعة القوائم وحلّ مشكلات الوصفات وحساب التكاليف. ويشمل التدريب بطاقات وصفات مكتوبة بأوزان دقيقة.</p></details>
+      <details class="q"><summary>هل تعمل خارج المملكة العربية السعودية؟</summary><p>نعم. مقرّي في جدة، وأنفّذ مشاريع ميدانية في المملكة العربية السعودية والشرق الأوسط وجنوب آسيا، بما في ذلك بنغلاديش والهند، حسب التوفّر. ويمكن أيضًا مراجعة القوائم وحلّ مشكلات الوصفات عن بُعد.</p></details>
+      <details class="q"><summary>ماذا يمكنك أن تعلّم فريقي؟</summary><p>العجين المورّق (الكرواسون الكلاسيكي وثنائي اللون، وبان أو شوكولا، والدانش)، وخبز الساوردو والخبز الحرفي، والأنتريميه الحديثة والموس والتغطيات اللامعة، وكيك المقاهي والكوكيز، وأصناف إفطار الفنادق.</p></details>
+      <details class="q"><summary>بأيّ اللغات تقدّم التدريب؟</summary><p>الإنجليزية والعربية والبنغالية والهندية والأردية، لذا يمكن تقديم التدريب باللغة التي يفهمها فريقك على أفضل وجه.</p></details>
+      <details class="q"><summary>هل أنت منفتح على وظيفة بدوام كامل؟</summary><p>نعم. أرحّب بفرص العمل في مناصب رئيس الطهاة وقيادة أقسام الحلويات والمخبوزات في المملكة العربية السعودية وفي مختلف أنحاء الشرق الأوسط. يمكنك تحميل سيرتي الذاتية أو مراسلتي عبر واتساب.</p></details>
+      <details class="q"><summary>كيف نبدأ، وكم التكلفة؟</summary><p>أرسل رسالة عبر واتساب تذكر فيها نوع نشاطك ومدينتك وما تحتاجه. نتّفق على نطاق العمل والجدول الزمني والأسعار بعد أول محادثة بيننا.</p></details>
     </div>
   </div>
 </section>
+<script type="application/ld+json" id="faqld">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "من هو الشيف أنيس الرحمن أريان؟", "acceptedAnswer": {"@type": "Answer", "text": "أنا أنيس الرحمن أريان (الشيف أريان أحمد)، بنغلاديشي الجنسية، رئيس طهاة الحلويات والمخبوزات في Dessert Rebels بمنتجع Indigo Beach في جدة، المملكة العربية السعودية. لديّ خبرة تقارب عشر سنوات في مطابخ الفنادق والمنتجعات والمخابز، وتدرّبتُ على يد طاهيَي الحلويات الهولنديَّين Peter Remmelzwaal وRoel Wagenaar."}}, {"@type": "Question", "name": "ما الخدمات الاستشارية التي تقدّمها؟", "acceptedAnswer": {"@type": "Answer", "text": "تدريب الفريق على الوصفات، وتطوير قوائم الطعام، والدعم في مرحلة ما قبل الافتتاح للمخابز والمقاهي والمطاعم والفنادق الجديدة، والاستشارات عن بُعد لمراجعة القوائم وحلّ مشكلات الوصفات وحساب التكاليف. ويشمل التدريب بطاقات وصفات مكتوبة بأوزان دقيقة."}}, {"@type": "Question", "name": "هل تعمل خارج المملكة العربية السعودية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. مقرّي في جدة، وأنفّذ مشاريع ميدانية في المملكة العربية السعودية والشرق الأوسط وجنوب آسيا، بما في ذلك بنغلاديش والهند، حسب التوفّر. ويمكن أيضًا مراجعة القوائم وحلّ مشكلات الوصفات عن بُعد."}}, {"@type": "Question", "name": "ماذا يمكنك أن تعلّم فريقي؟", "acceptedAnswer": {"@type": "Answer", "text": "العجين المورّق (الكرواسون الكلاسيكي وثنائي اللون، وبان أو شوكولا، والدانش)، وخبز الساوردو والخبز الحرفي، والأنتريميه الحديثة والموس والتغطيات اللامعة، وكيك المقاهي والكوكيز، وأصناف إفطار الفنادق."}}, {"@type": "Question", "name": "بأيّ اللغات تقدّم التدريب؟", "acceptedAnswer": {"@type": "Answer", "text": "الإنجليزية والعربية والبنغالية والهندية والأردية، لذا يمكن تقديم التدريب باللغة التي يفهمها فريقك على أفضل وجه."}}, {"@type": "Question", "name": "هل أنت منفتح على وظيفة بدوام كامل؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. أرحّب بفرص العمل في مناصب رئيس الطهاة وقيادة أقسام الحلويات والمخبوزات في المملكة العربية السعودية وفي مختلف أنحاء الشرق الأوسط. يمكنك تحميل سيرتي الذاتية أو مراسلتي عبر واتساب."}}, {"@type": "Question", "name": "كيف نبدأ، وكم التكلفة؟", "acceptedAnswer": {"@type": "Answer", "text": "أرسل رسالة عبر واتساب تذكر فيها نوع نشاطك ومدينتك وما تحتاجه. نتّفق على نطاق العمل والجدول الزمني والأسعار بعد أول محادثة بيننا."}}]}</script>
 
 <style>
 .ct{text-align:center}
@@ -444,9 +475,9 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)vs.forEach
 .c:hover b{color:var(--car)}
 @media(max-width:860px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}.c{border-inline-start:0;border-bottom:1px solid var(--dline)}}
 @media(max-width:480px){.cl{grid-template-columns:1fr}}
-footer{text-align:center;color:var(--dmute);background:var(--choc2);font-size:14px;padding:28px 18px 110px}
+footer{text-align:center;color:var(--dmute);background:var(--choc2);font-size:14px;padding:28px 18px}
 .bar{display:none}
-@media(max-width:700px){.bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.97);border-top:1px solid var(--dline)}.bar .btn{flex:1}.bar .btn.line{border-color:var(--cream);color:var(--cream)}.bar .btn.dark{background:var(--car);border-color:var(--car);color:var(--choc)}}
+@media(max-width:700px){.bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.97);border-top:1px solid var(--dline)}.bar .btn{flex:1}.bar .btn.line{border-color:var(--cream);color:var(--cream)}.bar .btn.dark{background:var(--car);border-color:var(--car);color:var(--choc)}footer{padding-bottom:96px}.js .bar{transform:translateY(110%);visibility:hidden;transition:transform .3s ease,visibility .3s}.js .bar.show{transform:none;visibility:visible}}
 </style>
 <section class="band ct dark" id="contact">
   <div class="wrap">
@@ -454,7 +485,7 @@ footer{text-align:center;color:var(--dmute);background:var(--choc2);font-size:14
     <p class="lead">هل تبحث عن رئيس طهاة أو رئيس لقسم الحلويات، أو تخطّط لقائمة جديدة؟ راسلني، وعادةً أردّ في اليوم نفسه.</p>
     <div class="acts">
       <a class="btn dark" href="https://wa.me/966580369396" target="_blank" rel="noopener">واتساب <span dir="ltr">+966 58 036 9396</span></a>
-      <a class="btn line" href="../cv.pdf" download>تحميل السيرة الذاتية</a>
+      <a class="btn line" href="../Anisur-Rahman-Ariyan-CV.pdf" download>تحميل السيرة الذاتية</a>
     </div>
     <div class="cl">
       <a class="c" href="tel:+966580369396"><small>الهاتف</small><b dir="ltr">+966 58 036 9396</b></a>
@@ -466,7 +497,12 @@ footer{text-align:center;color:var(--dmute);background:var(--choc2);font-size:14
 </section>
 </main>
 <footer>© 2026 الشيف أنيس الرحمن أريان · رئيس طهاة الحلويات والمخبوزات · جدة، المملكة العربية السعودية</footer>
-<div class="bar"><a class="btn line" href="https://wa.me/966580369396" target="_blank" rel="noopener">واتساب</a><a class="btn dark" href="../cv.pdf" download>السيرة الذاتية</a></div>
+<div class="bar"><a class="btn line" href="https://wa.me/966580369396" target="_blank" rel="noopener">واتساب</a><a class="btn dark" href="../Anisur-Rahman-Ariyan-CV.pdf" download>السيرة الذاتية</a></div>
+<script>
+(()=>{const bar=document.querySelector('.bar');if(!bar)return;if(!('IntersectionObserver' in window)){bar.classList.add('show');return}
+const seen=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('show',seen.size===0)});
+document.querySelectorAll('.hero .acts,#contact .acts').forEach(x=>io.observe(x))})();
+</script>
 
 <script>
 {
@@ -585,6 +621,7 @@ footer a{color:var(--cream)}
 /* phones only */
 @media(max-width:700px){
  .hero .frame{aspect-ratio:1/1;max-width:none}
+ .hero .wrap:first-child{gap:26px}
  .hero .frame img{object-position:50% 40%}
  .glance{grid-template-columns:repeat(3,minmax(0,1fr))}
  .g{padding:14px 8px 14px 0;border-inline-start:0}
@@ -604,10 +641,10 @@ footer a{color:var(--cream)}
  .g:nth-child(n+4){display:none}
  .skills{display:none}
  .sp{padding:18px 0}
- .abimg{aspect-ratio:16/10;margin-bottom:20px}
+ .abimg{aspect-ratio:16/10}
  main{display:flex;flex-direction:column}
  #consulting{order:1}
- #experience,#certificates,#about,#contact{order:2}
+ #experience,#certificates,#about,#faq,#contact{order:2}
 }
 </style>
 <script>

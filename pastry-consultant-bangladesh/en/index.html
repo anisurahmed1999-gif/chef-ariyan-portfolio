@@ -114,11 +114,12 @@ footer{background:var(--choc2);color:var(--dmute);font-size:14px;padding:26px 0 
 footer a{color:var(--cream)}
 .bar{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 14px;background:rgba(10,10,10,.97);z-index:6}
 .bar a{flex:1}
+.bar{transition:transform .3s ease,visibility .3s}.bar.hid{transform:translateY(110%);visibility:hidden}
 .swipe{display:none;font-size:13px;color:var(--mute);margin:-4px 0 10px}.band.dark .swipe{color:var(--dmute)}
 .js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
 @media(max-width:960px){.pks{grid-template-columns:repeat(2,minmax(0,1fr))}.career{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:800px){.hero .wrap:first-child,.tr{grid-template-columns:1fr}.hero .wrap:first-child{gap:28px}.hero img{aspect-ratio:1/1}
+@media(max-width:800px){.hero .wrap:first-child,.tr{grid-template-columns:1fr}.hero .wrap:first-child{gap:28px}.hero img{aspect-ratio:1/1;order:-1}
  .why,.dl,.certs,.sps,.rvs{grid-template-columns:1fr}.cl{grid-template-columns:1fr 1fr}.spc{grid-template-columns:110px 1fr;gap:14px;padding:10px}.spc img{width:110px;height:110px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0;padding-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--dline)}
  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{display:flex}footer{padding-bottom:96px}.nav a.back{display:none}
  .pks,.vg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px);scroll-padding-inline:max(5vw,18px)}
@@ -274,6 +275,9 @@ footer a{color:var(--cream)}
 <footer><div class="wrap">© 2026 Chef Anisur Rahman Ariyan · Head Chef – Pastry &amp; Bakery · <a href="../../">chefariyan.com</a></div></footer>
 <div class="bar"><a class="btn gold" href="https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20discuss%20a%20pastry%2Fbakery%20consulting%20project%20in%20Bangladesh." target="_blank" rel="noopener">WhatsApp</a><a class="btn line" href="../../">Portfolio</a></div>
 <script>
+(()=>{const bar=document.querySelector('.bar');if(!bar||!('IntersectionObserver' in window))return;
+const seen=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));bar.classList.toggle('hid',seen.size>0)});
+document.querySelectorAll('.hero .btns,#contact .btn').forEach(x=>io.observe(x))})();
 (()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if('IntersectionObserver' in window&&!rm){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
 document.querySelectorAll('main .band .wrap > *').forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)return;e.classList.add('rv');io.observe(e)})}
