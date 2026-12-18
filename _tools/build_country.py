@@ -257,11 +257,11 @@ def page(d):
 <meta property="og:site_name" content="Chef Ariyan">
 <meta property="og:title" content="{esc(d["og_title"])}">
 <meta property="og:description" content="{esc(d["og_desc"])}">
-<meta property="og:image" content="{SITE}/img/og-ariyan-4.jpg">
+<meta property="og:image" content="{SITE}/img/og-bangladesh-1.jpg">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{SITE}/img/og-ariyan-4.jpg">
+<meta name="twitter:image" content="{SITE}/img/og-bangladesh-1.jpg">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
