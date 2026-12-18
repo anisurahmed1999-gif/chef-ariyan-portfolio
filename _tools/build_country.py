@@ -248,7 +248,7 @@ def page(d):
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#2b201a">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="canonical" href="{url}">
 {hreflang}
 <meta property="og:type" content="website">
@@ -266,7 +266,7 @@ def page(d):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?{FONTS[L]}&display=swap" rel="stylesheet">
 <style>
-:root{{--bg:#f6f1e8;--paper:#efe7da;--line:#e0d5c4;--ink:#2b201a;--mute:#76685a;--acc:#7b2335;--choc:#2b201a;--choc2:#221913;--cream:#f6f1e8;--car:#d4ab6c;--dmute:#cbbca8;--dline:rgba(246,241,232,.16)}}
+:root{{--bg:#ffffff;--paper:#f4f4f2;--line:#e3e3e0;--ink:#111111;--mute:#5f5f5f;--acc:#7a5f35;--choc:#0a0a0a;--choc2:#000000;--cream:#f5f5f3;--car:#c8a66b;--dmute:#a8a8a6;--dline:rgba(255,255,255,.16)}}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html{{scroll-behavior:smooth}}
 body{{font-family:{body_font};background:var(--bg);color:var(--ink);font-size:17px;line-height:{"1.8" if bn else "1.65"};-webkit-font-smoothing:antialiased}}
@@ -280,22 +280,22 @@ h1{{font-size:clamp({"32px,4.8vw,52px" if bn else "40px,6vw,64px"})}}h2{{font-si
 .brand{{text-decoration:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600}}
 .nav .r{{display:flex;align-items:center;gap:16px}}
 .nav a.back{{font-size:14px;color:var(--dmute);text-decoration:none}}
-.lang{{border:1px solid rgba(246,241,232,.35);padding:6px 14px;font-size:14.5px;text-decoration:none;color:var(--cream)}}
+.lang{{border:1px solid rgba(255,255,255,.35);padding:6px 14px;font-size:14.5px;text-decoration:none;color:var(--cream)}}
 .lang:hover{{border-color:var(--car);color:var(--car)}}
 .hero{{background:var(--choc);color:var(--cream);padding:clamp(44px,7vw,88px) 0 0}}
 .hero .wrap:first-child{{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}}
 .hero .eyebrow{{color:var(--car)}}
-.hero p.sub{{color:var(--car);font-family:{head_font};font-style:{"normal" if bn else "italic"};font-size:{"20px" if bn else "26px"};margin-top:10px}}
-.hero p.lead{{color:#e4d9cb;font-size:18px;margin:16px 0 28px;max-width:60ch}}
+.hero p.sub{{color:var(--dmute);font-family:{head_font};font-style:{"normal" if bn else "italic"};font-size:{"20px" if bn else "26px"};margin-top:10px}}
+.hero p.lead{{color:#cfcfcc;font-size:18px;margin:16px 0 28px;max-width:60ch}}
 .hero img{{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border:1px solid var(--dline);display:block}}
 .stats{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--dline)}}
 .stats div{{padding:22px 16px 26px 0}}.stats div+div{{padding-left:22px;border-left:1px solid var(--dline)}}
-.stats b{{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;line-height:1;color:var(--car)}}
+.stats b{{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:600;line-height:1;color:var(--cream)}}
 .stats span{{color:var(--dmute);font-size:14.5px}}
 .btns{{display:flex;flex-wrap:wrap;gap:12px}}
 .btn{{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font-weight:600;font-size:15.5px;text-decoration:none;border:1px solid transparent;transition:background .2s,color .2s}}
-.btn.gold{{background:var(--car);color:var(--ink)}}.btn.gold:hover{{background:#e1bd84}}
-.btn.line{{border-color:rgba(246,241,232,.4);color:var(--cream)}}.btn.dark{{background:var(--ink);color:var(--cream)}}
+.btn.gold{{background:var(--car);color:var(--ink)}}.btn.gold:hover{{background:#d9bb85}}
+.btn.line{{border-color:rgba(255,255,255,.4);color:var(--cream)}}.btn.dark{{background:var(--ink);color:var(--cream)}}
 .btn.line2{{border-color:var(--ink);color:var(--ink);width:100%;font-size:15px;padding:0 14px}}.btn.line2:hover{{background:var(--ink);color:var(--cream)}}
 .band{{padding:clamp(48px,6vw,80px) 0}}.band.paper{{background:var(--paper)}}.band.dark{{background:var(--choc);color:var(--cream)}}
 .band.dark .eyebrow{{color:var(--car)}}
@@ -347,10 +347,10 @@ details{{border-top:1px solid var(--line);padding:16px 0}}details:last-of-type{{
 summary{{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}}summary::-webkit-details-marker{{display:none}}
 summary::after{{content:"+";color:var(--acc);font-size:22px;line-height:1}}details[open] summary::after{{content:"–"}}
 details p{{color:var(--mute);margin-top:8px;font-size:16px}}
-.end{{text-align:center}}.end p{{color:#e4d9cb;margin:8px auto 24px;max-width:52ch}}
+.end{{text-align:center}}.end p{{color:#cfcfcc;margin:8px auto 24px;max-width:52ch}}
 footer{{background:var(--choc2);color:var(--dmute);font-size:14px;padding:26px 0 30px}}
-footer a{{color:var(--car)}}
-.bar{{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 14px;background:rgba(43,32,26,.97);z-index:6}}
+footer a{{color:var(--cream)}}
+.bar{{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 14px;background:rgba(10,10,10,.97);z-index:6}}
 .bar a{{flex:1}}
 .swipe{{display:none;font-size:13px;color:var(--mute);margin:-4px 0 10px}}.band.dark .swipe{{color:var(--dmute)}}
 .js .rv{{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}}.js .rv.in{{opacity:1;transform:none}}
