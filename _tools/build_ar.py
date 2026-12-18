@@ -62,9 +62,8 @@ h1,h2,h3{line-height:1.35}
 </body>''')
 
 # ---------- asset paths (page lives in /ar/) ----------
-for f in ['cv.pdf', 'signature-cakes.pdf', 'bakery-portfolio-new.pdf', 'pastry-portfolio.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
+for f in ['cv.pdf', 'signature-cakes.pdf', 'pastry-desserts.pdf', 'viennoiserie-bakery.pdf', 'cakes-cookies.pdf', 'breakfast-collection.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
     s = s.replace(f'href="{f}"', f'href="../{f}"')
-s = s.replace('href="Breakfast%20', 'href="../Breakfast%20')
 s = re.sub(r'src="img/', 'src="../img/', s)
 s = re.sub(r'(src|poster|data-v)="vid/', r'\1="../vid/', s)
 R("const P='';", "const P='../';")
@@ -127,8 +126,9 @@ R('rel="noopener">Signature Cakes</a>', 'rel="noopener">الكيكات المم�
 R('<button class="albx" id="albx">Close ✕</button>', '<button class="albx" id="albx">إغلاق ✕</button>')
 R('<span class="go">${L.view} →</span>', '<span class="go">${L.view} ←</span>')
 R('Download full catalogues (PDF):', 'تحميل الكتالوجات الكاملة (PDF):')
-R('rel="noopener">Bakery</a>', 'rel="noopener">المخبوزات</a>')
-R('rel="noopener">Pastry</a>', 'rel="noopener">الحلويات</a>')
+R('rel="noopener">Viennoiserie &amp; Bakery</a>', 'rel="noopener">المعجنات المورّقة والمخبوزات</a>')
+R('rel="noopener">Pastry &amp; Desserts</a>', 'rel="noopener">الحلويات الفرنسية</a>')
+R('rel="noopener">Cakes &amp; Cookies</a>', 'rel="noopener">الكيك والكوكيز</a>')
 R('rel="noopener">Breakfast</a>', 'rel="noopener">الإفطار</a>')
 R('aria-label="Photo viewer"', 'aria-label="عارض الصور"')
 R('style="border-color:var(--cream);color:var(--cream)">Close</button>', 'style="border-color:var(--cream);color:var(--cream)">إغلاق</button>')
