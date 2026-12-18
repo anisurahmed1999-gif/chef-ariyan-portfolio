@@ -5,6 +5,11 @@
 import json, re, urllib.parse, os
 
 src = open('index.html', encoding='utf-8').read()
+# index.html puts a space between labels and values (so AI/search engines read "Current role Head Chef",
+# not "Current roleHead Chef"). Remove it here so the patterns below match, and put it back at the end.
+SPACED = [('</small> <b', '</small><b'), ('</b> <span', '</b><span'), ('</small> <h3', '</small><h3')]
+for a, b in SPACED:
+    src = src.replace(a, b)
 s = src
 
 def R(a, b, n=1):
@@ -156,8 +161,9 @@ R('From trainer in Dhaka to head chef of a Jeddah resort — a steady climb thro
   'من مدرّب في دكا إلى رئيس طهاة في منتجع بجدة، مسيرة تصاعدية ثابتة في مطابخ المخبوزات والحلويات والإفطار.')
 R('<b>12</b><span>chefs in my team across bakery, pastry &amp; breakfast</span>', '<b>12</b><span>طاهيًا في فريقي بين أقسام المخبوزات والحلويات والإفطار</span>')
 R('<h3>Kitchen leadership</h3>', '<h3>قيادة المطبخ</h3>')
-R('<li>Food costing &amp; menu calorie calculations</li><li>Production planning &amp; ordering</li><li>Staff rota &amp; training</li><li>Recipe standards &amp; SOPs</li><li>Menu development &amp; R&amp;D</li><li>Hygiene &amp; food safety (HACCP)</li>',
-  '<li>حساب تكلفة الطعام والسعرات الحرارية لأصناف القائمة</li><li>تخطيط الإنتاج وطلب المواد</li><li>جداول مناوبات الموظفين وتدريبهم</li><li>معايير الوصفات وإجراءات التشغيل القياسية</li><li>ابتكار قوائم الطعام وتطويرها</li><li>النظافة وسلامة الغذاء (HACCP)</li>')
+R('<li><b>Team leadership</b> Leading, scheduling and training a 12-chef team across bakery, pastry and breakfast.</li><li><b>Cost &amp; production</b> Production planning, food costing, menu calorie calculations, ordering and waste control.</li><li><b>Menus &amp; recipes</b> Seasonal menus, new product development, SOPs and recipe cards with exact weights.</li><li><b>Food safety</b> Hygiene standards and HACCP across every production area.</li>',
+  '<li><b>قيادة الفريق</b> قيادة فريق من 12 طاهيًا في أقسام المخبوزات والحلويات والإفطار، وتنظيم جداول عملهم وتدريبهم.</li><li><b>الإنتاج والتكاليف</b> تخطيط الإنتاج، وحساب تكلفة الطعام والسعرات الحرارية لأصناف القائمة، وطلب المواد، والحدّ من الهدر.</li><li><b>القوائم والوصفات</b> قوائم موسمية، وتطوير منتجات جديدة، وإجراءات تشغيل قياسية، وبطاقات وصفات بأوزان دقيقة.</li><li><b>سلامة الغذاء</b> معايير النظافة وتطبيق نظام HACCP في جميع مناطق الإنتاج.</li>')
+R('<span class="albk" id="albk">Collection</span><h3 id="albt">Signature Cakes</h3>', '<span class="albk" id="albk">مجموعة</span><h3 id="albt">الكيكات المميّزة</h3>')
 R('aria-expanded="false">Show full career</button>', 'aria-expanded="false">عرض المسيرة المهنية كاملة</button>')
 skills = [('Laminated dough', 'العجين المورّق'), ('Artisan bread', 'الخبز الحرفي'), ('Modern desserts', 'الحلويات الحديثة'),
           ('Silicone moulds', 'قوالب السيليكون'), ('Breakfast buffet', 'بوفيه الإفطار'), ('Recipe development', 'تطوير الوصفات'),
@@ -332,6 +338,8 @@ assert s[a:b].count('\n [') == 7
 s = s[:a] + 'const jobs=' + json.dumps(jobs_ar, ensure_ascii=False, indent=0) + ';' + s[b:]
 
 # ---------- final check: no English sentence left in visible text ----------
+for a, b in SPACED:
+    s = s.replace(b, a)
 os.makedirs('ar', exist_ok=True)
 open('ar/index.html', 'w', encoding='utf-8').write(s)
 print('ar/index.html written,', len(s), 'chars')

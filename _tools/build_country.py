@@ -502,8 +502,12 @@ vs.forEach(v=>{{v.addEventListener('playing',()=>v.parentNode.classList.add('liv
 if __name__ == "__main__":
     for d in (EN, BN):
         os.makedirs(d["path"], exist_ok=True)
+        html = page(d)
+        # a space between label and value, so AI/search engines read "Phone +966…", not "Phone+966…"
+        for x, y in [('</small><b', '</small> <b'), ('</b><span', '</b> <span'), ('</span><em', '</span> <em'), ('</small><h3', '</small> <h3')]:
+            html = html.replace(x, y)
         with open(d["path"] + "index.html", "w") as f:
-            f.write(page(d))
+            f.write(html)
         print("wrote", d["path"] + "index.html")
     os.makedirs("bn/pastry-consultant-bangladesh", exist_ok=True)
     with open("bn/pastry-consultant-bangladesh/index.html", "w") as f:
