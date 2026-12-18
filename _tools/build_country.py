@@ -14,7 +14,7 @@ def wa(msg):
 
 PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Anisur Rahman Ariyan", "alternateName": "Ariyan Ahmed",
           "jobTitle": "Head Chef, Pastry & Bakery", "nationality": "Bangladeshi",
-          "image": SITE + "/img/chef-anisur-rahman-ariyan.jpg", "url": SITE + "/",
+          "image": SITE + "/img/chef-anisur-rahman-ariyan-2.jpg", "url": SITE + "/",
           "worksFor": {"@type": "Organization", "name": "Dessert Rebels, Indigo Beach Resort"},
           "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": n, "recognizedBy": {"@type": "Organization", "name": "ICI International Culinary Institute"}}
                             for n in ("Bakery, Pastry & Patisserie (36 hours)", "Cake Course (18 hours)", "Dessert Course (18 hours)")],
@@ -201,7 +201,7 @@ def page(d):
     img = root + "img/"; vid = root + "vid/"; home = root; swap = root + d["alt_path"]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Service", "@id": url + "#service", "name": d["svc_name"], "url": url, "inLanguage": L,
-         "image": SITE + "/img/chef-anisur-rahman-ariyan.jpg",
+         "image": SITE + "/img/chef-anisur-rahman-ariyan-2.jpg",
          "areaServed": [{"@type": "Country", "name": "Bangladesh"}, {"@type": "City", "name": "Dhaka"}],
          "serviceType": ["Pastry consulting", "Bakery consulting", "Menu development", "Recipe development", "Kitchen team training", "Pre-opening support"],
          "provider": {"@id": SITE + "/#person"}},
@@ -382,7 +382,7 @@ footer a{{color:var(--cream)}}
       <a class="btn line" href="#packages">{esc(d["pk_eb"])}</a>
     </div>
   </div>
-  <img src="{img}portrait.webp" alt="{esc(d["portrait_alt"])}" width="1000" height="1000" fetchpriority="high">
+  <img src="{img}chef-ariyan-portrait.webp" alt="{esc(d["portrait_alt"])}" width="1000" height="1000" fetchpriority="high">
 </div>
 <div class="wrap"><div class="stats">{stats}</div></div>
 </section>
