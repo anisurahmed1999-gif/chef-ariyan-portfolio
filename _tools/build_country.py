@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Builds the Bangladesh consulting page in English and Bangla.
 Run from the repo root:  python3 _tools/build_country.py
-Pages: /pastry-consultant-bangladesh/ (en) and /bn/pastry-consultant-bangladesh/ (bn)
+Pages: /pastry-consultant-bangladesh/ (bn, default) and /pastry-consultant-bangladesh/en/ (en)
+Old /bn/pastry-consultant-bangladesh/ is a redirect stub to the Bangla page.
 """
 import json, os, urllib.parse
 
@@ -29,12 +30,12 @@ INSTA = ("https://www.instagram.com/anisur_rahman_ariyan_", "@anisur_rahman_ariy
 LINKEDIN = ("https://www.linkedin.com/in/chefariyan", "Anisur Rahman Ariyan")
 
 EN = dict(
-    lang="en", path="pastry-consultant-bangladesh/", alt_path="bn/pastry-consultant-bangladesh/", alt_label="বাংলা", alt_lang="bn",
+    lang="en", path="pastry-consultant-bangladesh/en/", alt_path="pastry-consultant-bangladesh/", alt_label="বাংলা", alt_lang="bn",
     title="Pastry & Bakery Consultant in Bangladesh | French & European Pastry – Chef Anisur Rahman Ariyan",
     desc="French and European pastry and bakery consultant for restaurants, cafés, bakeries and hotels in Dhaka and across Bangladesh. Chef Anisur Rahman Ariyan, a Bangladeshi Head Chef in Jeddah trained by Dutch pastry chefs: croissants and viennoiserie, entremets, modern French desserts, recipes and team training.",
     og_title="Pastry & Bakery Consultant in Bangladesh | Chef Anisur Rahman Ariyan",
     og_desc="European-style cakes, croissants and modern desserts for restaurants, cafés and bakeries in Bangladesh. Recipes, team training and pre-opening support.",
-    back="← Full portfolio", eyebrow="Consulting · Dhaka & all Bangladesh",
+    back="← Full portfolio", eyebrow="Consulting · Dhaka & across Bangladesh",
     h1="Pastry & Bakery Consultant in Bangladesh",
     sub="Specialist in French viennoiserie & modern European pastry",
     lead="I am Chef Anisur Rahman Ariyan (Ariyan Ahmed), a Bangladeshi Head Chef – Pastry & Bakery at Dessert Rebels, Indigo Beach Resort in Jeddah, trained by Dutch pastry chefs. I help restaurants, cafés, bakeries and hotels in Bangladesh create French viennoiserie, modern European desserts and premium café cakes, with recipes and training their own team can follow every day.",
@@ -50,7 +51,7 @@ EN = dict(
     sp_lead="This is what I am trained in and what sets your menu apart: classic French techniques and modern European pastry, adapted to local ingredients and customers.",
     sp=[("k003", "French viennoiserie", "Butter croissants, pain au chocolat, bi-colour croissants, Danish and brioche from properly laminated dough."),
         ("p085", "Modern French patisserie", "Entremets, mirror glazes, mousse cakes, tarts, mille-feuille and velvet-finished desserts."),
-        ("p089", "Showpiece & trompe-l’œil desserts", "Sculpted desserts and fruit that is really a dessert, for premium menus and events."),
+        ("p089", "Showpiece & trompe-l’œil desserts", "Sculpted desserts and trompe-l’œil fruit that is actually a dessert, for premium menus and events."),
         ("c002", "European café cakes & bread", "San Sebastian (Basque) cheesecake, babka, travel cakes and artisan sourdough.")],
     also_h="Also on the menu", also="Celebration and layer cakes · cookies · hotel breakfast items · popular local café items",
     tr_eb="Professional training", tr_h="Trained by European pastry chefs",
@@ -83,7 +84,6 @@ EN = dict(
             ("c002", "San Sebastian cheesecakes", "San Sebastian cheesecakes"), ("p087", "Caramel mille-feuille", "Mille-feuille"),
             ("p089", "Mango entremet, cross-section", "Modern desserts"), ("k002", "Croissant honeycomb crumb", "Laminated dough")],
     all_photos="See all 149 photos",
-    sig_pdf="Signature cakes catalogue (PDF)",
     ce_eb="Certificates", ce_h="Professional training from ICI",
     certs=["Bakery, Pastry & Patisserie", "Cake Course", "Dessert Course"], cert_meta=[m for _, m in CERTS],
     ce_org="ICI International Culinary Institute", ce_view="View certificate →",
@@ -109,7 +109,7 @@ EN = dict(
 )
 
 BN = dict(
-    lang="bn", path="bn/pastry-consultant-bangladesh/", alt_path="pastry-consultant-bangladesh/", alt_label="English", alt_lang="en",
+    lang="bn", path="pastry-consultant-bangladesh/", alt_path="pastry-consultant-bangladesh/en/", alt_label="English", alt_lang="en",
     title="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট | ফ্রেঞ্চ ও ইউরোপিয়ান পেস্ট্রি – শেফ আনিসুর রহমান আরিয়ান",
     desc="ঢাকা ও সারা বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলের জন্য ফ্রেঞ্চ ও ইউরোপিয়ান পেস্ট্রি এবং বেকারি কনসালট্যান্ট। শেফ আনিসুর রহমান আরিয়ান, জেদ্দায় কর্মরত বাংলাদেশি হেড শেফ, ডাচ পেস্ট্রি শেফদের কাছে প্রশিক্ষণপ্রাপ্ত: ক্রোসাঁ ও ভিয়েনোয়াজরি, আঁত্রেমে, আধুনিক ফ্রেঞ্চ ডেজার্ট, রেসিপি ও টিম ট্রেনিং।",
     og_title="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট | শেফ আনিসুর রহমান আরিয়ান",
@@ -143,7 +143,7 @@ BN = dict(
     pk_lead="প্রতিটি প্যাকেজ আপনার কিচেন অনুযায়ী সাজানো হয়। প্রথম আলোচনার পর কাজের পরিধি, সময়সীমা আর ফি ঠিক করা হয়।",
     best="কাদের জন্য", ask="WhatsApp-এ জিজ্ঞেস করুন",
     pk=[("০১", "সরাসরি · ২–৭ দিন", "রেসিপি ও টিম ট্রেনিং", "যেসব বেকারি ও ক্যাফে ক্রোসাঁ বা ইউরোপিয়ান স্টাইলের কেক যোগ করতে চায়",
-         ["মেনুর জন্য নতুন সিগনেচার প্রোডাক্ট", "আপনার টিমকে হাতে-কলমে ট্রেনিং", "গ্রামের হিসাবে মাপসহ লিখিত রেসিপি, ধাপে ধাপে"], "রেসিপি ও টিম ট্রেনিং"),
+         ["মেনুর জন্য নতুন সিগনেচার প্রোডাক্ট", "আপনার টিমকে হাতে-কলমে ট্রেনিং", "গ্রামে মাপা ওজনসহ লিখিত রেসিপি, ধাপে ধাপে"], "রেসিপি ও টিম ট্রেনিং"),
         ("০২", "অনলাইন বা সরাসরি", "মেনু ডেভেলপমেন্ট", "যেসব ক্যাফে ও রেস্টুরেন্ট নতুন পেস্ট্রি, বেকারি বা ডেজার্ট মেনু করতে চায়",
          ["আপনার ক্রেতাদের পছন্দমতো প্রোডাক্টের আইডিয়া", "রেসিপি পরীক্ষা ও স্বাদ যাচাই", "প্রতিটি আইটেমের খরচ ও ক্যালরি হিসাব"], "মেনু ডেভেলপমেন্ট"),
         ("০৩", "প্রজেক্ট অনুযায়ী", "ওপেনিংয়ের আগের সাপোর্ট", "চালু হওয়ার আগে নতুন ক্যাফে, বেকারি ও হোটেল আউটলেট",
@@ -153,7 +153,7 @@ BN = dict(
     pk_msg="হ্যালো শেফ আরিয়ান, বাংলাদেশে আমার ব্যবসার জন্য \"{}\" প্যাকেজ নিয়ে জানতে চাই।",
     swipe="আরও দেখতে সোয়াইপ করুন →",
     dl_eb="আপনি যা পাবেন", dl_h="পরিষ্কার ফলাফল, লিখিতভাবে",
-    dl=[("রেসিপি বুক", "প্রতিটি প্রোডাক্টের রেসিপি গ্রামের হিসাবে মাপসহ, ধাপ আর ফিনিশিংয়ের নোট দিয়ে।"), ("কস্টিং ও ক্যালরি শিট", "মেনুর প্রতিটি আইটেমের খরচ ও ক্যালরি।"),
+    dl=[("রেসিপি বুক", "প্রতিটি প্রোডাক্টের রেসিপি গ্রামে মাপা ওজনসহ, ধাপ আর ফিনিশিংয়ের নোট দিয়ে।"), ("কস্টিং ও ক্যালরি শিট", "মেনুর প্রতিটি আইটেমের খরচ ও ক্যালরি।"),
         ("হাতে-কলমে ট্রেনিং", "প্রতিটি প্রোডাক্ট একই মানে না হওয়া পর্যন্ত আপনার টিম অনুশীলন করে।"), ("প্রোডাকশন প্ল্যান ও SOP", "প্রতিদিনের প্রোডাকশন, সংরক্ষণ আর মান যাচাই।"),
         ("পরবর্তী সাপোর্ট", "প্রজেক্টের পরেও আপনার প্রশ্নের উত্তর, প্ল্যানে যেভাবে ঠিক করা থাকে।")],
     vid_eb="কাজের পেছনের গল্প", vid_h="ভিডিওতে আমার কাজ",
@@ -163,7 +163,6 @@ BN = dict(
             ("c002", "সান সেবাস্তিয়ান চিজকেক", "সান সেবাস্তিয়ান চিজকেক"), ("p087", "ক্যারামেল মিল-ফেই", "মিল-ফেই"),
             ("p089", "ম্যাঙ্গো আঁত্রেমে, ভেতরের অংশ", "আধুনিক ডেজার্ট"), ("k002", "ক্রোসাঁর ভেতরের মৌচাকের মতো গঠন", "ল্যামিনেটেড ডো")],
     all_photos="সব ১৪৯টি ছবি দেখুন",
-    sig_pdf="সিগনেচার কেক ক্যাটালগ (PDF)",
     ce_eb="সার্টিফিকেট", ce_h="ICI থেকে প্রফেশনাল প্রশিক্ষণ",
     certs=["বেকারি, পেস্ট্রি ও প্যাটিসেরি", "কেক কোর্স", "ডেজার্ট কোর্স"], cert_meta=CERTS_BN,
     ce_org="ICI International Culinary Institute", ce_view="সার্টিফিকেট দেখুন →",
@@ -178,7 +177,7 @@ BN = dict(
     fq_eb="প্রশ্ন", fq_h="সাধারণ প্রশ্ন",
     faq=[("আপনি কি বাংলাদেশে কনসালটিং প্রজেক্ট নেন?", "হ্যাঁ। ঢাকা ও সারা বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলের সাথে কাজ করি, অনলাইনে, আর আমার সময় মিললে সরাসরি এসেও।"),
          ("সৌদি আরবে থেকেও কি অনলাইনে সাহায্য করতে পারবেন?", "হ্যাঁ। মেনু রিভিউ, রেসিপি তৈরি, কস্টিং আর সমস্যার সমাধান ভিডিও কল ও WhatsApp-এ করা যায়। হাতে-কলমে ট্রেনিং সরাসরি করাই সবচেয়ে ভালো।"),
-         ("আমার টিমকে কি ক্রোসাঁ আর ইউরোপিয়ান স্টাইলের কেক বানানো শেখাতে পারবেন?", "হ্যাঁ। ল্যামিনেটেড ডো (ক্রোসাঁ, পাঁ-ও-শোকোলা, ড্যানিশ), আঁত্রেমে ও মুস কেক, গ্লেজ, চিজকেক, ট্রাভেল কেক আর ব্রেকফাস্ট আইটেম শেখাই, সাথে গ্রামের হিসাবে মাপসহ লিখিত রেসিপি।"),
+         ("আমার টিমকে কি ক্রোসাঁ আর ইউরোপিয়ান স্টাইলের কেক বানানো শেখাতে পারবেন?", "হ্যাঁ। ল্যামিনেটেড ডো (ক্রোসাঁ, পাঁ-ও-শোকোলা, ড্যানিশ), আঁত্রেমে ও মুস কেক, গ্লেজ, চিজকেক, ট্রাভেল কেক আর ব্রেকফাস্ট আইটেম শেখাই, সাথে গ্রামে মাপা ওজনসহ লিখিত রেসিপি।"),
          ("কোন ধরনের ব্যবসার সাথে কাজ করেন?", "নতুন ও চালু রেস্টুরেন্ট, ক্যাফে, বেকারি, ক্লাউড কিচেন আর হোটেল, যারা নিয়মিত একই মানের প্রিমিয়াম পেস্ট্রি ও বেকারি প্রোডাক্ট চায়।"),
          ("কীভাবে শুরু করব?", "WhatsApp-এ আপনার ব্যবসা, শহর আর কী দরকার লিখে মেসেজ দিন। প্রথম কলের পর কাজের পরিধি, সময়সীমা আর ফি ঠিক করব।")],
     rv_eb="ক্লায়েন্টদের রিভিউ", rv_h="ক্লায়েন্টরা যা বলছেন", reviews=[],
@@ -238,7 +237,7 @@ def page(d):
     body_font = "'Hind Siliguri',Inter,sans-serif" if bn else "Inter,system-ui,sans-serif"
     head_font = "'Hind Siliguri',sans-serif" if bn else "'Cormorant Garamond',Georgia,serif"
     hreflang = (f'<link rel="alternate" hreflang="en" href="{en_url}">\n<link rel="alternate" hreflang="bn" href="{SITE}/{BN["path"]}">\n'
-                f'<link rel="alternate" hreflang="x-default" href="{en_url}">')
+                f'<link rel="alternate" hreflang="x-default" href="{SITE}/{BN["path"]}">')
     sw = esc(d["swipe"])
     return f'''<!DOCTYPE html>
 <html lang="{L}">
@@ -258,11 +257,11 @@ def page(d):
 <meta property="og:site_name" content="Chef Ariyan">
 <meta property="og:title" content="{esc(d["og_title"])}">
 <meta property="og:description" content="{esc(d["og_desc"])}">
-<meta property="og:image" content="{SITE}/img/og-ariyan-2.jpg">
+<meta property="og:image" content="{SITE}/img/og-ariyan-3.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{SITE}/img/og-ariyan-2.jpg">
+<meta name="twitter:image" content="{SITE}/img/og-ariyan-3.jpg">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -383,7 +382,7 @@ footer a{{color:var(--cream)}}
       <a class="btn line" href="#packages">{esc(d["pk_eb"])}</a>
     </div>
   </div>
-  <img src="{img}portrait.webp" alt="{esc(d["portrait_alt"])}" width="900" height="1100" fetchpriority="high">
+  <img src="{img}portrait.webp" alt="{esc(d["portrait_alt"])}" width="1000" height="1000" fetchpriority="high">
 </div>
 <div class="wrap"><div class="stats">{stats}</div></div>
 </section>
@@ -443,7 +442,7 @@ footer a{{color:var(--cream)}}
   <div class="ph">
 {ph}
   </div>
-  <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn dark" href="{home}#work">{esc(d["all_photos"])}</a><a class="btn line2" style="width:auto" href="{home}signature-cakes.pdf" target="_blank" rel="noopener">{esc(d["sig_pdf"])}</a></p>
+  <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn dark" href="{home}#work">{esc(d["all_photos"])}</a></p>
 </div></section>
 <section class="band paper"><div class="wrap">
   <span class="eyebrow">{esc(d["ce_eb"])}</span>
@@ -502,3 +501,11 @@ if __name__ == "__main__":
         with open(d["path"] + "index.html", "w") as f:
             f.write(page(d))
         print("wrote", d["path"] + "index.html")
+    os.makedirs("bn/pastry-consultant-bangladesh", exist_ok=True)
+    with open("bn/pastry-consultant-bangladesh/index.html", "w") as f:
+        f.write(f'''<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><title>Chef Ariyan</title>
+<link rel="canonical" href="{SITE}/{BN["path"]}"><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=/{BN["path"]}"><script>location.replace("/{BN["path"]}"+location.hash)</script>
+</head><body><a href="/{BN["path"]}">{SITE}/{BN["path"]}</a></body></html>
+''')
+    print("wrote redirect stub")

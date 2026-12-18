@@ -179,7 +179,7 @@ R('>View certificate →</a>', '>عرض الشهادة ←</a>', 3)
 R('<h2>Consulting</h2>', '<h2>الاستشارات</h2>')
 R('Hands-on projects for restaurants, hotels, cafés and bakeries. Based in Jeddah — on-site across Saudi Arabia, the Middle East and South Asia, including Bangladesh and India, subject to availability, and online where suitable. Scope, timeline and pricing are agreed after a first conversation.',
   'مشاريع عملية للمطاعم والفنادق والمقاهي والمخابز. مقرّي في جدة، وأعمل ميدانيًا في المملكة العربية السعودية والشرق الأوسط وجنوب آسيا، بما في ذلك بنغلاديش والهند، حسب التوفّر، وعن بُعد عند الاقتضاء. نتّفق على نطاق العمل والجدول الزمني والأسعار بعد أول محادثة بيننا.')
-R('<small>2–7 days · on-site</small><h3>Recipe &amp; team training</h3>', '<small>من يومين إلى 7 أيام · في موقعك</small><h3>الوصفات وتدريب الفريق</h3>')
+R('<small>2–7 days · on-site</small><h3>Recipe &amp; team training</h3>', '<small>من يومين إلى سبعة أيام · في موقعك</small><h3>الوصفات وتدريب الفريق</h3>')
 R('<li>New signature items &amp; recipe handover</li><li>Hands-on training for your team</li><li>Recipe cards with exact weights</li>',
   '<li>أصناف مميّزة جديدة وتسليم الوصفات</li><li>تدريب عملي لفريقك</li><li>بطاقات وصفات بأوزان دقيقة</li>')
 R('<small>Flexible duration</small><h3>Menu development</h3>', '<small>مدة مرنة</small><h3>تطوير القوائم</h3>')
