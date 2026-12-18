@@ -62,7 +62,7 @@ h1,h2,h3{line-height:1.35}
 </body>''')
 
 # ---------- asset paths (page lives in /ar/) ----------
-for f in ['cv.pdf', 'bakery-portfolio-new.pdf', 'pastry-portfolio.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
+for f in ['cv.pdf', 'signature-cakes.pdf', 'bakery-portfolio-new.pdf', 'pastry-portfolio.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
     s = s.replace(f'href="{f}"', f'href="../{f}"')
 s = s.replace('href="Breakfast%20', 'href="../Breakfast%20')
 s = re.sub(r'src="img/', 'src="../img/', s)
@@ -121,8 +121,11 @@ R('Showpiece finishing: sculpted character desserts and presentation', 'اللم
 
 # ---------- work ----------
 R('<h2>Selected work</h2>', '<h2>مختارات من أعمالي</h2>')
-R('All photos are my own work from professional kitchens. Choose a category, or tap any photo to view it large.',
-  'جميع الصور من أعمالي الخاصة في مطابخ احترافية. اختر قسمًا، أو اضغط على أي صورة لعرضها بحجم أكبر.')
+R('Five collections from my work in professional kitchens. Open a collection to see every photo.',
+  'خمس مجموعات من أعمالي في مطابخ احترافية. افتح أي مجموعة لتصفّح جميع صورها.')
+R('rel="noopener">Signature Cakes</a>', 'rel="noopener">الكيكات المميّزة</a>')
+R('<button class="albx" id="albx">Close ✕</button>', '<button class="albx" id="albx">إغلاق ✕</button>')
+R('<span class="go">${L.view} →</span>', '<span class="go">${L.view} ←</span>')
 R('Download full catalogues (PDF):', 'تحميل الكتالوجات الكاملة (PDF):')
 R('rel="noopener">Bakery</a>', 'rel="noopener">المخبوزات</a>')
 R('rel="noopener">Pastry</a>', 'rel="noopener">الحلويات</a>')
@@ -223,8 +226,8 @@ R('© 2026 Chef Anisur Rahman Ariyan · Head Chef, Pastry &amp; Bakery · Jeddah
   '© 2026 الشيف أنيس الرحمن أريان · رئيس طهاة الحلويات والمخبوزات · جدة، المملكة العربية السعودية')
 
 # ---------- script: labels, photo captions, career ----------
-R("const L={cats:[['all','All'],['pastry','Pastry'],['cafe','Cakes & Cookies'],['bakery','Bakery'],['breakfast','Breakfast']],desc:{all:'A quick look across everything I make. Choose a tab to focus.',bakery:'Croissants, bi-colour viennoiserie, brioche, sourdough and artisan bread.',pastry:'Modern French pastry: entremets, glazed and sculpted showpiece desserts.',cafe:'Everyday café favourites: San Sebastian cheesecakes, layer cakes, loaf cakes and cookies.',breakfast:'Hotel breakfast: viennoiserie, egg dishes, tartines and bowls.'},kn:{bakery:'bakery',pastry:'pastry',cafe:'cake & cookie',breakfast:'breakfast'},open:'Open',fewer:'Show fewer',all:(n,k)=>`View all ${n}${k==='all'?'':' '+L.kn[k]} photos`,pos:(i,n)=>`${i} / ${n}`,more:'Show full career (5 more roles)',less:'Show less'};",
-  "const L={cats:[['all','الكل'],['pastry','الحلويات'],['cafe','الكيك والكوكيز'],['bakery','المخبوزات'],['breakfast','الإفطار']],desc:{all:'نظرة سريعة على كل ما أقدّمه. اختر قسمًا لتصفّح أعماله.',bakery:'الكرواسون، والمعجنات المورّقة ثنائية اللون، والبريوش، وخبز الساوردو، والخبز الحرفي.',pastry:'الحلويات الفرنسية الحديثة: الأنتريميه، والحلويات ذات التغطية اللامعة، وقطع العرض المنحوتة.',cafe:'أصناف المقهى اليومية المفضّلة: تشيزكيك سان سباستيان، وكيك الطبقات، وكيك القوالب، والكوكيز.',breakfast:'إفطار الفنادق: المعجنات المورّقة، وأطباق البيض، والتارتين، وأوعية الإفطار.'},open:'فتح',fewer:'عرض أقل',all:(n,k)=>k==='all'?`عرض جميع الصور (${n})`:`عرض جميع صور ${{bakery:'المخبوزات',pastry:'الحلويات',cafe:'الكيك والكوكيز',breakfast:'الإفطار'}[k]} (${n})`,pos:(i,n)=>`${i} من ${n}`,more:'عرض المسيرة المهنية كاملة (5 مناصب أخرى)',less:'عرض أقل'};")
+R("const L={desc:{signature:'Ten layer cakes I designed and made for café, bakery and hotel menus.',bakery:'Croissants, bi-colour viennoiserie, brioche, sourdough and artisan bread.',pastry:'Modern French pastry: entremets, glazed and sculpted showpiece desserts.',cafe:'Everyday café favourites: San Sebastian cheesecakes, layer cakes, loaf cakes and cookies.',breakfast:'Hotel breakfast: viennoiserie, egg dishes, tartines and bowls.'},ttl:{signature:'Signature Cakes',pastry:'Pastry & Desserts',bakery:'Viennoiserie & Bakery',cafe:'Cakes & Cookies',breakfast:'Breakfast'},open:'Open',photos:n=>`${n} photos`,view:'View collection',coll:'Collection',sigNote:'Photos of the actual cakes, retouched for presentation.',pos:(i,n)=>`${i} / ${n}`,more:'Show full career (5 more roles)',less:'Show less'};",
+  "const L={desc:{signature:'عشر كيكات متعددة الطبقات صمّمتُها وحضّرتُها لقوائم المقاهي والمخابز والفنادق.',bakery:'الكرواسون، والمعجنات المورّقة ثنائية اللون، والبريوش، وخبز الساوردو، والخبز الحرفي.',pastry:'الحلويات الفرنسية الحديثة: الأنتريميه، والحلويات ذات التغطية اللامعة، وقطع العرض المنحوتة.',cafe:'أصناف المقهى اليومية المفضّلة: تشيزكيك سان سباستيان، وكيك الطبقات، وكيك القوالب، والكوكيز.',breakfast:'إفطار الفنادق: المعجنات المورّقة، وأطباق البيض، والتارتين، وأوعية الإفطار.'},ttl:{signature:'الكيكات المميّزة',pastry:'الحلويات الفرنسية',bakery:'المعجنات المورّقة والمخبوزات',cafe:'الكيك والكوكيز',breakfast:'الإفطار'},open:'فتح',photos:n=>n===1?'صورة واحدة':n===2?'صورتان':(n%100>=3&&n%100<=10)?`${n} صور`:`${n} صورة`,view:'عرض المجموعة',coll:'مجموعة',sigNote:'صور حقيقية للكيكات نفسها، مُعدَّلة لأغراض العرض.',pos:(i,n)=>`${i} من ${n}`,more:'عرض المسيرة المهنية كاملة (5 مناصب أخرى)',less:'عرض أقل'};")
 R('aria-label="In the kitchen"', 'aria-label="داخل المطبخ"')
 R('alt="Chef Ariyan presenting a tray of velvet skull desserts"', 'alt="الشيف أريان يقدّم صينية من الحلويات المخملية على شكل جمجمة"')
 R('alt="Chef Ariyan with hand-painted chocolate eggs at Dessert Rebels"', 'alt="الشيف أريان مع بيض شوكولاتة مرسوم يدويًا في Dessert Rebels"')
@@ -247,6 +250,11 @@ R("if(e.key==='ArrowRight')open(idx+1);if(e.key==='ArrowLeft')open(idx-1)", "if(
 R("open(idx+(d<0?1:-1))", "open(idx+(d>0?1:-1))")
 
 CAP = {
+ 'Red Fruit & Chocolate Layers': 'طبقات الشوكولاتة والفاكهة الحمراء', 'Golden Cream Slice': 'قطعة كيك بالكريمة الذهبية',
+ 'Chocolate Layer Stack': 'كيكة الشوكولاتة متعددة الطبقات', 'Chocolate Cream Slice': 'قطعة كيك بكريمة الشوكولاتة',
+ 'Golden Ribbon Cake': 'كيكة الأشرطة الذهبية', 'Marble Cream Slice': 'قطعة كيك رخامي بالكريمة',
+ 'Dark Fruit & Cream Slice': 'قطعة كيك بالفواكه الداكنة والكريمة', 'Green & Chocolate Layers': 'طبقات الكيك الأخضر والشوكولاتة',
+ 'Textured Sponge & Cream': 'كيكة إسفنجية بالكريمة', 'Red Fruit Layer Cake': 'كيكة الفاكهة الحمراء متعددة الطبقات',
  'Violet glazed entremet with chocolate tree': 'أنتريميه بتغطية بنفسجية لامعة مع شجرة شوكولاتة',
  '“LOVE” velvet entremet': 'أنتريميه مخملي بكلمة «LOVE»', 'Caramel mille-feuille': 'ميل فوي بالكراميل',
  'Hand-painted chocolate eggs': 'بيض شوكولاتة مرسوم يدويًا', 'Mango entremet, cross-section': 'أنتريميه المانجو، مقطع عرضي',

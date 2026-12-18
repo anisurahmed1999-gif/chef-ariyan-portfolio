@@ -82,7 +82,8 @@ EN = dict(
     photos=[("k003", "Red bi-colour croissants", "Bi-colour croissants"), ("p085", "Violet glazed entremet", "Glazed entremets"),
             ("c002", "San Sebastian cheesecakes", "San Sebastian cheesecakes"), ("p087", "Caramel mille-feuille", "Mille-feuille"),
             ("p089", "Mango entremet, cross-section", "Modern desserts"), ("k002", "Croissant honeycomb crumb", "Laminated dough")],
-    all_photos="See all 139 photos",
+    all_photos="See all 149 photos",
+    sig_pdf="Signature cakes catalogue (PDF)",
     ce_eb="Certificates", ce_h="Professional training from ICI",
     certs=["Bakery, Pastry & Patisserie", "Cake Course", "Dessert Course"], cert_meta=[m for _, m in CERTS],
     ce_org="ICI International Culinary Institute", ce_view="View certificate →",
@@ -161,7 +162,8 @@ BN = dict(
     photos=[("k003", "লাল বাই-কালার ক্রোসাঁ", "বাই-কালার ক্রোসাঁ"), ("p085", "বেগুনি গ্লেজড আঁত্রেমে", "গ্লেজড আঁত্রেমে"),
             ("c002", "সান সেবাস্তিয়ান চিজকেক", "সান সেবাস্তিয়ান চিজকেক"), ("p087", "ক্যারামেল মিল-ফেই", "মিল-ফেই"),
             ("p089", "ম্যাঙ্গো আঁত্রেমে, ভেতরের অংশ", "আধুনিক ডেজার্ট"), ("k002", "ক্রোসাঁর ভেতরের মৌচাকের মতো গঠন", "ল্যামিনেটেড ডো")],
-    all_photos="সব ১৩৯টি ছবি দেখুন",
+    all_photos="সব ১৪৯টি ছবি দেখুন",
+    sig_pdf="সিগনেচার কেক ক্যাটালগ (PDF)",
     ce_eb="সার্টিফিকেট", ce_h="ICI থেকে প্রফেশনাল প্রশিক্ষণ",
     certs=["বেকারি, পেস্ট্রি ও প্যাটিসেরি", "কেক কোর্স", "ডেজার্ট কোর্স"], cert_meta=CERTS_BN,
     ce_org="ICI International Culinary Institute", ce_view="সার্টিফিকেট দেখুন →",
@@ -441,7 +443,7 @@ footer a{{color:var(--cream)}}
   <div class="ph">
 {ph}
   </div>
-  <p style="margin-top:20px"><a class="btn dark" href="{home}#work">{esc(d["all_photos"])}</a></p>
+  <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn dark" href="{home}#work">{esc(d["all_photos"])}</a><a class="btn line2" style="width:auto" href="{home}signature-cakes.pdf" target="_blank" rel="noopener">{esc(d["sig_pdf"])}</a></p>
 </div></section>
 <section class="band paper"><div class="wrap">
   <span class="eyebrow">{esc(d["ce_eb"])}</span>
