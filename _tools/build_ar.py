@@ -67,7 +67,7 @@ h1,h2,h3{line-height:1.35}
 </body>''')
 
 # ---------- asset paths (page lives in /ar/) ----------
-for f in ['cv.pdf', 'Anisur-Rahman-Ariyan-CV.pdf', 'signature-cakes.pdf', 'pastry-desserts.pdf', 'viennoiserie-bakery.pdf', 'cakes-cookies.pdf', 'breakfast-collection.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
+for f in ['cv.pdf', 'Anisur-Rahman-Ariyan-CV.pdf', 'signature-cakes-collection.pdf', 'pastry-desserts.pdf', 'viennoiserie-bakery.pdf', 'cakes-cookies.pdf', 'breakfast-collection.pdf', 'Course-Certificate-1.pdf', 'Course-Certificate-2.pdf', 'Course-Certificate-3.pdf']:
     s = s.replace(f'href="{f}"', f'href="../{f}"')
 s = re.sub(r'src="img/', 'src="../img/', s)
 s = re.sub(r'(src|poster|data-v)="vid/', r'\1="../vid/', s)
@@ -264,11 +264,11 @@ R("if(e.key==='ArrowRight')open(idx+1);if(e.key==='ArrowLeft')open(idx-1)", "if(
 R("open(idx+(d<0?1:-1))", "open(idx+(d>0?1:-1))")
 
 CAP = {
- 'Red Fruit & Chocolate Layers': 'طبقات الشوكولاتة والفاكهة الحمراء', 'Golden Cream Slice': 'قطعة كيك بالكريمة الذهبية',
- 'Chocolate Layer Stack': 'كيكة الشوكولاتة متعددة الطبقات', 'Chocolate Cream Slice': 'قطعة كيك بكريمة الشوكولاتة',
- 'Golden Ribbon Cake': 'كيكة الأشرطة الذهبية', 'Marble Cream Slice': 'قطعة كيك رخامي بالكريمة',
- 'Dark Fruit & Cream Slice': 'قطعة كيك بالفواكه الداكنة والكريمة', 'Green & Chocolate Layers': 'طبقات الكيك الأخضر والشوكولاتة',
- 'Textured Sponge & Cream': 'كيكة إسفنجية بالكريمة', 'Red Fruit Layer Cake': 'كيكة الفاكهة الحمراء متعددة الطبقات',
+ 'Black Forest Cake': 'كيكة الغابة السوداء', 'Mango Coconut Orange Cake': 'كيكة المانجو وجوز الهند والبرتقال',
+ 'Chocolate Fudge Cake': 'كيكة فدج الشوكولاتة', 'Coffee Choco Cake': 'كيكة القهوة والشوكولاتة',
+ 'Mango Passion Fruit Cake': 'كيكة المانجو والباشن فروت', 'Marble Cake': 'كيكة الماربل',
+ 'Blueberry Cheese Cake': 'كيكة البلوبيري بالجبن', 'Nutella Pistachio Cake': 'كيكة النوتيلا والفستق',
+ 'Carrot Cake': 'كيكة الجزر', 'Strawberry Cake': 'كيكة الفراولة',
  'Violet glazed entremet with chocolate tree': 'أنتريميه بتغطية بنفسجية لامعة مع شجرة شوكولاتة',
  '“LOVE” velvet entremet': 'أنتريميه مخملي بكلمة «LOVE»', 'Caramel mille-feuille': 'ميل فوي بالكراميل',
  'Hand-painted chocolate eggs': 'بيض شوكولاتة مرسوم يدويًا', 'Mango entremet, cross-section': 'أنتريميه المانجو، مقطع عرضي',
