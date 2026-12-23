@@ -23,7 +23,7 @@ PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Anisur Rahman Ar
 
 CERTS = [("Course-Certificate-1.pdf", "36 hours · April 2025"), ("Course-Certificate-3.pdf", "18 hours · April 2026"), ("Course-Certificate-2.pdf", "18 hours · June 2026")]
 CERTS_BN = ["৩৬ ঘণ্টা · এপ্রিল ২০২৫", "১৮ ঘণ্টা · এপ্রিল ২০২৬", "১৮ ঘণ্টা · জুন ২০২৬"]
-VIDEOS = ["mango", "croissant", "cloud"]
+VIDEOS = ["mango", "croissant-cut", "cloud"]
 EMAIL = "contact" + "@" + "chefariyan.com"
 PHONE = "+966 58 036 9396"
 INSTA = ("https://www.instagram.com/anisur_rahman_ariyan_", "@anisur_rahman_ariyan_")
@@ -83,7 +83,7 @@ EN = dict(
     photos=[("k003", "Red bi-colour croissants", "Bi-colour croissants"), ("p085", "Violet glazed entremet", "Glazed entremets"),
             ("c002", "San Sebastian cheesecakes", "San Sebastian cheesecakes"), ("p087", "Caramel mille-feuille", "Mille-feuille"),
             ("p089", "Mango entremet, cross-section", "Modern desserts"), ("k002", "Croissant honeycomb crumb", "Laminated dough")],
-    all_photos="See all 211 photos",
+    all_photos="See all 215 photos",
     ce_eb="Certificates", ce_h="Professional training from ICI",
     certs=["Bakery, Pastry & Patisserie", "Cake Course", "Dessert Course"], cert_meta=[m for _, m in CERTS],
     ce_org="ICI International Culinary Institute", ce_view="View certificate →",
@@ -162,7 +162,7 @@ BN = dict(
     photos=[("k003", "লাল বাই-কালার ক্রোসাঁ", "বাই-কালার ক্রোসাঁ"), ("p085", "বেগুনি গ্লেজড আঁত্রেমে", "গ্লেজড আঁত্রেমে"),
             ("c002", "সান সেবাস্তিয়ান চিজকেক", "সান সেবাস্তিয়ান চিজকেক"), ("p087", "ক্যারামেল মিল-ফেই", "মিল-ফেই"),
             ("p089", "ম্যাঙ্গো আঁত্রেমে, ভেতরের অংশ", "আধুনিক ডেজার্ট"), ("k002", "ক্রোসাঁর ভেতরের মৌচাকের মতো গঠন", "ল্যামিনেটেড ডো")],
-    all_photos="সব ২১১টি ছবি দেখুন",
+    all_photos="সব ২১৫টি ছবি দেখুন",
     ce_eb="সার্টিফিকেট", ce_h="ICI থেকে প্রফেশনাল প্রশিক্ষণ",
     certs=["বেকারি, পেস্ট্রি ও প্যাটিসেরি", "কেক কোর্স", "ডেজার্ট কোর্স"], cert_meta=CERTS_BN,
     ce_org="ICI International Culinary Institute", ce_view="সার্টিফিকেট দেখুন →",
@@ -366,6 +366,7 @@ footer a{{color:var(--cream)}}
  .swipe{{display:block}}.stats b{{font-size:38px}}}}
 {".stats b,.pkh .no,.career .yr{font-family:'Hind Siliguri',sans-serif}.steps li::before{content:'০' counter(s,bengali)}" if bn else ""}
 @media(max-width:480px){{.ph{{gap:6px}}.ph figcaption{{display:none}}.career{{grid-template-columns:1fr}}}}
+{BDLUX}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -404,13 +405,13 @@ footer a{{color:var(--cream)}}
   </ul>
 </div></section>
 <section class="band"><div class="wrap tr">
-  <figure><img src="{img}train1.webp" alt="{esc(d["tr_alt1"])}" loading="lazy" width="1200" height="1200"><figcaption>{esc(d["tr_cap1"])}</figcaption></figure>
+  <figure><img src="{img}train-chefs-1.webp" alt="{esc(d["tr_alt1"])}" loading="lazy" width="1600" height="1600"><figcaption>{esc(d["tr_cap1"])}</figcaption></figure>
   <div>
     <span class="eyebrow">{esc(d["tr_eb"])}</span>
     <h2>{esc(d["tr_h"])}</h2>
     <p class="txt">{esc(d["tr_p"])}</p>
     {mentors}
-    <figure class="p2"><img src="{img}train2.webp" alt="{esc(d["tr_alt2"])}" loading="lazy" width="1400" height="868"><figcaption>{esc(d["tr_cap2"])}</figcaption></figure>
+    <figure class="p2"><img src="{img}train-chefs-2.webp" alt="{esc(d["tr_alt2"])}" loading="lazy" width="1800" height="986"><figcaption>{esc(d["tr_cap2"])}</figcaption></figure>
   </div>
 </div></section>
 <section class="band" id="packages"><div class="wrap">
@@ -498,6 +499,8 @@ vs.forEach(v=>{{v.addEventListener('playing',()=>v.parentNode.classList.add('liv
 </body>
 </html>
 '''
+
+BDLUX = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bd_lux.css")).read()
 
 if __name__ == "__main__":
     for d in (EN, BN):

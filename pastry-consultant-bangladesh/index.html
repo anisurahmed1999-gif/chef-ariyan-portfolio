@@ -127,6 +127,36 @@ footer a{color:var(--cream)}
  .swipe{display:block}.stats b{font-size:38px}}
 .stats b,.pkh .no,.career .yr{font-family:'Hind Siliguri',sans-serif}.steps li::before{content:'০' counter(s,bengali)}
 @media(max-width:480px){.ph{gap:6px}.ph figcaption{display:none}.career{grid-template-columns:1fr}}
+:root{--line:#e8e0d0;--paper:#f6f2ea;
+--goldg:linear-gradient(135deg,#f0dcab 0%,#d4b57a 38%,#b8924f 70%,#e3c78f 100%);
+--gb:radial-gradient(110% 70% at 50% -12%,rgba(255,255,255,.075),rgba(255,255,255,0) 58%),radial-gradient(55% 45% at 100% 0%,rgba(200,166,107,.10),rgba(200,166,107,0) 70%),radial-gradient(50% 40% at 0% 100%,rgba(200,166,107,.06),rgba(200,166,107,0) 70%),linear-gradient(180deg,#0e0e0f 0%,#070707 55%,#030303 100%);
+--gw:radial-gradient(120% 70% at 50% -10%,#ffffff 0%,rgba(255,255,255,0) 62%),radial-gradient(45% 40% at 100% 0%,rgba(200,166,107,.07),rgba(200,166,107,0) 70%),linear-gradient(180deg,#fefdfb 0%,#f4f0e8 100%);
+--gw2:radial-gradient(120% 70% at 50% -10%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 60%),radial-gradient(45% 40% at 0% 0%,rgba(200,166,107,.08),rgba(200,166,107,0) 70%),linear-gradient(180deg,#f9f6f0 0%,#efe9de 100%);
+--card:linear-gradient(180deg,#ffffff 0%,#fbf9f4 60%,#f6f2ea 100%);
+--cardsh:inset 0 1px 0 #fff,0 1px 2px rgba(60,45,20,.05),0 22px 40px -28px rgba(60,45,20,.38);
+--fr-l:linear-gradient(145deg,#ffffff 0%,#f3eee4 100%);--fr-d:linear-gradient(145deg,#211d16 0%,#0c0c0c 100%)}
+body{background:#fefdfb}
+.band:not(.paper):not(.dark){background:var(--gw);box-shadow:inset 0 1px 0 #fff}
+.band.paper{background:var(--gw2);box-shadow:inset 0 1px 0 #fff}
+.band.dark,.hero{background:var(--gb);box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.nav{background:linear-gradient(180deg,rgba(22,22,22,.94),rgba(6,6,6,.96));border-bottom:1px solid rgba(200,166,107,.28)}
+footer{background:linear-gradient(180deg,#050505,#000);border-top:1px solid rgba(200,166,107,.22)}
+.eyebrow::before{content:"";display:inline-block;width:26px;height:1px;background:currentColor;opacity:.75;vertical-align:middle;margin-inline-end:10px;transform:translateY(-1px)}
+.btn{border-radius:3px;position:relative;overflow:hidden}
+.btn.gold{background:var(--goldg);color:#0a0a0a;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 12px 28px -14px rgba(200,166,107,.55)}
+.btn.gold:hover{background:linear-gradient(135deg,#fff5dc,#e8cf98 50%,#c9a564)}
+.btn.dark{background:linear-gradient(180deg,#2b2b2b 0%,#0b0b0b 55%,#000 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 46%,transparent 62%);transform:translateX(-130%);transition:transform .9s ease;pointer-events:none}
+.btn:hover::after{transform:translateX(130%)}
+.hero img{padding:8px;background:var(--fr-d);border:1px solid rgba(200,166,107,.7);outline:1px solid rgba(200,166,107,.35);outline-offset:-5px;box-shadow:0 40px 90px -40px rgba(200,166,107,.3),0 30px 60px -30px rgba(0,0,0,.8)}
+.tr figure img,.ph img,.spc img{padding:6px;background:var(--fr-l);border:1px solid rgba(200,166,107,.6);outline:1px solid rgba(200,166,107,.28);outline-offset:-4px;box-shadow:0 22px 44px -30px rgba(60,45,20,.5)}
+.band.dark .ph img{background:var(--fr-d)}
+.kv video,.kv .kp{padding:7px;background:var(--fr-d);border:1px solid rgba(200,166,107,.6);outline:1px solid rgba(200,166,107,.25);outline-offset:-4px}
+.kv{box-shadow:0 30px 60px -36px rgba(0,0,0,.9)}
+.pkc,.cert,.rvc,.spc{background:var(--card);border-color:rgba(200,166,107,.38);box-shadow:var(--cardsh);border-radius:3px}
+.pkc:hover,.cert:hover{border-color:rgba(200,166,107,.75)}
+@media (prefers-reduced-motion:reduce){.btn::after{display:none}}
+
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -171,13 +201,13 @@ footer a{color:var(--cream)}
   </ul>
 </div></section>
 <section class="band"><div class="wrap tr">
-  <figure><img src="../img/train1.webp" alt="Dessert Rebels-এ শেফ Peter Remmelzwaal ও শেফ Roel Wagenaar-এর সাথে শেফ আরিয়ান" loading="lazy" width="1200" height="1200"><figcaption>জেদ্দার Dessert Rebels-এ শেফ Peter Remmelzwaal (বাঁয়ে) ও শেফ Roel Wagenaar-এর (ডানে) সাথে।</figcaption></figure>
+  <figure><img src="../img/train-chefs-1.webp" alt="Dessert Rebels-এ শেফ Peter Remmelzwaal ও শেফ Roel Wagenaar-এর সাথে শেফ আরিয়ান" loading="lazy" width="1600" height="1600"><figcaption>জেদ্দার Dessert Rebels-এ শেফ Peter Remmelzwaal (বাঁয়ে) ও শেফ Roel Wagenaar-এর (ডানে) সাথে।</figcaption></figure>
   <div>
     <span class="eyebrow">প্রফেশনাল প্রশিক্ষণ</span>
     <h2>ইউরোপিয়ান পেস্ট্রি শেফদের কাছে প্রশিক্ষণ</h2>
     <p class="txt">Dessert Rebels-এ দুজন ডাচ পেস্ট্রি শেফের কাছে ভিয়েনোয়াজরি (ক্রোসাঁ-জাতীয় পেস্ট্রি) আর আধুনিক ডেজার্টে হাতে-কলমে প্রশিক্ষণ নিয়েছি। ল্যামিনেটেড ক্রোসাঁ ডো থেকে গ্লেজড আঁত্রেমে পর্যন্ত, সেই একই পদ্ধতি আমি আপনার কিচেনে নিয়ে আসি।</p>
     <div class="m"><small>নেদারল্যান্ডস</small> <b>Chef Roel Wagenaar</b> <span>ভিয়েনোয়াজরি বিশেষজ্ঞ · আন্তর্জাতিক মাস্টারক্লাস · Holy Sweets-এর মালিক</span></div><div class="m"><small>নেদারল্যান্ডস</small> <b>Chef Peter Remmelzwaal</b> <span>Veliche Gourmet-এর সুইট শেফ · ডাচ পেস্ট্রি টিমের সদস্য</span></div>
-    <figure class="p2"><img src="../img/train2.webp" alt="অতিথি ডাচ পেস্ট্রি শেফদের সাথে, তাঁদের শোপিস ডেজার্টের পাশে শেফ আরিয়ান" loading="lazy" width="1400" height="868"><figcaption>অতিথি শেফদের সাথে, তাঁদের শোপিস ডেজার্টের পাশে।</figcaption></figure>
+    <figure class="p2"><img src="../img/train-chefs-2.webp" alt="অতিথি ডাচ পেস্ট্রি শেফদের সাথে, তাঁদের শোপিস ডেজার্টের পাশে শেফ আরিয়ান" loading="lazy" width="1800" height="986"><figcaption>অতিথি শেফদের সাথে, তাঁদের শোপিস ডেজার্টের পাশে।</figcaption></figure>
   </div>
 </div></section>
 <section class="band" id="packages"><div class="wrap">
@@ -209,7 +239,7 @@ footer a{color:var(--cream)}
   <p class="swipe" aria-hidden="true">আরও দেখতে সোয়াইপ করুন →</p>
   <div class="vg">
     <figure class="kv"><img class="kp" src="../vid/mango.webp" alt="" loading="lazy" width="720" height="900"><video poster="../vid/mango.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="ম্যাঙ্গো ট্রম্প-লয় — গ্লেজ, স্প্রে, ফিনিশিং"></video><figcaption>ম্যাঙ্গো ট্রম্প-লয় — গ্লেজ, স্প্রে, ফিনিশিং</figcaption></figure>
-    <figure class="kv"><img class="kp" src="../vid/croissant.webp" alt="" loading="lazy" width="720" height="900"><video poster="../vid/croissant.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="ক্রোসাঁ — ভেতরের মৌচাকের মতো গঠন"></video><figcaption>ক্রোসাঁ — ভেতরের মৌচাকের মতো গঠন</figcaption></figure>
+    <figure class="kv"><img class="kp" src="../vid/croissant-cut.webp" alt="" loading="lazy" width="720" height="900"><video poster="../vid/croissant-cut.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="ক্রোসাঁ — ভেতরের মৌচাকের মতো গঠন"></video><figcaption>ক্রোসাঁ — ভেতরের মৌচাকের মতো গঠন</figcaption></figure>
     <figure class="kv"><img class="kp" src="../vid/cloud.webp" alt="" loading="lazy" width="720" height="900"><video poster="../vid/cloud.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="ক্লাউড কেক — ঢালা, ছিটানো, কাটা"></video><figcaption>ক্লাউড কেক — ঢালা, ছিটানো, কাটা</figcaption></figure>
   </div>
 </div></section>
@@ -224,7 +254,7 @@ footer a{color:var(--cream)}
     <figure><img src="../img/t/p089.webp" alt="ম্যাঙ্গো আঁত্রেমে, ভেতরের অংশ – Chef Ariyan" loading="lazy" width="480" height="600"><figcaption>আধুনিক ডেজার্ট</figcaption></figure>
     <figure><img src="../img/t/k002.webp" alt="ক্রোসাঁর ভেতরের মৌচাকের মতো গঠন – Chef Ariyan" loading="lazy" width="480" height="600"><figcaption>ল্যামিনেটেড ডো</figcaption></figure>
   </div>
-  <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn dark" href="../#work">সব ২১১টি ছবি দেখুন</a></p>
+  <p style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn dark" href="../#work">সব ২১৫টি ছবি দেখুন</a></p>
 </div></section>
 <section class="band paper"><div class="wrap">
   <span class="eyebrow">সার্টিফিকেট</span>
