@@ -21,8 +21,8 @@ PERSON = {"@type": "Person", "@id": SITE + "/#person", "name": "Anisur Rahman Ar
           "email": "contact" + "@" + "chefariyan.com",
           "sameAs": ["https://www.linkedin.com/in/chefariyan", "https://www.instagram.com/anisur_rahman_ariyan_"]}
 
-CERTS = [("Course-Certificate-1.pdf", "36 hours · April 2025"), ("Course-Certificate-3.pdf", "18 hours · April 2026"), ("Course-Certificate-2.pdf", "18 hours · June 2026")]
-CERTS_BN = ["৩৬ ঘণ্টা · এপ্রিল ২০২৫", "১৮ ঘণ্টা · এপ্রিল ২০২৬", "১৮ ঘণ্টা · জুন ২০২৬"]
+CERTS = [("Course-Certificate-1.pdf", "Online · 36 hours · April 2025"), ("Course-Certificate-3.pdf", "Online · 18 hours · April 2026"), ("Course-Certificate-2.pdf", "Online · 18 hours · June 2026")]
+CERTS_BN = ["অনলাইন · ৩৬ ঘণ্টা · এপ্রিল ২০২৫", "অনলাইন · ১৮ ঘণ্টা · এপ্রিল ২০২৬", "অনলাইন · ১৮ ঘণ্টা · জুন ২০২৬"]
 VIDEOS = ["mango", "croissant-cut", "cloud"]
 EMAIL = "contact" + "@" + "chefariyan.com"
 PHONE = "+966 58 036 9396"
@@ -32,7 +32,7 @@ LINKEDIN = ("https://www.linkedin.com/in/chefariyan", "Anisur Rahman Ariyan")
 EN = dict(
     lang="en", path="pastry-consultant-bangladesh/en/", alt_path="pastry-consultant-bangladesh/", alt_label="বাংলা", alt_lang="bn",
     title="Pastry & Bakery Consultant in Bangladesh | French & European Pastry – Chef Anisur Rahman Ariyan",
-    desc="French and European pastry and bakery consultant for restaurants, cafés, bakeries and hotels in Dhaka and across Bangladesh. Chef Anisur Rahman Ariyan, a Bangladeshi Head Chef in Jeddah trained by Dutch pastry chefs: croissants and viennoiserie, entremets, modern French desserts, recipes and team training.",
+    desc="French and European pastry and bakery consultant for restaurants, cafés, bakeries and hotels in Dhaka and across Bangladesh. Chef Anisur Rahman Ariyan, a Bangladeshi Head Chef in Jeddah trained by Dutch pastry chefs. Croissants and viennoiserie, entremets, modern French desserts, recipes and team training.",
     og_title="Pastry & Bakery Consultant in Bangladesh | Chef Anisur Rahman Ariyan",
     og_desc="European-style cakes, croissants and modern desserts for restaurants, cafés and bakeries in Bangladesh. Recipes, team training and pre-opening support.",
     back="← Full portfolio", eyebrow="Consulting · Dhaka & across Bangladesh",
@@ -41,14 +41,14 @@ EN = dict(
     lead="I am Chef Anisur Rahman Ariyan (Ariyan Ahmed), a Bangladeshi Head Chef – Pastry & Bakery at Dessert Rebels, Indigo Beach Resort in Jeddah, trained by Dutch pastry chefs. I help restaurants, cafés, bakeries and hotels in Bangladesh create French viennoiserie, modern European desserts and premium café cakes, with recipes and training their own team can follow every day.",
     cta="Discuss your project on WhatsApp", cta_msg="Hello Chef Ariyan, I would like to discuss a pastry/bakery consulting project in Bangladesh.",
     portrait_alt="Chef Anisur Rahman Ariyan (Ariyan Ahmed), pastry and bakery consultant for Bangladesh",
-    stats=[("~10", "years in pastry & bakery"), ("12", "chefs in my team"), ("2", "Dutch pastry chefs trained me"), ("3", "ICI certificates")],
+    stats=[("~10", "years in pastry & bakery"), ("12", "chefs in my team"), ("5", "languages I work in"), ("3", "ICI certificates")],
     why_eb="Why work with me", why_h="International standards, local understanding",
     why=[("Started in Dhaka", "My career began at Noor Bakery Pastry and Boutique Cafe in Dhaka, so I know local kitchens, ingredients and customers."),
          ("Head Chef in Saudi Arabia", "I lead a team of 12 chefs across pastry, bakery and breakfast at a resort in Jeddah."),
          ("Trained by Dutch pastry chefs", "Hands-on training in viennoiserie and modern desserts with Peter Remmelzwaal and Roel Wagenaar."),
          ("Built for business", "Food costing, menu calorie calculations, recipe standards and SOPs, not just beautiful products.")],
     sp_eb="My specialty", sp_h="French & European pastry, made for Bangladesh",
-    sp_lead="This is what I am trained in and what sets your menu apart: classic French techniques and modern European pastry, adapted to local ingredients and customers.",
+    sp_lead="This is what I am trained in and what will set your menu apart: classic French techniques and modern European pastry, adapted to local ingredients and customers.",
     sp=[("k003", "French viennoiserie", "Butter croissants, pain au chocolat, bi-colour croissants, Danish and brioche from properly laminated dough."),
         ("p085", "Modern French patisserie", "Entremets, mirror glazes, mousse cakes, tarts, mille-feuille and velvet-finished desserts."),
         ("p089", "Showpiece & trompe-l’œil desserts", "Sculpted desserts and trompe-l’œil fruit that is actually a dessert, for premium menus and events."),
@@ -59,7 +59,7 @@ EN = dict(
     mentors=[("Netherlands", "Chef Roel Wagenaar", "Viennoiserie expert · international masterclasses · owner of Holy Sweets"),
              ("Netherlands", "Chef Peter Remmelzwaal", "Sweet chef at Veliche Gourmet · member of the Dutch Pastry Team")],
     tr_alt1="Chef Ariyan with Chef Peter Remmelzwaal and Chef Roel Wagenaar at Dessert Rebels", tr_cap1="With Chef Peter Remmelzwaal (left) and Chef Roel Wagenaar (right) at Dessert Rebels, Jeddah.",
-    tr_alt2="Chef Ariyan with the visiting Dutch pastry chefs beside their showpiece desserts", tr_cap2="With the visiting chefs, beside the showpiece desserts.",
+    tr_alt2="Chef Ariyan with the visiting Dutch pastry chefs beside the showpiece desserts they made together", tr_cap2="With the visiting chefs, beside the showpiece desserts we made together.",
     pk_eb="Consulting packages", pk_h="Choose what your business needs",
     pk_lead="Every package is tailored to your kitchen. Scope, timeline and fee are agreed after a first conversation.",
     best="Best for", ask="Ask on WhatsApp",
@@ -77,19 +77,19 @@ EN = dict(
     dl=[("Recipe book", "Every product in grams, with steps and finishing notes."), ("Costing & calorie sheet", "Food cost and calories for each menu item."),
         ("Hands-on training", "Your team practises each product until it is consistent."), ("Production plan & SOPs", "Daily production, storage and quality checks."),
         ("Follow-up support", "Answers to your questions after the project, as agreed in your plan.")],
-    vid_eb="Behind the work", vid_h="The work, in motion",
+    vid_eb="Behind the work", vid_h="Craft in motion",
     vids=["Mango trompe-l’œil — glaze, spray, finish", "Croissant — the honeycomb inside", "Cloud cake — pour, dust, cut"],
     ph_eb="My work", ph_h="Products I can teach your team",
     photos=[("k003", "Red bi-colour croissants", "Bi-colour croissants"), ("p085", "Violet glazed entremet", "Glazed entremets"),
             ("c002", "San Sebastian cheesecakes", "San Sebastian cheesecakes"), ("p087", "Caramel mille-feuille", "Mille-feuille"),
             ("p089", "Mango entremet, cross-section", "Modern desserts"), ("k002", "Croissant honeycomb crumb", "Laminated dough")],
     all_photos="See all 215 photos",
-    ce_eb="Certificates", ce_h="Professional training from ICI",
+    ce_eb="Certificates", ce_h="Online professional courses from ICI",
     certs=["Bakery, Pastry & Patisserie", "Cake Course", "Dessert Course"], cert_meta=[m for _, m in CERTS],
     ce_org="ICI International Culinary Institute", ce_view="View certificate →",
     ca_eb="Career", ca_h="From Dhaka to Jeddah",
-    career=[("2017 – 2022", "Dhaka, Bangladesh", "Bakery trainer at Noor Bakery Pastry, then pastry & bakery at Boutique Cafe"),
-            ("2022 – 2024", "Madinah & Riyadh", "Mövenpick Anwar Al Madinah, then BK Boutique, Riyadh"),
+    career=[("2017 – 2022", "Dhaka, Bangladesh", "Bakery trainer at Noor Bakery Pastry, then Pastry & Bakery Commis at Boutique Cafe"),
+            ("2022 – 2024", "Madinah & Riyadh", "Mövenpick Hotel Anwar Al Madinah, then BK Boutique, Riyadh"),
             ("2024 – 2025", "Riyadh", "Pastry & Bakery CDP, Mia’s Kitchen"),
             ("2025 – now", "Jeddah", "Senior CDP, then Head Chef at Dessert Rebels, Indigo Beach Resort")],
     st_eb="How it works", st_h="Simple, clear steps",
@@ -111,39 +111,39 @@ EN = dict(
 BN = dict(
     lang="bn", path="pastry-consultant-bangladesh/", alt_path="pastry-consultant-bangladesh/en/", alt_label="English", alt_lang="en",
     title="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট | ফ্রেঞ্চ ও ইউরোপিয়ান পেস্ট্রি – শেফ আনিসুর রহমান আরিয়ান",
-    desc="ঢাকা ও সারা বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলের জন্য ফ্রেঞ্চ ও ইউরোপিয়ান পেস্ট্রি এবং বেকারি কনসালট্যান্ট। শেফ আনিসুর রহমান আরিয়ান, জেদ্দায় কর্মরত বাংলাদেশি হেড শেফ, ডাচ পেস্ট্রি শেফদের কাছে প্রশিক্ষণপ্রাপ্ত: ক্রোসাঁ ও ভিয়েনোয়াজরি, আঁত্রেমে, আধুনিক ফ্রেঞ্চ ডেজার্ট, রেসিপি ও টিম ট্রেনিং।",
+    desc="ঢাকা ও সারা বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলের জন্য ফ্রেঞ্চ ও ইউরোপিয়ান পেস্ট্রি এবং বেকারি কনসালট্যান্ট। শেফ আনিসুর রহমান আরিয়ান, জেদ্দায় কর্মরত বাংলাদেশি হেড শেফ, ডাচ পেস্ট্রি শেফদের কাছে প্রশিক্ষণপ্রাপ্ত। ক্রোসাঁ ও ভিয়েনোয়াজরি, আঁত্রেমে, আধুনিক ফ্রেঞ্চ ডেজার্ট, রেসিপি ও টিম ট্রেনিং।",
     og_title="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট | শেফ আনিসুর রহমান আরিয়ান",
     og_desc="বাংলাদেশের রেস্টুরেন্ট, ক্যাফে ও বেকারির জন্য ইউরোপিয়ান স্টাইলের কেক, ক্রোসাঁ ও আধুনিক ডেজার্ট। রেসিপি, টিম ট্রেনিং ও ওপেনিংয়ের আগের সাপোর্ট।",
     back="← পুরো পোর্টফোলিও", eyebrow="কনসালটিং · ঢাকা ও সারা বাংলাদেশ",
     h1="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট",
     sub="ফ্রেঞ্চ ভিয়েনোয়াজরি ও আধুনিক ইউরোপিয়ান পেস্ট্রিতে বিশেষজ্ঞ",
-    lead="আমি শেফ আনিসুর রহমান আরিয়ান (আরিয়ান আহমেদ), সৌদি আরবের জেদ্দায় Dessert Rebels, Indigo Beach Resort-এর বাংলাদেশি হেড শেফ – পেস্ট্রি ও বেকারি। ডাচ পেস্ট্রি শেফদের কাছে প্রশিক্ষণ নিয়েছি। বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলকে ফ্রেঞ্চ ভিয়েনোয়াজরি, আধুনিক ইউরোপিয়ান ডেজার্ট আর প্রিমিয়াম ক্যাফে কেক তৈরিতে সাহায্য করি, এমন রেসিপি আর ট্রেনিং দিয়ে যা আপনার নিজের টিম প্রতিদিন অনুসরণ করতে পারে।",
+    lead="আমি শেফ আনিসুর রহমান আরিয়ান (আরিয়ান আহমেদ), সৌদি আরবের জেদ্দায় Dessert Rebels, Indigo Beach Resort-এ কর্মরত বাংলাদেশি হেড শেফ (পেস্ট্রি ও বেকারি)। ডাচ পেস্ট্রি শেফদের কাছে প্রশিক্ষণ নিয়েছি। বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলকে ফ্রেঞ্চ ভিয়েনোয়াজরি, আধুনিক ইউরোপিয়ান ডেজার্ট আর প্রিমিয়াম ক্যাফে কেক তৈরিতে সাহায্য করি, এমন রেসিপি আর ট্রেনিং দিয়ে যা তাদের নিজেদের টিম প্রতিদিন অনুসরণ করতে পারে।",
     cta="WhatsApp-এ প্রজেক্ট নিয়ে কথা বলুন", cta_msg="হ্যালো শেফ আরিয়ান, আমি বাংলাদেশে একটি পেস্ট্রি/বেকারি কনসালটিং প্রজেক্ট নিয়ে কথা বলতে চাই।",
     portrait_alt="শেফ আনিসুর রহমান আরিয়ান (আরিয়ান আহমেদ), বাংলাদেশের জন্য পেস্ট্রি ও বেকারি কনসালট্যান্ট",
-    stats=[("~১০", "বছর পেস্ট্রি ও বেকারিতে"), ("১২", "জন শেফের টিম"), ("২", "জন ডাচ পেস্ট্রি শেফের কাছে প্রশিক্ষণ"), ("৩", "টি ICI সার্টিফিকেট")],
+    stats=[("~১০", "বছর পেস্ট্রি ও বেকারিতে"), ("১২", "জন শেফের টিম"), ("৫", "ভাষায় কাজ করি"), ("৩", "টি ICI সার্টিফিকেট")],
     why_eb="কেন আমার সাথে কাজ করবেন", why_h="আন্তর্জাতিক মান, দেশের বাজারের জ্ঞান",
     why=[("ক্যারিয়ার শুরু ঢাকায়", "ঢাকার Noor Bakery Pastry আর Boutique Cafe-তে কাজ শুরু করেছি, তাই দেশের কিচেন, উপকরণ আর ক্রেতাদের চাহিদা ভালো করে জানি।"),
          ("সৌদি আরবে হেড শেফ", "জেদ্দার একটি রিসোর্টে পেস্ট্রি, বেকারি ও ব্রেকফাস্ট মিলিয়ে ১২ জন শেফের টিম পরিচালনা করি।"),
-         ("ডাচ পেস্ট্রি শেফদের কাছে প্রশিক্ষণ", "Peter Remmelzwaal ও Roel Wagenaar-এর সাথে ভিয়েনোয়াজরি আর আধুনিক ডেজার্টে হাতে-কলমে প্রশিক্ষণ।"),
+         ("ডাচ পেস্ট্রি শেফদের কাছে প্রশিক্ষণ", "Peter Remmelzwaal ও Roel Wagenaar-এর কাছে ভিয়েনোয়াজরি আর আধুনিক ডেজার্টে হাতে-কলমে প্রশিক্ষণ।"),
          ("ব্যবসার কথা মাথায় রেখে কাজ", "ফুড কস্টিং, মেনুর ক্যালরি হিসাব, রেসিপির মান আর SOP, শুধু সুন্দর প্রোডাক্ট নয়।")],
     sp_eb="আমার বিশেষত্ব", sp_h="ফ্রেঞ্চ ও ইউরোপিয়ান পেস্ট্রি, বাংলাদেশের জন্য তৈরি",
     sp_lead="এ বিষয়েই আমার প্রশিক্ষণ, আর এটাই আপনার মেনুকে আলাদা করবে: ক্লাসিক ফ্রেঞ্চ টেকনিক আর আধুনিক ইউরোপিয়ান পেস্ট্রি, দেশের উপকরণ আর ক্রেতাদের রুচি অনুযায়ী সাজানো।",
     sp=[("k003", "ফ্রেঞ্চ ভিয়েনোয়াজরি", "সঠিকভাবে ল্যামিনেট করা ডো দিয়ে বাটার ক্রোসাঁ, পাঁ-ও-শোকোলা, বাই-কালার ক্রোসাঁ, ড্যানিশ আর ব্রিওশ।"),
         ("p085", "আধুনিক ফ্রেঞ্চ প্যাটিসেরি", "আঁত্রেমে, মিরর গ্লেজ, মুস কেক, টার্ট, মিল-ফেই আর ভেলভেট ফিনিশের ডেজার্ট।"),
-        ("p089", "শোপিস ও ট্রম্প-লয় ডেজার্ট", "প্রিমিয়াম মেনু আর অনুষ্ঠানের জন্য ভাস্কর্যের মতো ডেজার্ট, আর দেখতে হুবহু আসল ফল, কিন্তু আসলে ডেজার্ট।"),
+        ("p089", "শোপিস ও ট্রম্প-লয় ডেজার্ট", "প্রিমিয়াম মেনু আর অনুষ্ঠানের জন্য ভাস্কর্যের মতো ডেজার্ট, আর এমন ডেজার্ট যা দেখতে হুবহু আসল ফলের মতো।"),
         ("c002", "ইউরোপিয়ান ক্যাফে কেক ও ব্রেড", "সান সেবাস্তিয়ান (বাস্ক) চিজকেক, বাবকা, ট্রাভেল কেক আর আর্টিজান সাওয়ারডো।")],
     also_h="মেনুতে আরও আছে", also="সেলিব্রেশন ও লেয়ার কেক · কুকিজ · হোটেল ব্রেকফাস্ট আইটেম · জনপ্রিয় লোকাল ক্যাফে আইটেম",
     tr_eb="প্রফেশনাল প্রশিক্ষণ", tr_h="ইউরোপিয়ান পেস্ট্রি শেফদের কাছে প্রশিক্ষণ",
     tr_p="Dessert Rebels-এ দুজন ডাচ পেস্ট্রি শেফের কাছে ভিয়েনোয়াজরি (ক্রোসাঁ-জাতীয় পেস্ট্রি) আর আধুনিক ডেজার্টে হাতে-কলমে প্রশিক্ষণ নিয়েছি। ল্যামিনেটেড ক্রোসাঁ ডো থেকে গ্লেজড আঁত্রেমে পর্যন্ত, সেই একই পদ্ধতি আমি আপনার কিচেনে নিয়ে আসি।",
-    mentors=[("নেদারল্যান্ডস", "Chef Roel Wagenaar", "ভিয়েনোয়াজরি বিশেষজ্ঞ · আন্তর্জাতিক মাস্টারক্লাস · Holy Sweets-এর মালিক"),
-             ("নেদারল্যান্ডস", "Chef Peter Remmelzwaal", "Veliche Gourmet-এর সুইট শেফ · ডাচ পেস্ট্রি টিমের সদস্য")],
+    mentors=[("নেদারল্যান্ডস", "শেফ Roel Wagenaar", "ভিয়েনোয়াজরি বিশেষজ্ঞ · আন্তর্জাতিক মাস্টারক্লাস · Holy Sweets-এর মালিক"),
+             ("নেদারল্যান্ডস", "শেফ Peter Remmelzwaal", "Veliche Gourmet-এর সুইট শেফ · ডাচ পেস্ট্রি টিমের সদস্য")],
     tr_alt1="Dessert Rebels-এ শেফ Peter Remmelzwaal ও শেফ Roel Wagenaar-এর সাথে শেফ আরিয়ান", tr_cap1="জেদ্দার Dessert Rebels-এ শেফ Peter Remmelzwaal (বাঁয়ে) ও শেফ Roel Wagenaar-এর (ডানে) সাথে।",
-    tr_alt2="অতিথি ডাচ পেস্ট্রি শেফদের সাথে, তাঁদের শোপিস ডেজার্টের পাশে শেফ আরিয়ান", tr_cap2="অতিথি শেফদের সাথে, তাঁদের শোপিস ডেজার্টের পাশে।",
+    tr_alt2="অতিথি ডাচ পেস্ট্রি শেফদের সাথে, একসাথে বানানো শোপিস ডেজার্টের পাশে শেফ আরিয়ান", tr_cap2="অতিথি শেফদের সাথে, একসাথে বানানো শোপিস ডেজার্টের পাশে।",
     pk_eb="কনসালটিং প্যাকেজ", pk_h="আপনার ব্যবসার যা দরকার, বেছে নিন",
     pk_lead="প্রতিটি প্যাকেজ আপনার কিচেন অনুযায়ী সাজানো হয়। প্রথম আলোচনার পর কাজের পরিধি, সময়সীমা আর ফি ঠিক করা হয়।",
     best="কাদের জন্য", ask="WhatsApp-এ জিজ্ঞেস করুন",
-    pk=[("০১", "সরাসরি · ২–৭ দিন", "রেসিপি ও টিম ট্রেনিং", "যেসব বেকারি ও ক্যাফে ক্রোসাঁ বা ইউরোপিয়ান স্টাইলের কেক যোগ করতে চায়",
-         ["মেনুর জন্য নতুন সিগনেচার প্রোডাক্ট", "আপনার টিমকে হাতে-কলমে ট্রেনিং", "গ্রামে মাপা ওজনসহ লিখিত রেসিপি, ধাপে ধাপে"], "রেসিপি ও টিম ট্রেনিং"),
+    pk=[("০১", "অন-সাইট · ২–৭ দিন", "রেসিপি ও টিম ট্রেনিং", "যেসব বেকারি ও ক্যাফে ক্রোসাঁ বা ইউরোপিয়ান স্টাইলের কেক যোগ করতে চায়",
+         ["মেনুর জন্য নতুন সিগনেচার প্রোডাক্ট", "আপনার টিমকে হাতে-কলমে ট্রেনিং", "গ্রাম (g) হিসেবে মাপা ওজনসহ লিখিত রেসিপি, ধাপে ধাপে"], "রেসিপি ও টিম ট্রেনিং"),
         ("০২", "অনলাইন বা সরাসরি", "মেনু ডেভেলপমেন্ট", "যেসব ক্যাফে ও রেস্টুরেন্ট নতুন পেস্ট্রি, বেকারি বা ডেজার্ট মেনু করতে চায়",
          ["আপনার ক্রেতাদের পছন্দমতো প্রোডাক্টের আইডিয়া", "রেসিপি পরীক্ষা ও স্বাদ যাচাই", "প্রতিটি আইটেমের খরচ ও ক্যালরি হিসাব"], "মেনু ডেভেলপমেন্ট"),
         ("০৩", "প্রজেক্ট অনুযায়ী", "ওপেনিংয়ের আগের সাপোর্ট", "চালু হওয়ার আগে নতুন ক্যাফে, বেকারি ও হোটেল আউটলেট",
@@ -153,7 +153,7 @@ BN = dict(
     pk_msg="হ্যালো শেফ আরিয়ান, বাংলাদেশে আমার ব্যবসার জন্য \"{}\" প্যাকেজ নিয়ে জানতে চাই।",
     swipe="আরও দেখতে সোয়াইপ করুন →",
     dl_eb="আপনি যা পাবেন", dl_h="পরিষ্কার ফলাফল, লিখিতভাবে",
-    dl=[("রেসিপি বুক", "প্রতিটি প্রোডাক্টের রেসিপি গ্রামে মাপা ওজনসহ, ধাপ আর ফিনিশিংয়ের নোট দিয়ে।"), ("কস্টিং ও ক্যালরি শিট", "মেনুর প্রতিটি আইটেমের খরচ ও ক্যালরি।"),
+    dl=[("রেসিপি বুক", "প্রতিটি প্রোডাক্টের রেসিপি গ্রাম (g) হিসেবে মাপা ওজনসহ, ধাপ আর ফিনিশিংয়ের নোট দিয়ে।"), ("কস্টিং ও ক্যালরি শিট", "মেনুর প্রতিটি আইটেমের খরচ ও ক্যালরি।"),
         ("হাতে-কলমে ট্রেনিং", "প্রতিটি প্রোডাক্ট একই মানে না হওয়া পর্যন্ত আপনার টিম অনুশীলন করে।"), ("প্রোডাকশন প্ল্যান ও SOP", "প্রতিদিনের প্রোডাকশন, সংরক্ষণ আর মান যাচাই।"),
         ("পরবর্তী সাপোর্ট", "প্রজেক্টের পরেও আপনার প্রশ্নের উত্তর, প্ল্যানে যেভাবে ঠিক করা থাকে।")],
     vid_eb="কাজের পেছনের গল্প", vid_h="ভিডিওতে আমার কাজ",
@@ -163,12 +163,12 @@ BN = dict(
             ("c002", "সান সেবাস্তিয়ান চিজকেক", "সান সেবাস্তিয়ান চিজকেক"), ("p087", "ক্যারামেল মিল-ফেই", "মিল-ফেই"),
             ("p089", "ম্যাঙ্গো আঁত্রেমে, ভেতরের অংশ", "আধুনিক ডেজার্ট"), ("k002", "ক্রোসাঁর ভেতরের মৌচাকের মতো গঠন", "ল্যামিনেটেড ডো")],
     all_photos="সব ২১৫টি ছবি দেখুন",
-    ce_eb="সার্টিফিকেট", ce_h="ICI থেকে প্রফেশনাল প্রশিক্ষণ",
+    ce_eb="সার্টিফিকেট", ce_h="ICI থেকে অনলাইন প্রফেশনাল কোর্স",
     certs=["বেকারি, পেস্ট্রি ও প্যাটিসেরি", "কেক কোর্স", "ডেজার্ট কোর্স"], cert_meta=CERTS_BN,
     ce_org="ICI International Culinary Institute", ce_view="সার্টিফিকেট দেখুন →",
     ca_eb="ক্যারিয়ার", ca_h="ঢাকা থেকে জেদ্দা",
-    career=[("২০১৭ – ২০২২", "ঢাকা, বাংলাদেশ", "Noor Bakery Pastry-তে বেকারি ট্রেনার, তারপর Boutique Cafe-তে পেস্ট্রি ও বেকারি"),
-            ("২০২২ – ২০২৪", "মদিনা ও রিয়াদ", "Mövenpick Anwar Al Madinah, তারপর রিয়াদের BK Boutique"),
+    career=[("২০১৭ – ২০২২", "ঢাকা, বাংলাদেশ", "Noor Bakery Pastry-তে বেকারি ট্রেনার, তারপর Boutique Cafe-তে পেস্ট্রি ও বেকারি কমি"),
+            ("২০২২ – ২০২৪", "মদিনা ও রিয়াদ", "Mövenpick Hotel Anwar Al Madinah, তারপর রিয়াদের BK Boutique"),
             ("২০২৪ – ২০২৫", "রিয়াদ", "Mia’s Kitchen-এ পেস্ট্রি ও বেকারি CDP"),
             ("২০২৫ – বর্তমান", "জেদ্দা", "Dessert Rebels, Indigo Beach Resort-এ সিনিয়র CDP, তারপর হেড শেফ")],
     st_eb="কীভাবে কাজ হয়", st_h="সহজ ও পরিষ্কার ধাপ",
@@ -177,13 +177,13 @@ BN = dict(
     fq_eb="প্রশ্ন", fq_h="সাধারণ প্রশ্ন",
     faq=[("আপনি কি বাংলাদেশে কনসালটিং প্রজেক্ট নেন?", "হ্যাঁ। ঢাকা ও সারা বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলের সাথে কাজ করি, অনলাইনে, আর আমার সময় মিললে সরাসরি এসেও।"),
          ("সৌদি আরবে থেকেও কি অনলাইনে সাহায্য করতে পারবেন?", "হ্যাঁ। মেনু রিভিউ, রেসিপি তৈরি, কস্টিং আর সমস্যার সমাধান ভিডিও কল ও WhatsApp-এ করা যায়। হাতে-কলমে ট্রেনিং সরাসরি করাই সবচেয়ে ভালো।"),
-         ("আমার টিমকে কি ক্রোসাঁ আর ইউরোপিয়ান স্টাইলের কেক বানানো শেখাতে পারবেন?", "হ্যাঁ। ল্যামিনেটেড ডো (ক্রোসাঁ, পাঁ-ও-শোকোলা, ড্যানিশ), আঁত্রেমে ও মুস কেক, গ্লেজ, চিজকেক, ট্রাভেল কেক আর ব্রেকফাস্ট আইটেম শেখাই, সাথে গ্রামে মাপা ওজনসহ লিখিত রেসিপি।"),
+         ("আমার টিমকে কি ক্রোসাঁ আর ইউরোপিয়ান স্টাইলের কেক বানানো শেখাতে পারবেন?", "হ্যাঁ। ল্যামিনেটেড ডো (ক্রোসাঁ, পাঁ-ও-শোকোলা, ড্যানিশ), আঁত্রেমে ও মুস কেক, গ্লেজ, চিজকেক, ট্রাভেল কেক আর ব্রেকফাস্ট আইটেম শেখাই, সাথে গ্রাম (g) হিসেবে মাপা ওজনসহ লিখিত রেসিপি।"),
          ("কোন ধরনের ব্যবসার সাথে কাজ করেন?", "নতুন ও চালু রেস্টুরেন্ট, ক্যাফে, বেকারি, ক্লাউড কিচেন আর হোটেল, যারা নিয়মিত একই মানের প্রিমিয়াম পেস্ট্রি ও বেকারি প্রোডাক্ট চায়।"),
-         ("কীভাবে শুরু করব?", "WhatsApp-এ আপনার ব্যবসা, শহর আর কী দরকার লিখে মেসেজ দিন। প্রথম কলের পর কাজের পরিধি, সময়সীমা আর ফি ঠিক করব।")],
+         ("কীভাবে শুরু করব?", "WhatsApp-এ আপনার ব্যবসা, শহর আর কী দরকার লিখে মেসেজ দিন। প্রথম কলের পর কাজের পরিধি, সময়সীমা আর ফি আমরা ঠিক করে নেব।")],
     rv_eb="ক্লায়েন্টদের রিভিউ", rv_h="ক্লায়েন্টরা যা বলছেন", reviews=[],
     ct=("ফোন / WhatsApp", "ইমেইল", "Instagram", "LinkedIn"),
     end_h="চলুন, আপনার প্রজেক্ট নিয়ে কথা বলি", end_p="নতুন কী চালু করছেন বা কী আরও ভালো করতে চান, জানান। WhatsApp-এ আমি নিজেই উত্তর দিই।",
-    foot="হেড শেফ – পেস্ট্রি ও বেকারি", bar_portfolio="পোর্টফোলিও",
+    foot="হেড শেফ – পেস্ট্রি ও বেকারি", copy="© ২০২৬ শেফ আনিসুর রহমান আরিয়ান", chef="শেফ আরিয়ান", bar_portfolio="পোর্টফোলিও",
     svc_name="শেফ আরিয়ান – পেস্ট্রি ও বেকারি কনসালটিং, বাংলাদেশ",
 )
 
@@ -208,7 +208,7 @@ def page(d):
         PERSON,
         {"@type": "FAQPage", "inLanguage": L, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}]}
     W = wa(d["cta_msg"])
-    sp = "\n".join(f'    <article class="spc"><img src="{img}t/{i}.webp" alt="{esc(h)} – Chef Ariyan" loading="lazy" width="480" height="600"><div><h3>{esc(h)}</h3><p>{esc(t)}</p></div></article>' for i, h, t in d["sp"])
+    sp = "\n".join(f'    <article class="spc"><img src="{img}t/{i}.webp" alt="{esc(h)} – {d.get("chef","Chef Ariyan")}" loading="lazy" width="480" height="600"><div><h3>{esc(h)}</h3><p>{esc(t)}</p></div></article>' for i, h, t in d["sp"])
     reviews = ""
     if d["reviews"]:
         rv = "\n".join(f'    <figure class="rvc"><blockquote>“{esc(q)}”</blockquote><figcaption><b>{esc(n)}</b><span>{esc(b)}</span></figcaption></figure>' for q, n, b in d["reviews"])
@@ -228,7 +228,7 @@ def page(d):
         for no, tag, h, best, items, name in d["pk"])
     dl = "\n".join(f"    <li><b>{esc(a)}</b><span>{esc(b)}</span></li>" for a, b in d["dl"])
     vids = "\n".join(f'    <figure class="kv"><img class="kp" src="{vid}{v}.webp" alt="" loading="lazy" width="720" height="900"><video poster="{vid}{v}.webp" muted loop playsinline preload="none" disablepictureinpicture aria-label="{esc(c)}"></video><figcaption>{esc(c)}</figcaption></figure>' for v, c in zip(VIDEOS, d["vids"]))
-    ph = "\n".join(f'    <figure><img src="{img}t/{i}.webp" alt="{esc(a)} – Chef Ariyan" loading="lazy" width="480" height="600"><figcaption>{esc(c)}</figcaption></figure>' for i, a, c in d["photos"])
+    ph = "\n".join(f'    <figure><img src="{img}t/{i}.webp" alt="{esc(a)} – {d.get("chef","Chef Ariyan")}" loading="lazy" width="480" height="600"><figcaption>{esc(c)}</figcaption></figure>' for i, a, c in d["photos"])
     certs = "\n".join(f'    <a class="cert" href="{root}{f}" target="_blank" rel="noopener"><small>{esc(meta)}</small><b>{esc(t)}</b><span>{esc(d["ce_org"])}</span><em>{esc(d["ce_view"])}</em></a>'
                       for (f, _), meta, t in zip(CERTS, d["cert_meta"], d["certs"]))
     career = "\n".join(f'    <li><span class="yr">{esc(y)}</span><b>{esc(p)}</b><span>{esc(t)}</span></li>' for y, p, t in d["career"])
@@ -480,7 +480,7 @@ footer a{{color:var(--cream)}}
   <div class="cl">{contact}</div>
 </div></section>
 </main>
-<footer><div class="wrap">© 2026 Chef Anisur Rahman Ariyan · {esc(d["foot"])} · <a href="{home}">chefariyan.com</a></div></footer>
+<footer><div class="wrap">{d.get("copy","© 2026 Chef Anisur Rahman Ariyan")} · {esc(d["foot"])} · <a href="{home}">chefariyan.com</a></div></footer>
 <div class="bar"><a class="btn gold" href="{W}" target="_blank" rel="noopener">WhatsApp</a><a class="btn line" href="{home}">{esc(d["bar_portfolio"])}</a></div>
 <script>
 (()=>{{const bar=document.querySelector('.bar');if(!bar||!('IntersectionObserver' in window))return;
