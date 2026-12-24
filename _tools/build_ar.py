@@ -28,7 +28,7 @@ PHONE = '+966 58 036 9396'
 R('<html lang="en">', '<html lang="ar" dir="rtl">')
 a = s.index('<title>'); b = s.index('<link rel="icon"')
 s = s[:a] + '''<title>الشيف أنيس الرحمن أريان | رئيس طهاة الحلويات والمخبوزات · جدة</title>
-<meta name="description" content="الشيف أنيس الرحمن أريان (أريان أحمد)، رئيس طهاة الحلويات والمخبوزات في جدة، المملكة العربية السعودية. خبرة تقارب 10 سنوات في المعجنات المورّقة والخبز الحرفي والحلويات الحديثة وإفطار الفنادق. تدرّب على يد طهاة حلويات من هولندا. متاح لفرص عمل جديدة وللاستشارات.">
+<meta name="description" content="الشيف أنيس الرحمن أريان، رئيس طهاة الحلويات والمخبوزات في جدة. خبرة تقارب 10 سنوات في المعجنات المورّقة والحلويات الحديثة والخبز. متاح لفرص عمل جديدة وللاستشارات.">
 ''' + s[b:]
 R('<link rel="canonical" href="https://chefariyan.com/">', '<link rel="canonical" href="https://chefariyan.com/ar/">')
 R('<meta property="og:url" content="https://chefariyan.com/">', '<meta property="og:url" content="https://chefariyan.com/ar/">')
@@ -88,7 +88,7 @@ R('<h1>Anisur Rahman Ariyan</h1>', '<h1>أنيس الرحمن أريان</h1>')
 R('<p class="aka">Chef Ariyan Ahmed</p>', '<p class="aka">الشيف أريان أحمد</p>')
 R('<b>Head Chef</b> — Pastry &amp; Bakery · Jeddah, Saudi Arabia', '<b>رئيس طهاة الحلويات والمخبوزات</b> · جدة، المملكة العربية السعودية')
 R('Trained by Dutch pastry chefs Peter Remmelzwaal &amp; Roel Wagenaar</p>',
-  'تدرّبت على يد الشيف Peter Remmelzwaal والشيف Roel Wagenaar من هولندا</p>')
+  'تدرّبت على يد الشيفين الهولنديين Peter Remmelzwaal وRoel Wagenaar</p>')
 R('Nearly ten years in hotel, resort and bakery kitchens across Saudi Arabia and Bangladesh. Today I lead a 12-chef team across pastry, bakery and breakfast — refined viennoiserie, modern desserts and full breakfast service, with one consistent standard every day.',
   'خبرة تقارب عشر سنوات في مطابخ الفنادق والمنتجعات والمخابز في المملكة العربية السعودية وبنغلاديش. أقود اليوم فريقًا من 12 طاهيًا في أقسام الحلويات والمخبوزات والإفطار، لتقديم معجنات مورّقة راقية (فيينوازري) وحلويات حديثة وخدمة إفطار متكاملة، بالمعيار نفسه كل يوم.')
 R('<a class="btn dark" href="../Anisur-Rahman-Ariyan-CV.pdf" download>Download CV</a></div>', '<a class="btn dark" href="../Anisur-Rahman-Ariyan-CV.pdf" download>السيرة الذاتية</a></div>')
@@ -119,14 +119,14 @@ R('<small>Netherlands</small><b>Chef Roel Wagenaar</b><span>Viennoiserie expert 
 R('<small>Netherlands</small><b>Chef Peter Remmelzwaal</b><span>Sweet chef at Veliche Gourmet · member of the Dutch Pastry Team</span>',
   '<small>هولندا</small><b>الشيف Peter Remmelzwaal</b><span>شيف حلويات في Veliche Gourmet · عضو المنتخب الهولندي للحلويات</span>')
 R('<em>I.</em>', '<em>1.</em>', 2); R('<em>II.</em>', '<em>2.</em>', 2); R('<em>III.</em>', '<em>3.</em>', 2)
-R('Viennoiserie &amp; lamination: croissant, bi-colour and laminated doughs', 'المعجنات المورّقة والتوريق: الكرواسون، والعجين ثنائي اللون، والعجائن المورّقة')
+R('Viennoiserie &amp; lamination: croissant, bi-colour and laminated doughs', 'المعجنات المورّقة والتوريق: الكرواسون، والعجين المورّق السادة وثنائي اللون')
 R('Modern desserts: entremets, glazes and silicone-mould pieces', 'الحلويات الحديثة: الأنتريميه، والتغطية اللامعة (الجليز)، وحلويات قوالب السيليكون')
 R('Showpiece finishing: sculpted character desserts and presentation', 'اللمسات الاستعراضية: الحلويات المنحوتة على شكل شخصيات وفنّ التقديم')
 
 # ---------- work ----------
 R('<h2>Selected work</h2>', '<h2>مختارات من أعمالي</h2>')
 R('Five curated collections from professional kitchens. Open any collection to see every piece.',
-  'خمس مجموعات مختارة من أعمالي في مطابخ احترافية. افتح أي مجموعة لتصفّح جميع أعمالها.')
+  'خمس مجموعات مختارة من أعمالي في مطابخ احترافية. افتح أي مجموعة لتصفّح جميع قطعها.')
 R('rel="noopener">Signature Cakes</a>', 'rel="noopener">الكيكات المميّزة</a>')
 R('<button class="albx" id="albx">Close ✕</button>', '<button class="albx" id="albx">إغلاق ✕</button>')
 R('<span class="go">${L.view} →</span>', '<span class="go">${L.view} ←</span>')
@@ -148,11 +148,11 @@ R('Classic and bi-colour croissants, pain au chocolat, Danish, sourdough, baguet
   'الكرواسون الكلاسيكي وثنائي اللون، وبان أو شوكولا، والدانش، وخبز الساوردو، والباغيت، والبريوش، بالجودة نفسها في كل دفعة.')
 R('<h3>Pastry &amp; modern desserts</h3>', '<h3>الحلويات الفرنسية والحديثة</h3>')
 R('Entremets, mousses and glazes, silicone-mould and sculpted desserts, plated and showcase pieces.',
-  'الأنتريميه والموس والتغطيات اللامعة، وحلويات قوالب السيليكون والحلويات المنحوتة، والحلويات المقدّمة في الأطباق وقطع العرض.')
+  'الأنتريميه والموس والتغطيات اللامعة، وحلويات قوالب السيليكون والحلويات المنحوتة، والحلويات المقدّمة في الأطباق والحلويات الاستعراضية.')
 R('<h3>Breakfast &amp; oriental bakery</h3>', '<h3>الإفطار والمخبوزات الشرقية</h3>')
 R('Hotel breakfast buffets, oriental breads and pastries, and complete morning menu development.',
   'بوفيهات الإفطار في الفنادق، والخبز والمعجنات الشرقية، وتطوير قوائم إفطار متكاملة.')
-R('alt="Chef Ariyan behind a showcase table of croissants, sourdough and modern desserts"', 'alt="الشيف أريان خلف طاولة عرض من الكرواسون وخبز الساوردو والحلويات الحديثة"')
+R('alt="Chef Ariyan behind a showcase table of croissants, sourdough and modern desserts"', 'alt="الشيف أريان خلف طاولة عرض عليها الكرواسون وخبز الساوردو والحلويات الحديثة"')
 R('Showcase table — viennoiserie, sourdough and modern desserts, all made in-house.', 'طاولة العرض: معجنات مورّقة وخبز ساوردو وحلويات حديثة، جميعها من صنعنا.')
 
 # ---------- experience ----------
@@ -167,7 +167,7 @@ R('<span class="albk" id="albk">Collection</span><h3 id="albt">Signature Cakes</
 R('aria-expanded="false">Show full career</button>', 'aria-expanded="false">عرض المسيرة المهنية كاملة</button>')
 skills = [('Laminated dough', 'العجين المورّق'), ('Artisan bread', 'الخبز الحرفي'), ('Modern desserts', 'الحلويات الحديثة'),
           ('Silicone moulds', 'قوالب السيليكون'), ('Breakfast buffet', 'بوفيه الإفطار'), ('Recipe development', 'تطوير الوصفات'),
-          ('Menu planning', 'تخطيط القوائم'), ('Food cost &amp; inventory', 'تكلفة الطعام والمخزون'), ('HACCP', 'سلامة الغذاء HACCP'),
+          ('Menu planning', 'تخطيط القوائم'), ('Food cost &amp; inventory', 'تكلفة الطعام والمخزون'), ('HACCP', 'سلامة الغذاء (HACCP)'),
           ('Team training', 'تدريب الفريق')]
 for e, ar in skills:
     R(f'<span>{e}</span>', f'<span>{ar}</span>')
@@ -191,7 +191,7 @@ R('<li>New signature items &amp; recipe handover</li><li>Hands-on training for y
 R('<small>Flexible duration</small><h3>Menu development</h3>', '<small>مدة مرنة</small><h3>تطوير القوائم</h3>')
 R('<li>Bakery, pastry or breakfast menu</li><li>Recipe testing &amp; tasting</li><li>Food cost &amp; portion guidance</li>',
   '<li>قائمة مخبوزات أو حلويات أو إفطار</li><li>تجربة الوصفات وتذوّقها</li><li>إرشادات تكلفة الطعام وحجم الحصص</li>')
-R('<small>Project based</small><h3>Pre-opening support</h3>', '<small>حسب المشروع</small><h3>الدعم في مرحلة ما قبل الافتتاح</h3>')
+R('<small>Project-based</small><h3>Pre-opening support</h3>', '<small>حسب المشروع</small><h3>الدعم في مرحلة ما قبل الافتتاح</h3>')
 R('<li>Kitchen workflow &amp; equipment guidance</li><li>Menu development &amp; recipe standards</li><li>Team training &amp; opening support</li>',
   '<li>إرشادات تنظيم سير العمل في المطبخ واختيار المعدات</li><li>تطوير قوائم الطعام وتوحيد معايير الوصفات</li><li>تدريب فريق العمل والدعم عند الافتتاح</li>')
 R('>Ask on WhatsApp</a>', '>استفسر عبر واتساب</a>', 4)
@@ -201,7 +201,7 @@ R('<small>Online · by appointment</small><h3>Remote consulting</h3>', '<small>�
 R('<li>Menu &amp; recipe review</li><li>Recipe troubleshooting</li><li>Costing &amp; SOP guidance</li>',
   '<li>مراجعة القوائم والوصفات</li><li>حلّ مشكلات الوصفات</li><li>إرشادات حساب التكاليف وإجراءات التشغيل القياسية</li>')
 R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Remote%20Consulting.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة الاستشارات عن بُعد.'))
-R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Recipe%20%26%20Team%20Training.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة الوصفات وتدريب الفريق.'))
+R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Recipe%20%26%20Team%20Training.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة تدريب الفريق على الوصفات.'))
 R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Menu%20Development.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة تطوير القوائم.'))
 R('https://wa.me/966580369396?text=Hello%20Chef%20Ariyan%2C%20I%20would%20like%20to%20ask%20about%20Pre-opening%20Support.', wa('مرحبًا شيف أريان، أودّ الاستفسار عن خدمة الدعم في مرحلة ما قبل الافتتاح.'))
 
@@ -243,14 +243,14 @@ R(f'>WhatsApp {PHONE}</a>', f'>واتساب {LTR(PHONE)}</a>')
 R(f'<small>Phone</small><b>{PHONE}</b>', f'<small>الهاتف</small><b dir="ltr">{PHONE}</b>')
 R('<small>Email</small><b>', '<small>البريد الإلكتروني</small><b dir="ltr">')
 R('<small>Instagram</small><b>', '<small>إنستغرام</small><b dir="ltr">')
-R('<small>LinkedIn</small><b>Anisur Rahman Ariyan</b>', '<small>لينكدإن</small><b>أنيس الرحمن أريان</b>')
-R(' · <a href="pastry-consultant-bangladesh/">Consulting in Bangladesh</a></footer>', '</footer>')
-R('© 2026 Chef Anisur Rahman Ariyan · Head Chef, Pastry &amp; Bakery · Jeddah, Saudi Arabia',
+R('<small>LinkedIn</small><b>Anisur Rahman Ariyan</b>', '<small>لينكد إن</small><b>أنيس الرحمن أريان</b>')
+R(' · <a href="pastry-consultant-bangladesh/">Consulting in Bangladesh</a></footer>', ' · <a href="../pastry-consultant-bangladesh/">الاستشارات في بنغلاديش</a></footer>')
+R('© 2026 Chef Anisur Rahman Ariyan · Head Chef – Pastry &amp; Bakery · Jeddah, Saudi Arabia',
   '© 2026 الشيف أنيس الرحمن أريان · رئيس طهاة الحلويات والمخبوزات · جدة، المملكة العربية السعودية')
 
 # ---------- script: labels, photo captions, career ----------
 R("const L={desc:{signature:'Ten layer cakes I designed and made for café, bakery and hotel menus.',bakery:'Croissants, bi-colour viennoiserie, brioche, sourdough and artisan bread.',pastry:'Modern French pastry: entremets, glazed and sculpted showpiece desserts.',cafe:'Everyday café favourites: San Sebastian cheesecakes, layer cakes, loaf cakes and cookies.',breakfast:'Hotel breakfast: viennoiserie, egg dishes, tartines and bowls.'},ttl:{signature:'Signature Cakes',pastry:'Pastry & Desserts',bakery:'Viennoiserie & Bakery',cafe:'Cakes & Cookies',breakfast:'Breakfast'},open:'Open',photos:n=>`${n} photos`,view:'View collection',coll:'Collection',sigNote:'Photos of the actual cakes, retouched for presentation.',pos:(i,n)=>`${i} / ${n}`,more:'Show full career (5 more roles)',less:'Show less'};",
-  "const L={desc:{signature:'عشر كيكات متعددة الطبقات صمّمتُها وحضّرتُها لقوائم المقاهي والمخابز والفنادق.',bakery:'الكرواسون، والمعجنات المورّقة ثنائية اللون، والبريوش، وخبز الساوردو، والخبز الحرفي.',pastry:'الحلويات الفرنسية الحديثة: الأنتريميه، والحلويات ذات التغطية اللامعة، وقطع العرض المنحوتة.',cafe:'أصناف المقهى اليومية المفضّلة: تشيزكيك سان سباستيان، وكيك الطبقات، وكيك القوالب، والكوكيز.',breakfast:'إفطار الفنادق: المعجنات المورّقة، وأطباق البيض، والتارتين، وأوعية الإفطار.'},ttl:{signature:'الكيكات المميّزة',pastry:'الحلويات الفرنسية',bakery:'المعجنات المورّقة والمخبوزات',cafe:'الكيك والكوكيز',breakfast:'الإفطار'},open:'فتح',photos:n=>n===1?'صورة واحدة':n===2?'صورتان':(n%100>=3&&n%100<=10)?`${n} صور`:`${n} صورة`,view:'عرض المجموعة',coll:'مجموعة',sigNote:'صور حقيقية للكيكات نفسها، مُعدَّلة لأغراض العرض.',pos:(i,n)=>`${i} من ${n}`,more:'عرض المسيرة المهنية كاملة (5 مناصب أخرى)',less:'عرض أقل'};")
+  "const L={desc:{signature:'عشر كيكات متعددة الطبقات صمّمتُها وحضّرتُها لقوائم المقاهي والمخابز والفنادق.',bakery:'الكرواسون، والمعجنات المورّقة ثنائية اللون، والبريوش، وخبز الساوردو، والخبز الحرفي.',pastry:'الحلويات الفرنسية الحديثة: الأنتريميه، والحلويات ذات التغطية اللامعة، والحلويات الاستعراضية المنحوتة.',cafe:'أصناف المقهى اليومية المفضّلة: تشيزكيك سان سباستيان، وكيك الطبقات، وكيك القوالب، والكوكيز.',breakfast:'إفطار الفنادق: المعجنات المورّقة، وأطباق البيض، والتارتين، وأوعية الإفطار.'},ttl:{signature:'الكيكات المميّزة',pastry:'الحلويات الفرنسية',bakery:'المعجنات المورّقة والمخبوزات',cafe:'الكيك والكوكيز',breakfast:'الإفطار'},open:'عرض صورة',photos:n=>n===1?'صورة واحدة':n===2?'صورتان':(n%100>=3&&n%100<=10)?`${n} صور`:`${n} صورة`,view:'عرض المجموعة',coll:'مجموعة',sigNote:'صور حقيقية للكيكات نفسها، مُعدَّلة لأغراض العرض.',pos:(i,n)=>`${i} من ${n}`,more:'عرض المسيرة المهنية كاملة (5 مناصب أخرى)',less:'عرض أقل'};")
 R('aria-label="In the kitchen"', 'aria-label="داخل المطبخ"')
 R('alt="Chef Ariyan presenting a tray of velvet skull desserts"', 'alt="الشيف أريان يقدّم صينية من الحلويات المخملية على شكل جمجمة"')
 R('alt="Chef Ariyan with hand-painted chocolate eggs at Dessert Rebels"', 'alt="الشيف أريان مع بيض شوكولاتة مرسوم يدويًا في Dessert Rebels"')
@@ -258,7 +258,7 @@ R('alt="Chef Ariyan with a mango entremet in the pastry kitchen"', 'alt="الش�
 R('<p>In the kitchen at Dessert Rebels, Jeddah.</p>', '<p>داخل المطبخ في Dessert Rebels، جدة.</p>')
 R('<span class="eyebrow">Behind the work</span><h2>Craft in motion</h2><p class="klead">Eight short films from my pastry kitchen. Choose any film to watch it.</p>', '<span class="eyebrow">خلف الكواليس</span><h2>الحِرفة في كل خطوة</h2><p class="klead">ثمانية مقاطع قصيرة من مطبخ الحلويات. اختر أي مقطع لمشاهدته.</p>')
 R('aria-label="Mango trompe-l\'oeil dessert being glazed, sprayed and finished"', 'aria-label="حلوى المانجو بأسلوب الخداع البصري أثناء التغطية اللامعة والرشّ واللمسات الأخيرة"')
-R('<b>Mango trompe-l’œil — glaze, spray, finish</b>', '<b>مانجو بأسلوب الخداع البصري — تغطية لامعة، رشّ، لمسة أخيرة</b>')
+R('<b>Mango trompe-l’œil — glaze, spray, finish</b>', '<b>حلوى مانجو بأسلوب الخداع البصري — تغطية لامعة، رشّ، لمسة أخيرة</b>')
 R('aria-label="Cloud cake: cream poured over a brownie base, dusted and cut open"', 'aria-label="كيكة السحاب: سكب الكريمة فوق قاعدة براوني، ثم نثر سكر البودرة والتقطيع"')
 R('<b>Cloud cake — pour, dust, cut</b>', '<b>كيكة السحاب — سكب، نثر، تقطيع</b>')
 R('aria-label="Chocolate skull entremet being built, velvet-sprayed and cut"', 'aria-label="أنتريميه الجمجمة بالشوكولاتة أثناء التركيب والرشّ المخملي والتقطيع"')
@@ -283,7 +283,7 @@ CAP = {
  'Black Forest Cake': 'كيكة الغابة السوداء', 'Mango Coconut Orange Cake': 'كيكة المانجو وجوز الهند والبرتقال',
  'Chocolate Fudge Cake': 'كيكة فدج الشوكولاتة', 'Coffee Choco Cake': 'كيكة القهوة والشوكولاتة',
  'Mango Passion Fruit Cake': 'كيكة المانجو والباشن فروت', 'Marble Cake': 'كيكة الماربل',
- 'Blueberry Cheese Cake': 'كيكة البلوبيري بالجبن', 'Nutella Pistachio Cake': 'كيكة النوتيلا والفستق',
+ 'Blueberry Cheese Cake': 'تشيزكيك التوت الأزرق', 'Nutella Pistachio Cake': 'كيكة النوتيلا والفستق',
  'Carrot Cake': 'كيكة الجزر', 'Strawberry Cake': 'كيكة الفراولة',
  'Violet glazed entremet with chocolate tree': 'أنتريميه بتغطية بنفسجية لامعة مع شجرة شوكولاتة',
  '“LOVE” velvet entremet': 'أنتريميه مخملي بكلمة «LOVE»', 'Caramel mille-feuille': 'ميل فوي بالكراميل',
@@ -291,12 +291,12 @@ CAP = {
  'Velvet skull dessert': 'حلوى مخملية على شكل جمجمة', '“LOVE” entremet, cross-section': 'أنتريميه «LOVE»، مقطع عرضي',
  'Black sesame & mango dessert, cross-section': 'حلوى السمسم الأسود والمانجو، مقطع عرضي', 'Vanilla crème pastry': 'معجنات بكريمة الفانيليا',
  'Filled & flavoured croissants': 'كرواسون محشو بنكهات متنوعة', 'Galette des rois (King’s pie)': 'غاليت دي روا (فطيرة الملوك)',
- 'Bow-shaped laminated pastry': 'معجنات مورّقة على شكل عُقدة شريطة', 'Blueberry crumble brioche': 'بريوش بالتوت الأزرق والكرمبل',
- 'Brioche with vanilla cream & crumble': 'بريوش بكريمة الفانيليا والكرمبل', 'Laminated chocolate tart': 'تارت الشوكولاتة بالعجين المورّق',
+ 'Bow-shaped laminated pastry': 'معجنات مورّقة على شكل عُقدة شريطة', 'Blueberry crumble brioche': 'بريوش بالتوت الأزرق والكرامبل',
+ 'Brioche with vanilla cream & crumble': 'بريوش بكريمة الفانيليا والكرامبل', 'Laminated chocolate tart': 'تارت الشوكولاتة بالعجين المورّق',
  'Viennoiserie & sourdough tray': 'صينية معجنات مورّقة وخبز ساوردو', 'Caramel drip cake with fresh berries': 'كيك الكراميل المنساب مع التوت الطازج',
  'San Sebastian cheesecakes: vanilla, chocolate, Lotus': 'تشيزكيك سان سباستيان: فانيليا، شوكولاتة، لوتس',
  'New York–style cookie collection': 'تشكيلة كوكيز على طريقة نيويورك', 'Matcha San Sebastian cheesecake': 'تشيزكيك سان سباستيان بالماتشا',
- 'Hazelnut travel cakes': 'كيك السفر بالبندق (Travel Cakes)', 'Pecan & caramel cookie': 'كوكيز البيكان والكراميل',
+ 'Hazelnut travel cakes': 'كيك السفر بالبندق', 'Pecan & caramel cookie': 'كوكيز البيكان والكراميل',
  'Café selection: babka, loaf cakes & mini cakes': 'تشكيلة المقهى: بابكا، وكيك القوالب، والكيك الصغير',
  'Caramel layer cake, cross-section': 'كيك الكراميل بالطبقات، مقطع عرضي', 'Pistachio cookie': 'كوكيز الفستق',
  'Red velvet cookie': 'كوكيز الريد فيلفت', 'Raspberry & white chocolate cookie': 'كوكيز التوت الأحمر والشوكولاتة البيضاء',
@@ -393,7 +393,7 @@ s = s[:a] + json.dumps(items, ensure_ascii=False, separators=(',', ':')) + s[b:]
 KSA = 'المملكة العربية السعودية'
 jobs_ar = [
  ['رئيس الطهاة', 'Dessert Rebels, Indigo Beach Resort', f'جدة، {KSA}', 'مايو 2026 – حتى الآن',
-  'أقود فريق المطبخ بالكامل وجميع عمليات الحلويات والمخبوزات والإفطار: المعجنات المورّقة، والحلويات الحديثة، وإنتاج الإفطار، والقوائم الموسمية، وتدريب الفريق، وتكلفة الطعام، ومعايير HACCP.'],
+  'أقود فريق المطبخ بالكامل وأدير جميع عمليات الحلويات والمخبوزات والإفطار: المعجنات المورّقة، والحلويات الحديثة، وإنتاج الإفطار، والقوائم الموسمية، وتدريب الفريق، وتكلفة الطعام، ومعايير HACCP.'],
  ['شيف دي بارتي أول (Senior CDP) – الحلويات والمخبوزات', 'Dessert Rebels, Indigo Beach Resort', f'جدة، {KSA}', 'مايو 2025 – مايو 2026',
   'قُدت الإنتاج اليومي للحلويات والمخبوزات، من الكرواسون والدانش والخبز الحرفي إلى الأنتريميه والتارت، وأشرفت على الطهاة المبتدئين.'],
  ['شيف دي بارتي (CDP) – الحلويات والمخبوزات', "Mia's Kitchen", f'الرياض، {KSA}', 'أكتوبر 2024 – مايو 2025',
@@ -405,7 +405,7 @@ jobs_ar = [
  ['كوميس حلويات ومخبوزات', 'Boutique Cafe', 'دكا، بنغلاديش', 'مايو 2018 – يناير 2022',
   'إنتاج الكرواسون والدانش وأصناف الإفطار، والتخمير والخَبز واللمسات النهائية.'],
  ['مدرّب مخبوزات', 'Noor Bakery Pastry', 'دكا، بنغلاديش', 'مارس 2017 – مارس 2018',
-  'درّبت المتدرّبين الجدد والموظفين المبتدئين على إنتاج المخبوزات والحلويات ونظافة المطبخ.'],
+  'درّبت الموظفين الجدد والمبتدئين على إنتاج المخبوزات والحلويات ونظافة المطبخ.'],
 ]
 a = s.index('const jobs=') ; b = s.index('];', a) + 2
 assert s[a:b].count('\n [') == 7
