@@ -1,0 +1,20 @@
+# Tells Bing (and other IndexNow search engines) about every page in sitemap.xml
+# a few minutes after each push to main. ChatGPT search relies heavily on Bing.
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's#</\?loc>##g' | python3 -c "import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))")
+          BODY=$(printf '{"host":"chefariyan.com","key":"ad6bb6cc3043d1a21ae489c5b3d5b413","keyLocation":"https://chefariyan.com/ad6bb6cc3043d1a21ae489c5b3d5b413.txt","urlList":%s}' "$URLS")
+          echo "$BODY"
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
