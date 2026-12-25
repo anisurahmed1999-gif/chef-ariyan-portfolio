@@ -32,7 +32,7 @@ LINKEDIN = ("https://www.linkedin.com/in/chefariyan", "Anisur Rahman Ariyan")
 EN = dict(
     lang="en", path="pastry-consultant-bangladesh/en/", alt_path="pastry-consultant-bangladesh/", alt_label="বাংলা", alt_lang="bn",
     title="Pastry & Bakery Consultant in Bangladesh | Chef Ariyan",
-    desc="French pastry and bakery consultant for restaurants, cafés, bakeries and hotels in Bangladesh. Croissants, modern desserts, recipes and team training.",
+    desc="Pastry & bakery consultant in Bangladesh: pre-opening setup, croissants, modern desserts, recipes and team training for cafés, bakeries and hotels.",
     og_title="Pastry & Bakery Consultant in Bangladesh | Chef Anisur Rahman Ariyan",
     og_desc="European-style cakes, croissants and modern desserts for restaurants, cafés and bakeries in Bangladesh. Recipes, team training and pre-opening support.",
     back="← Full portfolio", eyebrow="Consulting · Dhaka & across Bangladesh",
@@ -71,6 +71,15 @@ EN = dict(
          ["Kitchen workflow & equipment guidance", "Full menu, recipes & standards", "Team training & support at opening"], "Pre-opening support"),
         ("04", "Online · video call", "Remote consulting", "Owners who need fast expert help without a visit",
          ["Menu & recipe review", "Recipe troubleshooting", "Costing & SOP guidance"], "Remote consulting")],
+    po=dict(eb="Pre-opening", h="From empty kitchen to opening day",
+        lead="For new cafés, bakeries, restaurants and hotel outlets in Bangladesh. I set up your pastry and bakery section step by step, so your team opens with tested recipes, clear standards and a daily routine that works. Best started 6–8 weeks before opening.",
+        steps=[("Concept & menu", "A product list that fits your concept, customers and price point."),
+               ("Kitchen & equipment", "Workflow advice, an equipment and small-tools list, and an ingredient and supplier list."),
+               ("Recipes & costing", "Standard recipes in grams, food cost and portion sizes, and recipe cards."),
+               ("Team & training", "Who to hire for each role, hands-on training and a daily production plan."),
+               ("Trials & opening", "Trial runs and tastings, then on-site support in the opening week (subject to availability).")],
+        why_b="Why me:", why="I run a 12-chef pastry, bakery and breakfast kitchen every day. A new kitchen needs the same systems from day one: recipes in grams, production plans, costing, hygiene and training.",
+        cta="Plan your opening on WhatsApp", msg="Hello Chef Ariyan, I am opening a new business in Bangladesh and would like to ask about Pre-opening Setup."),
     pk_msg="Hello Chef Ariyan, I would like to ask about the {} package for my business in Bangladesh.",
     swipe="Swipe to see more →",
     dl_eb="What you receive", dl_h="Clear results, written down",
@@ -100,6 +109,7 @@ EN = dict(
          ("Can you help online if you are in Saudi Arabia?", "Yes. Menu reviews, recipe development, costing and troubleshooting can be done online by video call and WhatsApp. Hands-on training is best done on-site."),
          ("Can you train my team to make croissants and European-style cakes?", "Yes. I train teams on laminated doughs (croissant, pain au chocolat, Danish), entremets and mousse cakes, glazes, cheesecakes, travel cakes and breakfast items, with written recipes in grams."),
          ("What kind of businesses can you help?", "New and existing restaurants, cafés, bakeries, cloud kitchens and hotels that want consistent, premium pastry and bakery products."),
+         ("Can you set up a new bakery or café before it opens?", "Yes. I can plan the menu, write recipes in grams with costing, prepare equipment, ingredient and supplier lists, train your team and run trial days, then support you on-site in the opening week, subject to availability. It works best if we start 6–8 weeks before opening."),
          ("How do we start?", "Send a WhatsApp message with your business, city and what you need. We agree scope, timeline and fee after a first call.")],
     rv_eb="Client reviews", rv_h="What clients say", reviews=[],
     end_h="Let’s talk about your project", end_p="Tell me what you are opening or improving. I reply personally on WhatsApp.",
@@ -111,7 +121,7 @@ EN = dict(
 BN = dict(
     lang="bn", path="pastry-consultant-bangladesh/", alt_path="pastry-consultant-bangladesh/en/", alt_label="English", alt_lang="en",
     title="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট | শেফ আরিয়ান",
-    desc="ঢাকা ও সারা বাংলাদেশের রেস্টুরেন্ট, ক্যাফে, বেকারি ও হোটেলের জন্য ফ্রেঞ্চ পেস্ট্রি ও বেকারি কনসালট্যান্ট। ক্রোসাঁ, আধুনিক ডেজার্ট, রেসিপি ও টিম ট্রেনিং।",
+    desc="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট: নতুন ক্যাফে, বেকারি ও হোটেলের প্রি-ওপেনিং সেটআপ, ক্রোসাঁ, আধুনিক ডেজার্ট, রেসিপি ও টিম ট্রেনিং।",
     og_title="বাংলাদেশে পেস্ট্রি ও বেকারি কনসালট্যান্ট | শেফ আনিসুর রহমান আরিয়ান",
     og_desc="বাংলাদেশের রেস্টুরেন্ট, ক্যাফে ও বেকারির জন্য ইউরোপিয়ান স্টাইলের কেক, ক্রোসাঁ ও আধুনিক ডেজার্ট। রেসিপি, টিম ট্রেনিং ও ওপেনিংয়ের আগের সাপোর্ট।",
     back="← পুরো পোর্টফোলিও", eyebrow="কনসালটিং · ঢাকা ও সারা বাংলাদেশ",
@@ -150,6 +160,15 @@ BN = dict(
          ["কিচেনের ওয়ার্কফ্লো ও যন্ত্রপাতি নিয়ে পরামর্শ", "পুরো মেনু, রেসিপি ও মান নির্ধারণ", "টিম ট্রেনিং ও ওপেনিংয়ের সময় সাপোর্ট"], "ওপেনিংয়ের আগের সাপোর্ট"),
         ("০৪", "অনলাইন · ভিডিও কল", "অনলাইন কনসালটিং", "যেসব মালিক ভিজিট ছাড়াই দ্রুত বিশেষজ্ঞের সাহায্য চান",
          ["মেনু ও রেসিপি রিভিউ", "রেসিপির সমস্যার সমাধান", "কস্টিং ও SOP নিয়ে গাইডেন্স"], "অনলাইন কনসালটিং")],
+    po=dict(eb="ওপেনিংয়ের আগে", h="খালি কিচেন থেকে ওপেনিংয়ের দিন পর্যন্ত",
+        lead="বাংলাদেশে নতুন ক্যাফে, বেকারি, রেস্টুরেন্ট ও হোটেল আউটলেটের জন্য। আপনার পেস্ট্রি ও বেকারি সেকশন ধাপে ধাপে সাজিয়ে দিই, যাতে আপনার টিম পরীক্ষিত রেসিপি, পরিষ্কার মান ও কার্যকর দৈনিক রুটিন নিয়ে ওপেন করতে পারে। ওপেনিংয়ের ৬–৮ সপ্তাহ আগে শুরু করা সবচেয়ে ভালো।",
+        steps=[("কনসেপ্ট ও মেনু", "আপনার কনসেপ্ট, ক্রেতা ও দামের সাথে মানানসই প্রোডাক্ট লিস্ট।"),
+               ("কিচেন ও যন্ত্রপাতি", "কাজের ফ্লো নিয়ে পরামর্শ, যন্ত্রপাতি ও ছোট টুলসের লিস্ট, উপকরণ ও সাপ্লায়ারের লিস্ট।"),
+               ("রেসিপি ও কস্টিং", "গ্রামে মাপা স্ট্যান্ডার্ড রেসিপি, ফুড কস্ট ও পোর্শন সাইজ, রেসিপি কার্ড।"),
+               ("টিম ও ট্রেনিং", "কোন পদে কেমন লোক নেবেন, হাতে-কলমে ট্রেনিং ও দৈনিক প্রোডাকশন প্ল্যান।"),
+               ("ট্রায়াল ও ওপেনিং", "ট্রায়াল রান ও টেস্টিং, তারপর ওপেনিংয়ের সপ্তাহে সরাসরি সাপোর্ট (আমার সময় মিললে)।")],
+        why_b="কেন আমি:", why="আমি প্রতিদিন ১২ জন শেফের পেস্ট্রি, বেকারি ও ব্রেকফাস্ট কিচেন চালাই। নতুন কিচেনেরও প্রথম দিন থেকে এই একই সিস্টেম দরকার: গ্রামে মাপা রেসিপি, প্রোডাকশন প্ল্যান, কস্টিং, হাইজিন ও ট্রেনিং।",
+        cta="WhatsApp-এ ওপেনিংয়ের প্ল্যান করুন", msg="হ্যালো শেফ আরিয়ান, আমি বাংলাদেশে নতুন একটা ব্যবসা শুরু করছি, ওপেনিংয়ের আগের সেটআপ নিয়ে জানতে চাই।"),
     pk_msg="হ্যালো শেফ আরিয়ান, বাংলাদেশে আমার ব্যবসার জন্য \"{}\" প্যাকেজ নিয়ে জানতে চাই।",
     swipe="আরও দেখতে সোয়াইপ করুন →",
     dl_eb="আপনি যা পাবেন", dl_h="পরিষ্কার ফলাফল, লিখিতভাবে",
@@ -179,6 +198,7 @@ BN = dict(
          ("সৌদি আরবে থেকেও কি অনলাইনে সাহায্য করতে পারবেন?", "হ্যাঁ। মেনু রিভিউ, রেসিপি তৈরি, কস্টিং আর সমস্যার সমাধান ভিডিও কল ও WhatsApp-এ করা যায়। হাতে-কলমে ট্রেনিং সরাসরি করাই সবচেয়ে ভালো।"),
          ("আমার টিমকে কি ক্রোসাঁ আর ইউরোপিয়ান স্টাইলের কেক বানানো শেখাতে পারবেন?", "হ্যাঁ। ল্যামিনেটেড ডো (ক্রোসাঁ, পাঁ-ও-শোকোলা, ড্যানিশ), আঁত্রেমে ও মুস কেক, গ্লেজ, চিজকেক, ট্রাভেল কেক আর ব্রেকফাস্ট আইটেম শেখাই, সাথে গ্রাম (g) হিসেবে মাপা ওজনসহ লিখিত রেসিপি।"),
          ("কোন ধরনের ব্যবসাকে সাহায্য করতে পারেন?", "নতুন ও চালু রেস্টুরেন্ট, ক্যাফে, বেকারি, ক্লাউড কিচেন আর হোটেল, যারা নিয়মিত একই মানের প্রিমিয়াম পেস্ট্রি ও বেকারি প্রোডাক্ট চায়।"),
+         ("নতুন বেকারি বা ক্যাফে ওপেনিংয়ের আগে কি পুরো পেস্ট্রি সেকশন সাজিয়ে দিতে পারেন?", "হ্যাঁ। মেনু প্ল্যান, কস্টিংসহ গ্রামে মাপা রেসিপি, যন্ত্রপাতি, উপকরণ ও সাপ্লায়ারের লিস্ট, টিম ট্রেনিং ও ট্রায়াল রান করে দিতে পারি, তারপর ওপেনিংয়ের সপ্তাহে সরাসরি সাপোর্ট দিই (আমার সময় মিললে)। ওপেনিংয়ের ৬–৮ সপ্তাহ আগে শুরু করলে সবচেয়ে ভালো হয়।"),
          ("কীভাবে শুরু করব?", "WhatsApp-এ আপনার ব্যবসা, শহর আর কী দরকার লিখে মেসেজ দিন। প্রথম কলের পর কাজের পরিধি, সময়সীমা আর ফি আমরা ঠিক করে নেব।")],
     rv_eb="ক্লায়েন্টদের রিভিউ", rv_h="ক্লায়েন্টরা যা বলছেন", reviews=[],
     ct=("ফোন / WhatsApp", "ইমেইল", "Instagram", "LinkedIn"),
@@ -221,6 +241,10 @@ def page(d):
     stats = "".join(f'<div><b>{esc(n)}</b><span>{esc(t)}</span></div>' for n, t in d["stats"])
     why = "\n".join(f"    <li><b>{esc(a)}</b><span>{esc(b)}</span></li>" for a, b in d["why"])
     mentors = "".join(f'<div class="m"><small>{esc(c)}</small><b>{esc(n)}</b><span>{esc(r)}</span></div>' for c, n, r in d["mentors"])
+    P = d["po"]
+    po = (f'<div class="po" id="pre-opening">\n    <span class="eyebrow">{esc(P["eb"])}</span>\n    <h3>{esc(P["h"])}</h3>\n    <p>{esc(P["lead"])}</p>\n    <ol>\n'
+          + "\n".join(f'      <li><b>{esc(a)}</b><span>{esc(b)}</span></li>' for a, b in P["steps"])
+          + f'\n    </ol>\n    <p class="why"><b>{esc(P["why_b"])}</b> {esc(P["why"])}</p>\n    <a class="btn gold" href="{wa(P["msg"])}" target="_blank" rel="noopener">{esc(P["cta"])}</a>\n  </div>')
     pk = "\n".join(
         f'    <article class="pkc"><div class="pkh"><span class="no">{esc(no)}</span><span class="tag">{esc(tag)}</span></div><h3>{esc(h)}</h3>'
         f'<p class="bf"><small>{esc(d["best"])}</small>{esc(best)}</p><ul>{"".join(f"<li>{esc(x)}</li>" for x in items)}</ul>'
@@ -422,6 +446,7 @@ footer a{{color:var(--cream)}}
   <div class="pks">
 {pk}
   </div>
+  {po}
 </div></section>
 <section class="band paper"><div class="wrap">
   <span class="eyebrow">{esc(d["dl_eb"])}</span>
