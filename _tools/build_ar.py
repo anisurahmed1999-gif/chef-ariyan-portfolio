@@ -86,7 +86,7 @@ R('aria-label="Open menu"', 'aria-label="فتح القائمة"')
 R('<i></i>Open to new roles &amp; consulting projects', '<i></i>متاح لفرص عمل جديدة ومشاريع استشارية')
 R('<h1>Anisur Rahman Ariyan</h1>', '<h1>أنيس الرحمن أريان</h1>')
 R('<p class="aka">Chef Ariyan Ahmed</p>', '<p class="aka">الشيف أريان أحمد</p>')
-R('<b>Head Chef</b> — Pastry &amp; Bakery · Jeddah, Saudi Arabia', '<b>رئيس طهاة الحلويات والمخبوزات</b> · جدة، المملكة العربية السعودية')
+R('<b>Head Chef — Pastry &amp; Bakery</b><span>Jeddah, Saudi Arabia</span>', '<b>رئيس طهاة الحلويات والمخبوزات</b><span>جدة، المملكة العربية السعودية</span>')
 R('Trained by Dutch pastry chefs Peter Remmelzwaal &amp; Roel Wagenaar</p>',
   'تدرّبت على يد الشيفين الهولنديين Peter Remmelzwaal وRoel Wagenaar</p>')
 R('Nearly ten years in hotel, resort and bakery kitchens across Saudi Arabia and Bangladesh. Today I lead a 12-chef team across pastry, bakery and breakfast — refined viennoiserie, modern desserts and full breakfast service, with one consistent standard every day.',
@@ -157,8 +157,8 @@ R('Showcase table — viennoiserie, sourdough and modern desserts, all made in-h
 
 # ---------- experience ----------
 R('<h2>Experience</h2>', '<h2>الخبرات العملية</h2>')
-R('From trainer in Dhaka to Head Chef at Dessert Rebels, Jeddah — a steady climb through bakery, pastry and breakfast kitchens.',
-  'من مدرّب في دكا إلى رئيس الطهاة في Dessert Rebels بجدة، مسيرة تصاعدية ثابتة في مطابخ المخبوزات والحلويات والإفطار.')
+R('From trainer in Dhaka to Head Chef at Dessert Rebels, Jeddah — promoted from Senior CDP to Head Chef within 12 months.',
+  'من مدرّب في دكا إلى رئيس الطهاة في Dessert Rebels بجدة، وقد تمت ترقيتي من شيف دي بارتي أول (Senior CDP) إلى رئيس الطهاة خلال 12 شهرًا.')
 R('<b>12</b><span>chefs in my team across bakery, pastry &amp; breakfast</span>', '<b>12</b><span>طاهيًا في فريقي بين أقسام المخبوزات والحلويات والإفطار</span>')
 R('<h3>Kitchen leadership</h3>', '<h3>قيادة المطبخ</h3>')
 R('<li><b>Team leadership</b> Scheduling, coaching and developing every chef across bakery, pastry and breakfast.</li><li><b>Cost &amp; production</b> Production planning, food costing, menu calorie calculations, ordering and waste control.</li><li><b>Menus &amp; recipes</b> Seasonal menus, new product development, SOPs and recipe cards with exact weights.</li><li><b>Food safety</b> Hygiene standards and HACCP across every production area.</li>',
@@ -393,7 +393,7 @@ s = s[:a] + json.dumps(items, ensure_ascii=False, separators=(',', ':')) + s[b:]
 KSA = 'المملكة العربية السعودية'
 jobs_ar = [
  ['رئيس الطهاة', 'Dessert Rebels, Indigo Beach Resort', f'جدة، {KSA}', 'مايو 2026 – حتى الآن',
-  'أقود فريق المطبخ بالكامل وأدير جميع عمليات الحلويات والمخبوزات والإفطار: المعجنات المورّقة، والحلويات الحديثة، وإنتاج الإفطار، والقوائم الموسمية، وتدريب الفريق، وتكلفة الطعام، ومعايير HACCP.'],
+  'أقود فريق المطبخ بالكامل وأدير جميع عمليات الحلويات والمخبوزات والإفطار: المعجنات المورّقة، والحلويات الحديثة، وإنتاج الإفطار، والقوائم الموسمية، وتدريب الفريق، وتكلفة الطعام، ومعايير HACCP.', 'تمت الترقية'],
  ['شيف دي بارتي أول (Senior CDP) – الحلويات والمخبوزات', 'Dessert Rebels, Indigo Beach Resort', f'جدة، {KSA}', 'مايو 2025 – مايو 2026',
   'قُدت الإنتاج اليومي للحلويات والمخبوزات، من الكرواسون والدانش والخبز الحرفي إلى الأنتريميه والتارت، وأشرفت على الطهاة المبتدئين.'],
  ['شيف دي بارتي (CDP) – الحلويات والمخبوزات', "Mia's Kitchen", f'الرياض، {KSA}', 'أكتوبر 2024 – مايو 2025',

@@ -267,7 +267,7 @@ def page(d):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?{FONTS[L]}&display=swap" rel="stylesheet">
 <style>
-:root{{--bg:#ffffff;--paper:#f4f4f2;--line:#e3e3e0;--ink:#111111;--mute:#5f5f5f;--acc:#7a5f35;--choc:#0a0a0a;--choc2:#000000;--cream:#f5f5f3;--car:#c8a66b;--dmute:#a8a8a6;--dline:rgba(255,255,255,.16)}}
+:root{{--bg:#ffffff;--paper:#f4f4f2;--line:#e3e3e0;--ink:#111111;--mute:#4a4a4a;--acc:#7a5f35;--choc:#0a0a0a;--choc2:#000000;--cream:#f5f5f3;--car:#c8a66b;--dmute:#c4c4c1;--dline:rgba(255,255,255,.16)}}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html{{scroll-behavior:smooth}}
 body{{font-family:{body_font};background:var(--bg);color:var(--ink);font-size:17px;line-height:{"1.8" if bn else "1.65"};-webkit-font-smoothing:antialiased}}
